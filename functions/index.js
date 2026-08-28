@@ -64,7 +64,7 @@ const essentiaSystemPrompt = require("./essentiaPrompt");
 /** Stripe test secret for localhost / emulator only (never used for production hosts). */
 const STRIPE_TEST_SECRET_KEY =
   process.env.STRIPE_SECRET_KEY_TEST ||
-  "sk_test_51RDo7XHJV1obIMWa0UQqDW7YBrlrAXAbqagATPRh1BX1aOE7TAd5nJKSfSWs75MjePFzB6t6SMTo18yA9FgRshh100IGLoO8A0";
+  "";
 
 function isLocalhostOrigin(value) {
   const s = String(value || "").toLowerCase();
