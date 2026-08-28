@@ -1,0 +1,177 @@
+.main {
+  overflow-y: auto;
+}
+
+.edit-profile {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.edit-profile-section-two {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.edit-profile-heading{
+    font-size: 30px;
+    font-weight: 400;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: Shrikhand;
+}
+
+.profiledot{
+    color: rgba(219, 92, 0, 1);   
+}
+
+.edit-profile{
+    width:96%;
+    max-width: 1300px;;
+}
+
+.edit-profile-section{
+    display:flex;
+    padding-top:40px;
+    padding-bottom:10px;
+}
+
+.edit-profile-section-two{
+    padding-top:0px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 40px;
+
+}
+
+@media (max-width:1400px){
+    .edit-profile-section-two{
+padding-left: 10px;    
+padding-right: 10px;    
+    } 
+}
+
+
+.left-sidebar-profile{
+    width:80%;
+    padding: 10px;
+}
+
+.right-sidebar-profile{
+    width: 30%;
+    padding:10px;
+}
+
+
+@media (max-width:992.5px){
+    .edit-profile-section-two{
+padding-left: 10px;    
+padding-right: 10px;    
+    } 
+
+  .edit-profile-section {
+    position: relative;
+    padding-top: 50px;
+  }
+
+.left-sidebar-profile{
+    width:100%;
+    padding: 10px;
+}
+
+.right-sidebar-profile{
+    width: 0;
+    padding: 0;
+    height: 0;
+    overflow: visible;
+    position: static;
+}
+
+.right-sidebar-profile .sidebarToggle3{
+    position: fixed;
+    top: 205px;
+    right: 23px;
+    z-index: 60;
+    padding: 3px 9px;
+    font-size: 14px;
+    border-radius: 7px;
+}
+}
+@media (max-width: 600px) {
+    .right-sidebar-profile {
+        width: 0;
+        padding: 0;
+    }
+    .right-sidebar-profile .sidebarToggle3{
+        top: 198px;
+        right: 23px;
+        padding: 2px 8px;
+        font-size: 13px;
+        border-radius: 6px;
+    }
+
+    .edit-profile .customDialogOverlay {
+      padding: 10px;
+      box-sizing: border-box;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .edit-profile .customDialog {
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      max-height: 88vh !important;
+      padding: 16px !important;
+      border-radius: 12px;
+      overflow-y: auto;
+      box-sizing: border-box;
+    }
+
+    .edit-profile .customDialog .input-classname,
+    .edit-profile .customDialog input,
+    .edit-profile .customDialog select,
+    .edit-profile .customDialog textarea {
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .edit-profile .modal-background {
+      width: 94% !important;
+      height: 72vh !important;
+    }
+}
+
+@media (max-width: 400px) {
+  .edit-profile {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .edit-profile-heading {
+    font-size: 22px;
+    margin-bottom: 12px;
+    padding: 0 8px;
+  }
+
+  .edit-profile-section {
+    padding-top: 40px;
+  }
+
+  .left-sidebar-profile {
+    padding: 6px;
+    box-sizing: border-box;
+  }
+
+  .edit-profile .customDialog {
+    padding: 12px !important;
+    max-height: 90vh !important;
+  }
+}
+
+
+

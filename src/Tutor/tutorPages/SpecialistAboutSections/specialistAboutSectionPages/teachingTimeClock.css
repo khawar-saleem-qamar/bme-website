@@ -1,0 +1,518 @@
+/* Custom teaching time clock — BMEssentia theme */
+
+.teachingTimeClockOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background: rgba(2, 18, 32, 0.82);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+}
+
+.teachingTimeClockPanel {
+    position: relative;
+    width: min(340px, 92vw);
+    padding: 28px 24px 22px;
+    background: linear-gradient(165deg, #05233c 0%, #031a2e 55%, #0a2844 100%);
+    border: 3px solid #5ce1e6;
+    border-radius: 24px;
+    box-shadow:
+        0 0 40px rgba(92, 225, 230, 0.35),
+        0 16px 48px rgba(0, 0, 0, 0.5),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    text-align: center;
+    overflow: hidden;
+}
+
+.teachingTimeClockGlow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 280px;
+    height: 280px;
+    margin: -140px 0 0 -140px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(92, 225, 230, 0.25) 0%,
+        rgba(219, 92, 0, 0.12) 45%,
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: 0;
+}
+
+.teachingTimeClockTitle {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 12px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 18px;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.teachingTimeClockDigital {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 16px;
+}
+
+.teachingTimeClockDigitalMain {
+    font-family: Poppins, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--secondColor);
+    text-shadow: 0 0 24px rgba(219, 92, 0, 0.45);
+    letter-spacing: 0.02em;
+}
+
+.teachingTimeClockDigital24 {
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    color: #5ce1e6;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+}
+
+.teachingTimeClockMethodTabs {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding: 4px;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 999px;
+    border: 1px solid rgba(92, 225, 230, 0.3);
+}
+
+.teachingTimeClockMethodTab {
+    flex: 1;
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.7);
+    background: transparent;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 12px;
+    cursor: pointer;
+    transition:
+        color 0.25s,
+        background 0.25s,
+        box-shadow 0.25s;
+}
+
+.teachingTimeClockMethodTab:hover {
+    color: #fff;
+}
+
+.teachingTimeClockMethodTab.active {
+    color: #05233c;
+    background: linear-gradient(135deg, #5ce1e6, rgba(92, 225, 230, 0.9));
+    box-shadow: 0 0 14px rgba(92, 225, 230, 0.4);
+}
+
+.teachingTimeClockEntryBody {
+    position: relative;
+    z-index: 1;
+    min-height: 280px;
+    margin-bottom: 4px;
+}
+
+.teachingTimeClockEntryPanel {
+    width: 100%;
+}
+
+.teachingTimeClockManual {
+    padding: 8px 4px 4px;
+}
+
+.teachingTimeClockManualLead {
+    margin: 0 0 16px;
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.teachingTimeClockManualRow {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.teachingTimeClockManualField {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.teachingTimeClockManualField label {
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    color: #5ce1e6;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+.teachingTimeClockManualInputWrap {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: rgba(0, 0, 0, 0.35);
+    border: 2px solid rgba(92, 225, 230, 0.45);
+    border-radius: 14px;
+    padding: 4px;
+}
+
+.teachingTimeClockManualInput {
+    width: 48px;
+    font-family: Poppins, sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 4px 0;
+}
+
+.teachingTimeClockManualInput:focus {
+    color: var(--secondColor);
+}
+
+.teachingTimeClockManualStep {
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    line-height: 1;
+    color: #fff;
+    background: rgba(92, 225, 230, 0.15);
+    border: 1px solid rgba(92, 225, 230, 0.4);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.teachingTimeClockManualStep:hover {
+    background: rgba(219, 92, 0, 0.25);
+    border-color: var(--secondColor);
+}
+
+.teachingTimeClockManualColon {
+    font-family: Poppins, sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--secondColor);
+    padding-bottom: 14px;
+    line-height: 1;
+}
+
+.teachingTimeClockManualPeriod {
+    margin-bottom: 6px;
+    align-self: flex-end;
+}
+
+.teachingTimeClockManual24Row {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.teachingTimeClockManual24Row label {
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.65);
+}
+
+.teachingTimeClockManual24Input {
+    width: 100%;
+    max-width: 140px;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    background: rgba(92, 225, 230, 0.08);
+    border: 2px solid rgba(92, 225, 230, 0.45);
+    border-radius: 12px;
+    padding: 10px 14px;
+    outline: none;
+    letter-spacing: 0.1em;
+}
+
+.teachingTimeClockManual24Input:focus {
+    border-color: var(--secondColor);
+    box-shadow: 0 0 12px rgba(219, 92, 0, 0.25);
+}
+
+.teachingTimeClockManual24Input::placeholder {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.teachingTimeClockModeRow {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+
+.teachingTimeClockModeBtn {
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.75);
+    background: rgba(92, 225, 230, 0.08);
+    border: 2px solid rgba(92, 225, 230, 0.35);
+    border-radius: 999px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition:
+        border-color 0.25s,
+        color 0.25s,
+        box-shadow 0.25s;
+}
+
+.teachingTimeClockModeBtn:hover {
+    border-color: #5ce1e6;
+    color: #fff;
+}
+
+.teachingTimeClockModeBtn.active {
+    color: #05233c;
+    background: linear-gradient(135deg, #5ce1e6, rgba(92, 225, 230, 0.85));
+    border-color: #5ce1e6;
+    box-shadow: 0 0 16px rgba(92, 225, 230, 0.5);
+}
+
+.teachingTimeClockPeriodBtn {
+    font-family: Shrikhand, cursive;
+    font-size: 13px;
+    font-weight: 300;
+    color: #fff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 6px 16px;
+    cursor: pointer;
+    transition:
+        background 0.25s,
+        box-shadow 0.25s;
+}
+
+.teachingTimeClockPeriodBtn:hover {
+    background: rgba(219, 92, 0, 0.15);
+}
+
+.teachingTimeClockPeriodBtn.pm {
+    box-shadow: 0 0 12px rgba(219, 92, 0, 0.35);
+}
+
+.teachingTimeClockFaceWrap {
+    position: relative;
+    z-index: 1;
+    width: 240px;
+    height: 240px;
+    margin: 0 auto 12px;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+
+.teachingTimeClockOrbit {
+    position: absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px dashed rgba(92, 225, 230, 0.35);
+    border-top-color: var(--secondColor);
+    border-right-color: #8a098a;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.teachingTimeClockFaceWrap:active {
+    cursor: grabbing;
+}
+
+.teachingTimeClockFace {
+    display: block;
+    filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.4));
+}
+
+.teachingTimeClockFaceBg {
+    fill: rgba(0, 0, 0, 0.35);
+}
+
+.teachingTimeClockTick {
+    stroke: rgba(92, 225, 230, 0.55);
+    stroke-width: 2;
+    stroke-linecap: round;
+}
+
+.teachingTimeClockNum {
+    fill: rgba(255, 255, 255, 0.9);
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.teachingTimeClockHub {
+    fill: #5ce1e6;
+    filter: url(#teachingClockGlow);
+}
+
+.teachingTimeClockHands {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.teachingTimeClockHand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 0;
+    height: 0;
+    pointer-events: auto;
+    cursor: grab;
+    z-index: 2;
+}
+
+.teachingTimeClockHand:active {
+    cursor: grabbing;
+}
+
+.teachingTimeClockHandBar {
+    position: absolute;
+    left: -3px;
+    bottom: 0;
+    width: 6px;
+    border-radius: 4px;
+    transform-origin: 50% 100%;
+    background: linear-gradient(to top, var(--secondColor), #ffb347);
+    box-shadow: 0 0 10px rgba(219, 92, 0, 0.5);
+}
+
+.teachingTimeClockHand.hour .teachingTimeClockHandBar {
+    height: 58px;
+    margin-bottom: 0;
+    opacity: 0.85;
+}
+
+.teachingTimeClockHand.minute .teachingTimeClockHandBar {
+    height: 88px;
+    width: 4px;
+    left: -2px;
+    background: linear-gradient(to top, #5ce1e6, #a8f4f6);
+    box-shadow: 0 0 12px rgba(92, 225, 230, 0.55);
+}
+
+.teachingTimeClockHandKnob {
+    position: absolute;
+    left: -8px;
+    bottom: -8px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    border: 2px solid var(--secondColor);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.teachingTimeClockHand.minute .teachingTimeClockHandKnob {
+    border-color: #5ce1e6;
+    width: 14px;
+    height: 14px;
+    left: -7px;
+    bottom: -7px;
+}
+
+.teachingTimeClockHand.active .teachingTimeClockHandKnob {
+    transform: scale(1.2);
+    box-shadow:
+        0 0 14px var(--secondColor),
+        0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.teachingTimeClockHand.minute.active .teachingTimeClockHandKnob {
+    box-shadow:
+        0 0 14px #5ce1e6,
+        0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.teachingTimeClockHint {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 18px;
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.65);
+    line-height: 1.35;
+}
+
+.teachingTimeClockActions {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.teachingTimeClockCancel,
+.teachingTimeClockConfirm {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 14px;
+    border-radius: 999px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition:
+        background 0.2s,
+        transform 0.15s;
+}
+
+.teachingTimeClockCancel {
+    color: #fff;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+}
+
+.teachingTimeClockCancel:hover {
+    border-color: #5ce1e6;
+    background: rgba(92, 225, 230, 0.1);
+}
+
+.teachingTimeClockConfirm {
+    color: #fff;
+    background: linear-gradient(135deg, var(--secondColor), #ff9505);
+    border: 2px solid var(--secondColor);
+    box-shadow: 0 4px 20px rgba(219, 92, 0, 0.4);
+}
+
+.teachingTimeClockConfirm:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 24px rgba(219, 92, 0, 0.55);
+}

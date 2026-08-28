@@ -1,0 +1,56 @@
+.courseIntroMain{
+    width: 98%;
+    display: flex;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.courseIntro{
+    width: 100%;
+    max-width: 1300px;
+}
+
+
+@media (max-width:1024px){
+    .courseIntroMain{
+        width: 96%;
+    }
+}
+@media (max-width:768px){
+    .courseIntroMain{
+        width: 100%;
+        max-width: 100%;
+        padding: 0 10px 24px;
+        margin: 0;
+        box-sizing: border-box;
+        overflow-x: clip;
+    }
+
+    .courseIntro{
+        width: 100%;
+        max-width: 100%;
+        gap: 0;
+        overflow-x: clip;
+    }
+
+    .courseIntro .courseDetailsSliderMain {
+        margin: 8px 0 12px;
+        overflow-x: clip;
+    }
+
+    .courseIntro .loading-placeholder,
+    .courseIntro .no-images-placeholder {
+        min-height: 120px;
+        margin: 8px 0;
+        text-align: center;
+        color: #9bb;
+        font-family: Poppins, sans-serif;
+    }
+}
+
+@media (max-width:480px){
+    .courseIntroMain{
+        padding: 0 6px;
+    }
+}

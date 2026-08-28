@@ -1,0 +1,302 @@
+.activeCoursesSliderMain {
+  width: 100%;
+}
+
+.activeCoursesSlider {
+  width: 100%;
+}
+
+.activeCoursesSliderHeading {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.activeCoursesSliderHeading p {
+  margin: 0;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 40px;
+  line-height: 52.52px;
+  letter-spacing: 8%;
+  color: white;
+}
+
+.activeCoursesSliderHeading p span {
+  color: var(--secondColor);
+}
+
+.activeCourseSliderCard {
+  background-color: #001221;
+  box-shadow: 0px 4px 4px 0px #00000040;
+  border-radius: 15px;
+  display: flex !important;
+  width: 100%;
+  padding: 5px;
+  box-sizing: border-box;
+  cursor: pointer;
+  min-height: 190px;
+}
+.activeCourseSliderCard {
+  max-width: 400px;
+}
+.activeCourseSliderCardRightProgress {
+  display: flex;
+  gap: 20px;
+}
+
+.activeCourseSliderCardRightHeading {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 14px;
+  line-height: 22.32px;
+  letter-spacing: -2%;
+  text-align: start;
+  margin-left: 5px;
+  color: white;
+}
+
+.activeCourseSliderCardRightText button {
+  background-color: transparent;
+  border: 1px solid #9d00ff;
+  box-shadow: 0px 2px 4px 0px #9d00ff;
+  padding: 5px 30px;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 8px;
+  line-height: 131%;
+  letter-spacing: -2%;
+  text-align: center;
+  vertical-align: middle;
+  color: white;
+  border-radius: 6px;
+}
+
+.progressBarChild {
+  color: #027fbd;
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 22.4px;
+  letter-spacing: 0.19px;
+}
+
+.progressBarChild p {
+  margin: 0;
+}
+
+.progressBarChild2 {
+  color: var(--secondColor);
+}
+
+.activeCourseSliderCardRight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding-right: 10px;
+}
+
+.activeCourseSliderCardImg {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.activeCourseSliderCardImg img {
+  width: 72px;
+  height: 72px;
+  object-fit: fill;
+  border-radius: 10px;
+}
+.active_bme_saved_bmee img {
+  border: 1px solid #027fbd;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.jurassice_world img {
+  width: 104px;
+  height: 104px;
+  object-fit: fill;
+  border-radius: 10px;
+  border: 1px solid #027fbd;
+}
+
+.activeCoursesSliderComp {
+  padding: 20px;
+}
+.activeCourseSliderCardComp {
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1340px) {
+  .activeCoursesSliderHeading p {
+    font-size: 32px;
+  }
+  .activeCourseSliderCardImg img {
+    width: 72px;
+    max-width: 72px;
+    height: 72px;
+    object-fit: fill;
+  }
+
+  .jurassice_world img {
+    width: 104px;
+    max-width: 104px;
+    height: 104px;
+  }
+  .activeCourseSliderCardRightHeading {
+    font-size: 15px;
+  }
+  .progressBarChild {
+    width: 70px !important;
+  }
+  .activeCourseSliderCard {
+    justify-content: space-around;
+  }
+  .activeCourseSliderCardRightText {
+    font-size: 12px;
+  }
+}
+@media (max-width: 768px) {
+  .activeCoursesSliderHeading p {
+    font-size: 26px !important;
+    line-height: 1.25 !important;
+    text-align: center;
+    padding: 0 8px;
+  }
+  .activeCourseSliderCard {
+    max-width: 100% !important;
+    flex-direction: column !important;
+    align-items: center;
+    min-height: auto;
+    padding: 14px 12px;
+    box-sizing: border-box;
+  }
+  .activeCourseSliderCardImg {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  .activeCourseSliderCardImg img {
+    width: 72px;
+    height: 72px;
+    max-height: 72px;
+    object-fit: fill;
+  }
+  .jurassice_world img {
+    width: 104px;
+    max-width: 104px;
+    height: 104px;
+    max-height: 104px;
+  }
+  .activeCourseSliderCardRight {
+    width: 100%;
+    padding-right: 0;
+    align-items: center;
+  }
+  .activeCourseSliderCardRightHeading {
+    font-size: 14px;
+    text-align: center;
+    margin-left: 0;
+    line-height: 1.3;
+  }
+  .activeCourseSliderCardRightProgress {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .progressBarChild {
+    width: 60px !important;
+  }
+  .progressBarChild p {
+    font-size: 10px;
+  }
+  .activeCourseSliderCardRightText {
+    font-size: 11px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .activeCoursesSliderHeading p {
+    font-size: 20px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .activeCourseSliderCard {
+    flex-direction: column !important;
+    align-items: center;
+    max-width: 100% !important;
+    min-height: auto;
+    padding: 12px 10px;
+  }
+
+  .activeCourseSliderCardImg {
+    width: 100%;
+  }
+
+  .activeCourseSliderCardImg img {
+    width: 72px;
+    height: 72px;
+    max-height: 72px;
+    object-fit: fill;
+  }
+
+  .jurassice_world img {
+    width: 104px;
+    max-width: 104px;
+    height: 104px;
+    max-height: 104px;
+  }
+
+  .activeCourseSliderCardRight {
+    width: 100%;
+    padding-right: 0;
+    align-items: center;
+  }
+
+  .activeCourseSliderCardRightHeading {
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .activeCourseSliderCardRightProgress {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 800px) {
+  .activeCourseSliderCard {
+    padding: 15px 10px;
+    box-sizing: border-box;
+  }
+}
+
+.courseSavedDescription {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 17.82px;
+  letter-spacing: -2%;
+  color: white;
+  margin: 0;
+  text-align: center;
+  padding: 10px 5px;
+}
+
+.noSavedDevices {
+  font-family: Poppins;
+  font-size: 20px;
+  text-align: center;
+  color: var(--secondColor);
+  font-weight: 600;
+}

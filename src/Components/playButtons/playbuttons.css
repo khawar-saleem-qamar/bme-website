@@ -1,0 +1,82 @@
+.playbuttons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.playButton1 {
+  background-color: black;
+  width: 100%;
+  height: 38px;
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-bottom: 10px;
+  padding: 5px;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+.playButtonImg {
+  width: 20px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+.playButton1:nth-child(2) .playButtonImg img {
+  color: white;
+}
+.playButtonImg img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+.playButtonText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+.playButtonText p:nth-child(1) {
+  font-size: 10px;
+  color: white;
+  margin: 0;
+  font-family: poppins;
+  line-height: 10px;
+}
+.playButtonText p:nth-child(2) {
+  font-size: 15px;
+  color: white;
+  margin: 0;
+  font-family: poppins;
+  line-height: 15px;
+}
+
+@media (max-width: 1200px) {
+  .playButtonText p:nth-child(1) {
+    font-size: 10px;
+  }
+  .playButtonText p:nth-child(2) {
+    font-size: 12px;
+  }
+  .playButtonImg {
+    width: 19px;
+  }
+  .playbuttons {
+    padding-right: 6px;
+  }
+}
+@media (max-width: 800px) {
+  .playButton1 {
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+  }
+  .playbuttons {
+    /* background-color: blue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+  }
+}

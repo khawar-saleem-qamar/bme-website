@@ -1,0 +1,83 @@
+.connectPointsRight {
+  width: 700px;
+  margin-top: 34px;
+}
+
+.connectPointsRightDesc ul li {
+  font-family: Poppins;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 39.84px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.connectPointsRightDesc ul li::marker {
+  color: var(--secondColor);
+  font-size: 28px;
+}
+
+@media (max-width: 1100px) {
+  .connectPointsRightDesc ul li {
+    font-size: 22px;
+    line-height: 37.84px;
+  }
+  /* .connectPointsRight {
+        width: 40%;
+        margin-top: 34px;
+    } */
+}
+@media (max-width: 1000px) {
+  .connectPointsRightDesc ul li {
+    font-size: 20px;
+    line-height: 37.84px;
+  }
+}
+@media (max-width: 1200px) {
+  .connectPointsRightDesc ul li {
+    font-size: 16px;
+    line-height: 37.84px;
+  }
+  .connectPoints {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  .connectPointsLeft {
+    /* width: 100%; */
+    margin-top: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .connectPointsRight {
+    width: 100%;
+    margin-top: 34px;
+  }
+  .connectPointsRightDesc {
+    padding: 0 20px 0 0;
+  }
+}
+@media (max-width: 768px) {
+  .connectPointsLeft {
+    width: 100%;
+    /* background-color: red; */
+    /* margin-top: 60px; */
+    margin-top: -10px;
+  }
+  .connectPointsRightDesc ul li {
+    font-size: 14px;
+    line-height: 28px;
+  }
+  .connectPointsRightDesc ul li::marker {
+    font-size: 20px;
+  }
+  .connectsPointsMain {
+    margin-bottom: 1rem;
+  }
+}

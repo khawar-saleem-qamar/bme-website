@@ -1,0 +1,254 @@
+.product-tour-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+  pointer-events: none;
+}
+
+.tour-arrow {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.4s cubic-bezier(4, 0, 0.2, 1);
+}
+
+.tour-tooltip {
+  position: absolute;
+   background: rgba(0, 0, 0, 0.5);
+
+  border-radius: 16px;
+  padding: 24px;
+  max-width: min(440px, calc(100vw - 32px));
+  min-width: 280px;
+  max-height: min(70vh, 560px);
+  overflow-y: auto;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.15), 0 4px 12px rgba(0, 0, 0, 0.1);
+  pointer-events: auto;
+  opacity: 0;
+  transform: scale(0.9) translateY(10px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(203, 213, 225, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* CustomScrollArea: title + actions fixed, body scrolls with orange thumb (see B2B/CustomScrollArea). */
+.tour-tooltip--custom-scroll {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-y: hidden;
+}
+
+/* Outer grows with content; scroll area only caps at max-height (scrollbar appears when content exceeds). */
+.tour-tooltip--custom-scroll .product-tour-scroll-outer {
+  position: relative;
+  width: 100%;
+  flex: 0 1 auto;
+  min-height: 0;
+  align-self: stretch;
+}
+
+.tour-tooltip--custom-scroll .product-tour-scroll {
+  max-height: min(48vh, 380px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: 0;
+  box-sizing: border-box;
+  padding-right: 10px;
+  width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+.tour-description--in-scroll-area {
+  margin-bottom: 0;
+}
+
+/* Ensure tooltip is visible when active */
+.tour-tooltip.active {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+.tour-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--secondColor);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.tour-description {
+  font-size:20px;
+  color: white;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  font-family: Poppins;
+  white-space: pre-line;
+}
+
+.tour-progress {
+  font-size: 15px;
+  color: white;
+  margin-bottom: 12px;
+  font-weight: 500;
+  font-family: Poppins;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-top: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+  border-radius: 4px;
+  transition: width 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Add a subtle shine effect to the progress bar */
+.progress-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.4) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  animation: shine 2s infinite;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.tour-buttons {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.tour-button {
+  padding: 13px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  pointer-events: auto;
+  font-family: Poppins;
+}
+
+.tour-button.primary {
+  background: linear-gradient(90deg, #3b82f6, #4f46e5);
+  color: white;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+.tour-button.primary:hover {
+  background: linear-gradient(90deg, #2563eb, #3730a3);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.tour-button.primary:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(59, 131, 246);
+}
+
+.tour-button.skip {
+  background: transparent;
+  color: white;
+  border: 1px solid #d1d5db;
+}
+
+.tour-button.skip:hover {
+  background: #f1f5f9;
+  color: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.tour-button.skip:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.tour-button:not(.primary):not(.skip) {
+  background: #f1f5f9;
+  color: black;
+}
+
+.tour-button:not(.primary):not(.skip):hover {
+  background: #e2e8f0;
+}
+
+.tour-button:not(.primary):not(.skip):focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .tour-tooltip {
+    max-width: min(300px, calc(100vw - 20px));
+    min-width: 0;
+    width: calc(100vw - 20px);
+    padding: 10px 12px;
+    max-height: min(48vh, 300px);
+    border-radius: 12px;
+    box-sizing: border-box;
+  }
+
+  .tour-tooltip--custom-scroll .product-tour-scroll {
+    max-height: min(24vh, 150px);
+  }
+
+  .tour-title {
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+
+  .tour-description {
+    font-size: 12px;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+
+  .tour-progress {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .tour-buttons {
+    margin-top: 10px;
+    gap: 8px;
+  }
+
+  .tour-button {
+    padding: 7px 12px;
+    font-size: 12px;
+  }
+}

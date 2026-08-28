@@ -1,0 +1,4348 @@
+.boardRoomSectionContent {
+    width: 100%;
+    min-height: 100%;
+    color: white;
+    font-family: Shrikhand;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 0 20px;
+    box-sizing: border-box;
+}
+
+.boardRoomSectionContent h2,
+.boardRoomSectionContent h3,
+.boardRoomSectionContent h4,
+.boardRoomSectionContent p {
+    margin: 0;
+    font-weight: 300;
+    color: white;
+}
+
+.boardRoomSectionContent span {
+    color: white;
+}
+
+.boardRoomSectionContent > h2 {
+    font-size: 30px;
+    text-align: center;
+    line-height: 1;
+}
+
+.boardRoomSectionContent > p {
+    margin-top: 8px;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.1;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+}
+
+/* —— Lecture Library (matches cohort lecture library layout) —— */
+
+.lectureLibrarySection.boardRoomSectionContent {
+    gap: 18px;
+}
+
+.lectureLibraryEmpty {
+    margin: 0;
+    padding: 24px 4px;
+    color: #9fb7cc;
+    font-size: 15px;
+}
+
+.lectureLibraryPanel {
+    width: 100%;
+    margin-top: 8px;
+    padding: 36px 38px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #0a2c49;
+    border-radius: 12px;
+    height: 100%;
+}
+
+.lectureLibraryGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 28px;
+}
+
+.lectureLibraryCard {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 22px 20px 36px;
+    background-color: #05233c;
+    border: 3px solid #016efd;
+    border-radius: 22px;
+    box-sizing: border-box;
+    text-align: center;
+    cursor: pointer;
+}
+
+.lectureLibraryCard h3.lectureLibraryCardTitle {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 1.25;
+    color: white;
+    text-align: center;
+    margin: 0 0 18px;
+}
+
+.lectureLibraryCardTitleNum,
+.lectureLibraryCardTitleDot {
+    color: var(--secondColor);
+}
+
+.lectureLibraryThumb {
+    margin: 0 auto;
+    width: 70%;
+    max-height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #016efd;
+    box-sizing: border-box;
+}
+
+.lectureLibraryThumbFrame {
+    width: clamp(76px, 88%, 282px);
+    height: 130px;
+    border: 2px solid #016efd;
+    /* border-radius: 16px; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+}
+.lectureLibraryThumbMain{
+    display: flex;
+    justify-content: center;
+    height: auto;
+    align-items: center;
+}
+
+.lectureLibraryPlayGlyph {
+    color: var(--secondColor);
+    font-size: clamp(26px, 4vw, 38px);
+    margin-left: 5px;
+}
+.lectureLibraryPlayGlyph2{
+    font-size: 60px;
+    font-weight: 900;
+    margin-left: 10px;
+}
+
+.lectureLibraryMeta {
+    margin-top: 10px !important;
+    font-family: Shrikhand;
+    font-size: 15px;
+    font-weight: 300;
+    font-style: italic;
+    color: white;
+    text-align: center;
+}
+
+.lectureLibraryCardFooter {
+    margin-top: auto;
+    padding-top: 18px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    min-height: 26px;
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+.lectureLibraryStatus {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 15px;
+    color: white;
+}
+
+.lectureLibraryStatusDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #016efd;
+    flex-shrink: 0;
+}
+
+.lectureLibraryStatusWatched {
+    gap: 6px;
+}
+.lectureLibraryStatusWatched img{
+    width: 25px;
+}
+
+.lectureLibraryWatchedCheck {
+    width: 20px;
+    height: 20px;
+    color: #4ca626;
+    flex-shrink: 0;
+}
+
+.lectureLibraryCardAction {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 6px;
+    margin-bottom: -62px !important;
+    margin-top: 30px;
+}
+
+.lectureLibraryWatchBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 18px;
+    color: white;
+    background: #06233c;
+    border: 2px solid var(--secondColor);
+    padding: 10px 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.lectureLibraryWatchBtn:hover {
+    background: rgba(255, 140, 0, 0.08);
+}
+
+.lectureLibraryWatchBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.lectureLibraryDownloadBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 18px;
+    color: white;
+    background: #06233c;
+    border: 2px solid #016efd;
+    padding: 10px 20px;
+    cursor: pointer;
+    white-space: nowrap;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+}
+
+.lectureLibraryDownloadBtn:hover {
+    background: rgba(1, 110, 253, 0.12);
+}
+
+.lectureRecordingOverlayActions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    pointer-events: auto;
+}
+
+.lectureRecordingDownloadBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 14px;
+    color: #ffffff;
+    background: transparent;
+    border: 3px solid #016efd;
+    border-radius: 999px;
+    padding: 5px 14px;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.lectureRecordingDownloadBtn:hover {
+    border-color: var(--secondColor);
+    color: var(--secondColor);
+}
+
+@media (max-width: 900px) {
+    .lectureLibraryGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .lectureLibraryPanel {
+        padding: 20px 16px 40px;
+    }
+}
+
+/* —— Lecture Notes —— */
+
+.lectureNotesSection.boardRoomSectionContent {
+    gap: 18px;
+}
+
+.lectureNotesPanel {
+    width: 100%;
+    margin-top: 8px;
+    padding: 28px 30px 36px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #0a2c49;
+    border-radius: 12px;
+}
+
+.lectureNotesColumns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 32px;
+    align-items: start;
+}
+
+.lectureNotesColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+.lectureNotesColumn h3.lectureNotesColumnTitle {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 1.1;
+    color: white;
+    text-align: center;
+    margin: 0 0 14px;
+}
+
+.lectureNotesColumnBox {
+    width: 100%;
+    padding: 20px 18px 22px;
+    box-sizing: border-box;
+    background-color: #05233c;
+    border: 3px solid #016efd;
+    border-radius: 22px;
+}
+
+.lectureNotesColumnBox h4.lectureNotesTopic {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 1.25;
+    color: white;
+    text-align: center;
+    margin: 0 0 18px;
+    padding: 0;
+}
+
+.lectureNotesTopicAccent {
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.lectureNotesTopicDot {
+    color: var(--secondColor);
+}
+
+.lectureNotesResourceList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lectureNotesResourceItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px 12px;
+    padding: 12px 14px;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    border-radius: 16px;
+    background-color: #041d32;
+    box-sizing: border-box;
+}
+.lectureNoteResourcesItemFirst{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lectureNotesResourceIcon {
+    flex-shrink: 0;
+    color: #ffffff !important;
+    font-size: 28px !important;
+}
+.spanPapper{
+    font-style: normal;
+    font-size: 20px;
+}
+.lectureNotesResourceLabel {
+    min-width: 140px;
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    text-align: left;
+    line-height: 1.3;
+}
+
+.lectureNotesResourceActions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.lectureNotesActionBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 16px;
+    font-style: italic;
+    color: white;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 3px 15px;
+    cursor: pointer;
+    white-space: nowrap;
+    line-height: 1.1;
+}
+
+.lectureNotesActionBtn:hover {
+    background: rgba(255, 140, 0, 0.08);
+}
+
+@media (max-width: 900px) {
+    .lectureNotesColumns {
+        grid-template-columns: 1fr;
+    }
+
+    .lectureNotesPanel {
+        padding: 20px 16px 28px;
+    }
+
+    .lectureNotesResourceItem {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .lectureNotesResourceActions {
+        margin-left: 0;
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
+
+/* —— Assignments —— */
+
+.assignmentsSection.boardRoomSectionContent {
+    gap: 0px;
+    align-items: stretch;
+}
+
+.assignmentCardsMain{
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.assignmentsPanel {
+    width: 100%;
+    margin-top: 8px;
+    padding: 22px 28px 32px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #0a2c49;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.assignmentsPanelTop {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.assignmentsCompletedBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 15px;
+    font-style: italic;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 2px 12px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.assignmentsCompletedBtn:hover {
+    background: rgba(255, 140, 0, 0.08);
+}
+
+.assignmentsActiveHeading {
+    margin: 0 0 16px;
+    font-family: Shrikhand;
+    font-size: 22px;
+    font-weight: 300;
+    font-style: italic;
+    text-align: left;
+    line-height: 1.2;
+}
+
+.assignmentsActiveLabel {
+    color: #ffffff;
+    padding-left: 50px;
+}
+
+.assignmentsActiveStatus {
+    color: var(--secondColor);
+}
+
+.assignmentCard {
+    max-width: 550px;
+    width: 100%;
+    padding: 20px 22px 28px;
+    box-sizing: border-box;
+    background-color: #05233c;
+    border: 3px solid #016efd;
+    border-radius: 22px;
+    margin-top: 20px;
+    height: fit-content;
+}
+
+.assignmentCardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+
+}
+
+.assignmentDocIconWrap {
+    flex-shrink: 0;
+    font-size: 20px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.assignmentDocIcon {
+    color: #ffffff !important;
+    font-size: 32px !important;
+}
+
+.assignmentDocCorner {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 12px;
+    height: 12px;
+    background: #e53935;
+    border-radius: 0 2px 0 0;
+    clip-path: polygon(100% 0, 0 0, 100% 100%);
+}
+
+.assignmentCardHeaderTitle {
+    margin: 0;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    line-height: 1.2;
+    text-align: left;
+}
+
+.assignmentTitleBox {
+    margin-bottom: 14px;
+    padding: 10px 14px;
+    border: 2px solid var(--secondColor);
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin-top: 30px;
+}
+
+.assignmentTitleBox p {
+    margin: 0;
+    font-family: Poppins;
+    font-size: 17px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.assignmentDescriptionBox {
+    margin-bottom: 16px;
+    padding: 14px 16px;
+    background-color: #041d32;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+.assignmentDescriptionBox p {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    text-align: left;
+    line-height: 1.45;
+    text-align: center;
+}
+
+.assignmentMetaList {
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.assignmentMetaList li {
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    text-align: left;
+    line-height: 1.35;
+}
+
+.assignmentMetaKey {
+    font-weight: 700;
+    font-style: normal;
+    color: white !important;
+    font-family: Shrikhand;
+    font-weight: 300;
+
+}
+
+.assignmentFileInput {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.uploadAssignMainButton{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.assignmentUploadArea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 50%;
+    min-height: 100px;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    border-radius: 14px;
+    background: transparent;
+    cursor: pointer;
+}
+
+
+.assignmentUploadArea img{
+    width: 40px !important;
+}
+
+.assignmentUploadFileName {
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+    max-width: 100%;
+    word-break: break-word;
+}
+
+.assignmentSubmitWrap {
+    display: flex;
+    justify-content: center;
+}
+
+.assignmentSubmitBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 16px;
+    font-style: italic;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 15px;
+    padding: 3px 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.assignmentSubmitBtn:hover {
+    background: rgba(255, 140, 0, 0.08);
+}
+
+.assignmentSubmitBtn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.assignmentUploadThumb {
+    width: 100%;
+    height: 100%;
+    min-height: 80px;
+    max-height: 140px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.assignmentUploadThumbPdf {
+    width: 100%;
+    height: 100%;
+    min-height: 80px;
+    max-height: 140px;
+    border: none;
+    border-radius: 10px;
+    pointer-events: none;
+}
+
+.assignmentUploadPdfFallback {
+    font-family: Shrikhand;
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.assignmentSubmittedRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: 100%;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.assignmentSubmittedBox {
+    width: 80%;
+    padding: 10px 0px;
+    box-sizing: border-box;
+    border: 3px solid var(--secondColor);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    
+}
+
+.assignmentSubmittedRow img{
+    position: absolute;
+    right: 1%;
+}
+
+.assignmentSubmittedLine {
+    margin: 0;
+    font-family: Shrikhand;
+    font-size: 16px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    line-height: 19px;
+}
+
+.assignmentSubmittedFile {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    line-height: 1.35;
+    word-break: break-word;
+}
+
+.assignmentSubmittedTick {
+    width: 42px;
+    height: auto;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.assignmentsAwaitingFeedback {
+    color: #ffffff !important;
+}
+
+.assignmentsGradedLabel {
+    color: #ffffff !important;
+}
+
+.assignmentGradeBox {
+    width: 80%;
+    margin: 0 auto 20px;
+    box-sizing: border-box;
+    padding: 14px 18px;
+    border: 3px solid var(--secondColor);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.assignmentGradeRow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.assignmentGradeLabel {
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.assignmentGradeLabel span {
+    color: var(--secondColor);
+}
+
+.assignmentGradeValue {
+    font-family: Shrikhand;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--secondColor);
+    line-height: 1;
+}
+
+.assignmentFeedbackBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.assignmentFeedbackText {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.assignmentAwaitingGrade {
+    width: 80%;
+    margin: 0 auto 20px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    font-style: italic;
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    .assignmentsPanel {
+        padding: 18px 16px 24px;
+    }
+
+    .assignmentsPanelTop {
+        justify-content: center;
+    }
+
+    .assignmentCard {
+        max-width: 100%;
+    }
+
+    .assignmentsActiveHeading {
+        text-align: center;
+        font-size: 18px;
+    }
+}
+
+/* —— Assignments · Tutor view —— */
+
+.tutorAssignmentsBoard {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    background-color: #03182a;
+    height: 100%;
+    border: 5px solid rgba(1, 69, 121, 0.47);
+    border-radius: 18px;
+    padding: 22px 24px 28px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.createAssignmentUploadWrap{
+    display: flex;
+    flex-direction: row !important;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.tutorAssignmentsBoardTitle {
+    margin: 0 0 18px;
+    font-family: Shrikhand, cursive;
+    font-size: 26px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+}
+
+.tutorAssignmentsBoardTitle span {
+    color: var(--secondColor);
+}
+
+.tutorAssignmentsRow {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 22px;
+    flex-wrap: nowrap;
+}
+
+.tutorAssignmentCol {
+    flex: 0 0 auto;
+    width: min(460px, 42%);
+}
+
+.tutorSubmissionsCol {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tutorActionsCol {
+    flex: 0 0 auto;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tutorColHeading {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-size: 18px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+}
+
+.tutorColHeading span {
+    color: var(--secondColor);
+}
+
+/* Clickable assignment card */
+.tutorAssignmentCard {
+    margin-top: 0;
+    max-width: 100%;
+    cursor: pointer;
+    transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.tutorAssignmentCard:hover {
+    box-shadow: 0 0 20px rgba(1, 110, 253, 0.4);
+}
+
+.tutorAssignmentCard.is-open {
+    box-shadow: 0 0 22px rgba(1, 110, 253, 0.55);
+}
+
+.tutorAssignmentCardHeader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    position: relative;
+}
+
+.tutorAssignmentMenuBtn {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 26px;
+    border: 2px solid #016efd;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    line-height: 1;
+    background: transparent;
+}
+
+/* Submissions box */
+.tutorSubmissionsBox {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #016efd;
+    border-radius: 18px;
+    padding: 22px 24px 28px;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+}
+
+.tutorSubmissionProgress {
+    position: relative;
+    width: 100%;
+    height: 22px;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    overflow: hidden;
+    background-color: #041d32;
+}
+
+.tutorSubmissionProgressFill {
+    position: absolute;
+    inset: 0 auto 0 0;
+    height: 100%;
+    background: rgba(219, 92, 0, 0.35);
+}
+
+.tutorSubmissionProgressLabel {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Shrikhand, cursive;
+    font-size: 12px;
+    font-style: italic;
+    color: #ffffff;
+}
+
+.tutorSubmissionCount {
+    margin: 12px 0 18px;
+    font-family: Shrikhand, cursive;
+    font-size: 18px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+}
+
+.tutorSubmissionCount span {
+    color: var(--secondColor);
+}
+
+.tutorSubmissionList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tutorSubmissionStudentBtn {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    padding: 4px 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: Shrikhand, cursive;
+    font-size: 15px;
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--secondColor);
+    transition: background 0.15s ease;
+}
+
+.tutorSubmissionStudentBtn:hover {
+    background: rgba(1, 110, 253, 0.12);
+}
+
+.tutorSubmissionStudentBtn.is-active {
+    background: rgba(1, 110, 253, 0.2);
+}
+
+.tutorSubmissionStudentBtn.is-disabled {
+    cursor: default;
+}
+
+.tutorSubmissionStudentBtn.is-disabled:hover {
+    background: transparent;
+}
+
+.tutorStudentName {
+    color: #ffffff;
+}
+
+.tutorStudentSubmitted {
+    color: #ffffff;
+}
+
+.tutorStudentGraded {
+    color: #38d66b !important;
+}
+
+.tutorStudentGrade {
+    color: var(--secondColor) !important;
+}
+
+.tutorStudentAwaiting {
+    color: #2fd0e0 !important;
+}
+
+.tutorStudentNotSubmitted {
+    color: #ff5d5d !important;
+}
+
+/* Actions box */
+.tutorActionsBox {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #016efd;
+    border-radius: 18px;
+    padding: 14px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.tutorActionBtn {
+    width: 100%;
+    font-family: Shrikhand, cursive;
+    font-size: 12px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid #016efd;
+    border-radius: 999px;
+    padding: 4px 10px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s ease;
+}
+
+.tutorActionBtn:hover {
+    background: rgba(1, 110, 253, 0.15);
+}
+
+/* —— Grading dialog —— */
+
+.gradingDialog {
+    width: min(900px, 100%);
+    gap: 14px;
+}
+
+.gradingDialogTitle {
+    margin: 6px 0 0;
+    font-family: Shrikhand, cursive;
+    font-size: 20px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.35;
+}
+
+.gradingDialogStudentLine {
+    display: block;
+    margin-top: 2px;
+}
+
+.gradingDialogStudentName {
+    color: var(--secondColor);
+}
+
+.gradingDialogBody {
+    display: flex;
+    align-items: flex-start;
+    gap: 26px;
+}
+
+.gradingDialogLeft {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.gradingDialogRight {
+    flex: 0 0 auto;
+    width: 130px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.gradingDialogLabel {
+    margin: 6px 0 0;
+    font-family: Shrikhand, cursive;
+    font-size: 17px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: left;
+}
+
+.gradingDialogLabel--center {
+    text-align: center;
+}
+
+.gradingDialogLabel span {
+    color: var(--secondColor);
+}
+
+.gradingDialogSubmissionRow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.gradingDialogFileBox {
+    flex: 1 1 auto;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 2px solid var(--secondColor);
+    border-radius: 12px;
+    padding: 12px 16px;
+    background-color: #041d32;
+    color: #ffffff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    word-break: break-word;
+}
+
+.gradingDialogDownloadBtn {
+    flex: 0 0 auto;
+    font-family: Shrikhand, cursive;
+    font-size: 17px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 12px;
+    padding: 8px 20px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.gradingDialogDownloadBtn:hover {
+    background: rgba(219, 92, 0, 0.12);
+}
+
+.gradingDialogFeedback {
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid var(--secondColor);
+    border-radius: 16px;
+    background-color: #041d32;
+    color: #ffffff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    padding: 14px 16px;
+    resize: vertical;
+    min-height: 200px;
+}
+
+.gradingDialogFeedback:focus {
+    outline: none;
+    border-color: #016efd;
+}
+
+.gradingDialogFeedback::placeholder {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.gradingDialogGradeScale {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-size: 10px;
+    font-style: italic;
+    color: #ff3b3b;
+    text-align: center;
+    line-height: 1.3;
+    letter-spacing: 0.5px;
+}
+
+.gradingDialogGradeList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    align-items: center;
+}
+
+.gradingDialogGradeOption {
+    width: 64px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--secondColor);
+    border-radius: 12px;
+    background: transparent;
+    color: #ffffff;
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    font-style: italic;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.gradingDialogGradeOption:hover {
+    background: rgba(219, 92, 0, 0.12);
+}
+
+.gradingDialogGradeOption.is-selected {
+    background: var(--secondColor);
+    transform: scale(1.04);
+}
+
+.gradingDialogSubmitBtn {
+    align-self: center;
+    margin-top: 4px;
+    font-family: Shrikhand, cursive;
+    font-size: 20px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 14px;
+    padding: 8px 28px;
+    cursor: pointer;
+}
+
+.gradingDialogSubmitBtn:hover {
+    background: rgba(219, 92, 0, 0.12);
+}
+
+@media (max-width: 1000px) {
+    .tutorAssignmentsRow {
+        flex-wrap: wrap;
+    }
+
+    .tutorAssignmentCol {
+        width: 100%;
+    }
+
+    .tutorSubmissionsCol {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .tutorActionsCol {
+        width: 100%;
+        flex-basis: 100%;
+    }
+
+    .tutorActionsBox {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tutorActionBtn {
+        width: auto;
+    }
+}
+
+@media (max-width: 720px) {
+    .gradingDialogBody {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .gradingDialogRight {
+        width: 100%;
+    }
+
+    .gradingDialogGradeList {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* —— Lecture recording player (URL ?section=lecture-library&lecture=id) —— */
+
+.lectureLibraryThumbButton {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-align: center;
+}
+
+.lectureLibraryThumbButton:focus-visible {
+    outline: 2px solid var(--secondColor);
+    outline-offset: 3px;
+}
+
+.lectureRecordingPlayer.boardRoomSectionContent {
+    width: 100%;
+    margin: 0 auto;
+    gap: 20px;
+    padding: 10px 12px 28px;
+}
+
+.lectureRecordingBack {
+    align-self: flex-start;
+    font-family: Shrikhand;
+    font-size: 18px;
+    font-weight: 300;
+    color: white;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px 0;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.lectureRecordingBack:hover {
+    color: var(--secondColor);
+}
+
+.lectureRecordingTitle {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 1.15;
+    text-align: center;
+    color: white;
+    margin: 0;
+}
+
+.lectureRecordingTitleDot {
+    color: var(--secondColor);
+}
+
+.lectureRecordingShell {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.lectureRecordingVideoFrame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 6.5;
+    margin: 0 auto;
+    border: 2px solid #ffffff;
+    border-radius: 4px;
+    background: #0a2744;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.lectureRecordingVideoFrame:fullscreen,
+.lectureRecordingVideoFrame:-webkit-full-screen,
+.lectureRecordingVideoFrame.isFullscreen {
+    width: 100%;
+    height: 100%;
+    max-width: 100vw;
+    max-height: 100vh;
+    aspect-ratio: unset;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: #000;
+}
+
+.lectureRecordingVideoFrame:fullscreen .lectureRecordingVideo,
+.lectureRecordingVideoFrame:-webkit-full-screen .lectureRecordingVideo,
+.lectureRecordingVideoFrame.isFullscreen .lectureRecordingVideo {
+    object-fit: contain;
+}
+
+.lectureRecordingVideo {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    background: #0a2744;
+    cursor: pointer;
+}
+
+.lectureRecordingCenterPlay {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.lectureRecordingCenterPlayFrame {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(88px, 14vw, 120px);
+    height: clamp(70px, 11vw, 66px);
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    background: rgba(4, 29, 50, 0.35);
+}
+
+.lectureRecordingCenterPlayIcon {
+    color: var(--secondColor);
+    font-size: clamp(36px, 6vw, 48px);
+    margin-left: 6px;
+}
+
+.lectureRecordingOverlayBottom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 3;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 2px;
+    pointer-events: none;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 70%);
+}
+
+.lectureRecordingSpeeds,
+.lectureRecordingFsBtn {
+    pointer-events: auto;
+}
+
+.lectureRecordingSpeeds {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+}
+
+.lectureRecordingSpeedBtn {
+    font-family: Shrikhand;
+    font-size: 14px;
+    font-weight: 300;
+    font-style: normal;
+    color: #ffffff;
+    background: transparent;
+    border: 3px solid #016efd;
+    border-radius: 999px;
+    padding: 6px 14px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.lectureRecordingSpeedBtn.isActive {
+    border-color: var(--secondColor);
+    color: var(--secondColor);
+}
+
+.lectureRecordingFsBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    padding: 0;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+}
+.lectureRecordingFsBtn img{
+    width: 100%;
+}
+
+
+
+.lectureRecordingProgress {
+    position: relative;
+    width: 100%;
+    height: 32px;
+    margin-top: 0px;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    background: #041d32;
+    box-sizing: border-box;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.lectureRecordingProgressTrack {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    overflow: hidden;
+}
+
+.lectureRecordingProgressFill {
+    height: 100%;
+    background: var(--secondColor);
+    border-radius: inherit;
+    transition: width 0.08s linear;
+}
+
+.lectureRecordingProgressPct {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    font-family: Shrikhand;
+    font-size: 17px;
+    font-weight: 300;
+    pointer-events: none;
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0;
+}
+
+.lectureRecordingProgressPctNum {
+    color: #ffffff;
+}
+
+.lectureRecordingPctSym {
+    color: var(--secondColor);
+}
+
+.lectureRecordingPctSymOnFill {
+    color: #ffffff !important;
+}
+
+.lectureRecordingProgressDur {
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+    font-family: Shrikhand;
+    font-size: 12px;
+    font-weight: 300;
+    color: #ffffff;
+    pointer-events: none;
+}
+
+@media (max-width: 600px) {
+    .lectureRecordingTitle {
+        font-size: 22px;
+    }
+
+    .lectureRecordingSpeedBtn {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+
+    .lectureRecordingProgressPct {
+        font-size: 18px;
+    }
+
+    .lectureRecordingProgressDur {
+        font-size: 13px;
+        right: 12px;
+    }
+}
+
+.boardRoomSectionTopTabs {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.boardRoomSectionTopTabs button {
+    color: white;
+    background-color: #041d32;
+    border: 3px solid #ffffff;
+    border-radius: 16px;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 8px 26px;
+}
+
+.boardRoomSectionTopTabs button.activeTopTab {
+    border-color: var(--secondColor);
+}
+
+.boardRoomAnnouncementsWrapper {
+    width: 100%;
+    border: 3px solid #0a2c49;
+    border-radius: 12px;
+    margin-top: 24px;
+    padding: 26px 30px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.boardRoomAnnouncementsWrapper h3 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+    position: relative;
+    width: 100%;
+}
+
+.boardRoomAnnouncementsWrapper h3 button{
+    position: absolute;
+    right: 5px;
+    border: 2px solid #4ca626;
+    background-color:#041d32 ;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 18px;
+    color: white;
+    padding: 1px 10px;
+    border-radius: 10px;
+}
+
+.boardAnnouncementBodyHeader{
+    position: relative;
+    width: 100%;
+}
+.boardAnnouncementBodyHeaderButtons{
+    position: absolute;
+    top: -10px;
+    right: 0;
+    display: flex;
+    gap: 10px;
+    
+}
+.boardAnnouncementBodyHeaderButtons button{
+    color: white;
+    font-family: Shrikhand;
+    font-size: 15px;
+    background-color: #041d32;
+    border: 2px solid #4ca626;
+    padding: 1px 10px;
+    border-radius: 10px;
+}
+.boardAnnouncementBodyHeaderButtons button:nth-child(2){
+    border-color: #e53935;
+}
+
+.boardRoomAnnouncementsEmpty {
+    width: 100%;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.boardRoomAnnouncementDialogOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    background: rgba(0, 8, 18, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+.boardRoomAnnouncementDialog {
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+    background-color: #03182a;
+    border: 3px solid #016efd;
+    border-radius: 18px;
+    padding: 12px 28px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 0 24px rgba(1, 110, 253, 0.35);
+}
+
+.boardRoomAnnouncementDialogClose {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    width: 32px;
+    height: 32px;
+    border: none;
+    background: transparent;
+    color: #fff;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+}
+
+.boardRoomAnnouncementDialogTitle {
+    font-family: Shrikhand, cursive;
+    font-size: 28px;
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+    margin: 0 0 4px;
+}
+
+.boardRoomAnnouncementDialogTitle span {
+    color: var(--secondColor);
+}
+
+.boardRoomAnnouncementDialogField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    align-items: center;
+}
+
+.boardRoomAnnouncementDialogField > span {
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    color: #fff;
+    margin-left: 10px;
+}
+
+.boardRoomAnnouncementDialogField input,
+.boardRoomAnnouncementDialogField textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 3px solid var(--secondColor);
+    border-radius: 10px;
+    background-color: #041d32;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    padding: 12px 14px;
+    resize: vertical;
+}
+
+.boardRoomAnnouncementDialogField input:focus,
+.boardRoomAnnouncementDialogField textarea:focus {
+    outline: none;
+    border-color: #016efd;
+}
+
+.boardRoomAnnouncementDialogField input::placeholder,
+.boardRoomAnnouncementDialogField textarea::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.boardRoomAnnouncementDialogError {
+    width: 100%;
+    color: #ff6969 !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-align: center;
+}
+
+.boardRoomAnnouncementDialogSubmit {
+    align-self: center;
+    margin-top: 6px;
+    border: 3px solid var(--secondColor);
+    background-color: #041d32;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 18px;
+    color: #fff;
+    padding: 6px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.boardRoomAnnouncementDialogSubmit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.boardRoomAnnouncementDialogSubmit:not(:disabled):hover {
+    background-color: #0a2c49;
+}
+
+.boardRoomAnnouncementList {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.boardRoomAnnouncementCard {
+    width: 100%;
+    border: 3px solid #016efd;
+    border-radius: 26px;
+    padding: 18px 20px 10px 10px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background-color: #05233c;
+    margin-bottom: 30px;
+}
+
+.boardRoomAnnouncementAuthor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 120px;
+    gap: 6px;
+}
+
+.boardRoomAnnouncementAuthor svg {
+    color: #8bb6ff;
+    font-size: 22px;
+}
+
+.boardRoomAnnouncementAuthor img:nth-child(1) {
+    width: 40px;
+    height: 25px;
+    object-fit: contain;
+}
+.boardRoomAnnouncementAuthor img:nth-child(2) {
+    width: 60px;
+    height: 46px;
+    border-radius: 30px;
+    object-fit: fill;
+    border: 2px solid #8bb6ff;
+}
+.bpoardRoomImg{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.boardRoomAnnouncementAuthor p {
+    border: 2px solid #016efd;
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: 22px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.boardRoomAnnouncementBody {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.boardRoomAnnouncementBody h4 {
+    text-align: center;
+    font-size: 30px;
+    line-height: 1;
+}
+
+.boardRoomAnnouncementBody p {
+    margin-top: 8px;
+    font-size: 20px;
+    line-height: 1.1;
+    text-align: center;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.boardRoomAnnouncementBody span {
+    margin-top: 8px;
+    width: 100%;
+    text-align: right;
+    font-size: 20px;
+    color: white;
+}
+
+.boardRoomSimpleSection {
+    width: 100%;
+    min-height: 100%;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-family: Shrikhand;
+    text-align: center;
+    gap: 14px;
+    padding: 24px;
+    box-sizing: border-box;
+}
+.boardRoomSection {
+    height: 100%;
+    transition: all 0.5s ease;
+}
+
+.boardRoomSectionNo2 {
+    height: 100%;
+    background: radial-gradient(ellipse at center, #0a3d1a 0%, transparent 70%);
+    border-radius: 12px;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: all 0.5s ease;
+}
+
+.liveLectureTimerRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+.timerUnitWrapper {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.timerRollingContainer {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    height: 1.2em;
+    vertical-align: baseline;
+}
+
+.timerRollingCurrent {
+    display: inline-block;
+    color: var(--secondColor) !important;
+}
+
+.timerRollingGhost {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: var(--secondColor) !important;
+}
+
+.timerUnitLabel {
+    color: white !important;
+}
+
+.timerDotSeparator {
+    color: var(--secondColor) !important;
+    margin: 0 2px;
+}
+
+.liveLectureJoinButton {
+    margin-top: 20px;
+}
+
+.liveLectureJoinButton button {
+    background-color: #4ca626;
+    border: 3px solid #4ca626;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 10px 40px;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.liveLectureJoinButton button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(76, 166, 38, 0.5);
+}
+
+.roomOpenText span {
+    color: #4ca626 !important;
+}
+
+/* —— Live video call (when ≤10 min remain; timer keeps running in UI) —— */
+
+.boardRoomSimpleSectionLiveCall {
+    align-items: stretch;
+    text-align: left;
+    padding: 12px;
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.liveVideoCallRoot {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 100%;
+   height:100%;
+    gap: 0;
+    overflow: hidden;
+}
+.liveVideoStudentsCount{
+    width: 71%;
+    display: flex;
+    justify-content: end;
+    margin-top: 5px;
+    font-size: 15px;
+}
+.liveVideoCallHeader{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.liveVideoCallRoot2 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    height: 100%;
+    gap: 0;
+    overflow: hidden;
+    flex: 1;
+    min-height: 0;
+}
+
+.liveVideoFullscreenHost {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    overflow: hidden;
+}
+
+.liveVideoCallWorkspace {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    gap: 0;
+}
+
+.liveVideoFullscreenTopBar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    padding: 10px 12px;
+    background: #03182a;
+    border-bottom: 2px solid #134064;
+    gap: 12px;
+}
+
+.liveVideoFullscreenTopSpacer {
+    width: 44px;
+    flex-shrink: 0;
+}
+
+.liveVideoFullscreenTopCenter {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 0;
+}
+
+.liveVideoFullscreenTopCenter .liveVideoStudentsCount.liveVideoStudentsCount1 {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    justify-content: center;
+    text-align: center;
+}
+
+.liveVideoExitFullscreenBtn {
+    flex-shrink: 0;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    border: 2px solid var(--secondColor);
+    background: #041d32;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.liveVideoExitFullscreenBtn svg {
+    font-size: 26px;
+}
+
+.liveVideoCallStage {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    background-color: #05233c;
+    border: 2px solid #d4d4d4;
+    border-radius: 0 !important;
+}
+
+.liveVideoCallLectureTimerBar {
+    flex-shrink: 0;
+    padding: 10px 12px 12px;
+    background: #05233c;
+    border-bottom: 2px solid #8a098a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.liveVideoCallLectureTimerLabel {
+    font-family: Poppins;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.liveLectureTimerRowEmbed {
+    margin: 0;
+}
+
+.liveVideoCallStudentsStrip {
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+    gap: 5px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    flex-shrink: 0;
+    position: relative;
+}
+.lectureMoreStudents{
+    position: absolute;
+    right: 20px;
+    top: 10%;
+}
+
+.liveVideoCallStudentTile {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 10px 8px;
+    border: 2px solid #0a2c49;
+    min-width: 102px;
+    min-height: 72px;
+}
+
+.liveVideoCallMainArea {
+    flex: 1;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+}
+
+.liveVideoEnterFullscreenBtn {
+    position: absolute;
+    bottom: -10px;
+    right: 0px;
+    z-index: 4;
+    width: 20px;
+    height: 44px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    background: transparent;
+    border: none;
+}
+
+.liveVideoEnterFullscreenBtn img {
+    width: 100%;
+}
+
+.liveVideoFullscreenHost:fullscreen,
+.liveVideoFullscreenHost:-webkit-full-screen {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    max-height: 100vh;
+    background: #020d18;
+    box-sizing: border-box;
+}
+
+.liveVideoFullscreenHost:fullscreen .liveVideoCallRoot2,
+.liveVideoFullscreenHost:-webkit-full-screen .liveVideoCallRoot2 {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.liveVideoFullscreenHost:fullscreen .liveVideoCallWorkspace,
+.liveVideoFullscreenHost:-webkit-full-screen .liveVideoCallWorkspace {
+    flex: 1;
+    min-height: 0;
+    align-items: stretch;
+}
+
+.liveVideoFullscreenHost:fullscreen .liveVideoCallChatSidebar.isOpen,
+.liveVideoFullscreenHost:-webkit-full-screen .liveVideoCallChatSidebar.isOpen {
+    align-self: stretch;
+    height: auto;
+    min-height: 0;
+}
+
+.liveVideoFullscreenHost.isVideoFullscreen .liveVideoCallToolbarInline,
+.liveVideoFullscreenHost:fullscreen .liveVideoCallToolbarInline,
+.liveVideoFullscreenHost:-webkit-full-screen .liveVideoCallToolbarInline {
+    display: none !important;
+}
+
+.liveVideoFullscreenHost.isVideoFullscreen .liveVideoCallToolbarFullscreen,
+.liveVideoFullscreenHost:fullscreen .liveVideoCallToolbarFullscreen,
+.liveVideoFullscreenHost:-webkit-full-screen .liveVideoCallToolbarFullscreen {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: space-between;
+    padding: 12px 16px;
+    flex-shrink: 0;
+}
+
+.liveVideoFullscreenHost.isVideoFullscreen .liveVideoCallToolbarFullscreen .liveVideoCallToolBtn,
+.liveVideoFullscreenHost:fullscreen .liveVideoCallToolbarFullscreen .liveVideoCallToolBtn,
+.liveVideoFullscreenHost:-webkit-full-screen .liveVideoCallToolbarFullscreen .liveVideoCallToolBtn {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    max-width: none;
+}
+
+.liveVideoCallScreenShare {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    border-radius: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 24px;
+}
+
+.liveVideoCallScreenShareLabel {
+    font-family: Shrikhand;
+    font-size: 22px;
+    font-weight: 300;
+    color: var(--secondColor);
+    margin: 0;
+}
+
+.liveVideoCallScreenShareHint {
+    font-family: Poppins;
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.65);
+    margin: 0;
+    text-align: center;
+    max-width: 420px;
+}
+
+.liveKitMeetingEmbed {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    flex: 1;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.liveKitMeetingEmbed .lk-video-conference {
+    height: 100%;
+}
+
+.liveKitMeetingPlaceholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    width: 100%;
+    min-height: 200px;
+}
+
+.liveKitMeetingPlaceholder p {
+    font-family: Poppins;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0;
+}
+
+/* LiveKit room provider wrapper: keep it transparent to layout so the existing
+   stage/fullscreen flex rules still apply to .liveVideoCallRoot2. */
+.liveKitCustomRoom {
+    display: contents;
+}
+
+/* Participant tile media (shared by strip tiles and tutor PIP) */
+.liveTileMedia {
+    width: 84px;
+    height: 54px;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #041d32;
+}
+
+.liveTileMediaTutor {
+    width: 156px;
+    height: 88px;
+    border-radius: 8px;
+}
+
+.liveTileVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Main lecture stage video */
+.liveMainStageVideoWrap {
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #020d18;
+    overflow: hidden;
+}
+
+.liveMainStageVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.liveVideoCallScreenShare:has(.liveMainStageVideoWrap) {
+    padding: 0;
+}
+
+.liveMainStageEmpty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    text-align: center;
+}
+
+.liveVideoCallChatEmpty {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 12px;
+}
+
+.liveVideoCallChatEmpty p {
+    font-family: Poppins;
+    font-size: 13px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+}
+
+.liveVideoCallTutorInner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 12px 12px;
+    border-radius: 12px;
+    border: 3px solid #0a2c49;
+    min-width: 180px;
+    min-height: 120px; 
+}
+
+.liveVideoCallAvatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #016efd, #8a098a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    border: 2px solid #8bb6ff;
+}
+
+.liveVideoCallAvatarTutor {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+}
+
+.liveVideoCallName {
+    font-family: Shrikhand;
+    font-size: 13px;
+    font-weight: 300;
+    color: white;
+    white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.liveVideoCallToolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 10px;
+    flex-shrink: 0;
+}
+
+/* Same element has .liveVideoCallToolbar + .liveVideoCallToolbarFullscreen; base rule above would show both — hide FS bar until fullscreen */
+.liveVideoCallToolbar.liveVideoCallToolbarFullscreen {
+    display: none !important;
+}
+
+.liveVideoCallToolBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 72px;
+    width: 20%;
+    padding: 3px 10px;
+    border-radius: 20px;
+    border: 2px solid #016efd;
+    background: #041d32;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 15px;
+    font-weight: 300;
+    cursor: pointer;
+    gap: 5px;
+}
+.liveVideoCallToolBtn span{
+    color: white;
+}
+
+.liveVideoCallToolBtn svg {
+    font-size: 22px;
+}
+
+.liveVideoCallToolBtn.isOff {
+    border-color: #5a6570;
+    opacity: 0.9;
+}
+
+.liveVideoCallToolBtn.isActive {
+    border-color: var(--secondColor);
+    box-shadow: 0 0 0 1px var(--secondColor);
+}
+
+
+
+.liveVideoCallLeave:hover {
+    background: #5c1f1f;
+}
+
+.liveVideoCallChatSidebar {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    background: #06233c;
+    border: 2px solid #016efd;
+    transition: width 0.25s ease, min-width 0.25s ease;
+    overflow: hidden;
+    margin-left: 10px;
+}
+
+.liveVideoCallChatSidebar.isOpen {
+    width: min(300px, 34vw);
+    min-width: 240px;
+}
+
+.liveVideoCallChatSidebar.isCollapsed {
+    width: 48px;
+    min-width: 48px;
+    align-items: center;
+}
+
+.liveVideoCallChatPeek {
+    flex-shrink: 0;
+    width: 40px;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid var(--secondColor);
+    background: #041d32;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+}
+
+.liveVideoCallChatPeek svg {
+    font-size: 22px;
+}
+
+.liveVideoCallChatSidebar.isCollapsed .liveVideoCallChatHeader,
+.liveVideoCallChatSidebar.isCollapsed .liveVideoCallChatMessages,
+.liveVideoCallChatSidebar.isCollapsed .liveVideoCallChatComposer,
+.liveVideoCallChatSidebar.isCollapsed .meetingChatHostBar {
+    display: none;
+}
+
+.meetingChatHostBar {
+    display: flex;
+    justify-content: center;
+    padding: 0 12px 8px;
+    flex-shrink: 0;
+}
+
+.meetingChatToggleBtn {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 13px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 3px 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.meetingChatToggleBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.meetingChatNotice {
+    margin: auto;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.liveVideoCallChatHeader {
+    padding: 12px 14px;
+    flex-shrink: 0;
+}
+
+.liveVideoCallChatHeader h4 {
+    margin: 0;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    text-align: center;
+}
+
+.liveVideoCallChatMessages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 0;
+}
+
+.liveVideoCallChatBubble {
+    border-radius: 12px;
+    padding: 8px 10px;
+    background: #05233c;
+    border: 2px solid #134064;
+}
+
+.liveVideoCallChatBubble.isSelf {
+    border-color: var(--secondColor);
+    align-self: flex-end;
+    max-width: 92%;
+}
+
+.liveVideoCallChatAuthor {
+    font-family: Shrikhand;
+    font-size: 15px;
+    color: var(--secondColor);
+}
+
+.liveVideoCallChatBubble p {
+    margin: 4px 0 0;
+    font-family: Poppins;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    font-style: italic;
+    color: white;
+    text-align: left;
+}
+
+.liveVideoCallChatComposer {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap: 8px;
+    padding: 10px;
+    border-top: 2px solid #134064;
+    flex-shrink: 0;
+}
+
+.liveVideoCallChatComposer input {
+    /* flex: 1; */
+    width: 90%;
+    /* min-width: 0; */
+    border-radius: 999px;
+    border: 2px solid #016efd;
+    background: #041d32;
+    color: white;
+    padding: 8px 14px;
+    font-family: Poppins;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+    outline: none;
+}
+
+.liveVideoCallChatComposer button {
+    border-radius: 999px;
+    border: 2px solid var(--secondColor);
+    background: #041d32;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 14px;
+    padding: 2px 16px;
+    cursor: pointer;
+    width: 100px;
+}
+
+@media (max-width: 900px) {
+    .liveVideoCallRoot {
+        flex-direction: column;
+        min-height: auto;
+    }
+
+    .liveVideoCallWorkspace {
+        flex-direction: column;
+    }
+
+    .liveVideoCallChatSidebar.isOpen {
+        width: 100%;
+        min-width: 0;
+        border-left: 0;
+        border-top: 2px solid #134064;
+        max-height: 280px;
+    }
+
+    .liveVideoCallChatSidebar.isCollapsed {
+        width: 100%;
+        min-width: 0;
+        max-height: 44px;
+    }
+
+    .liveVideoStudentsCount {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .liveNextLectureCourse2 {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .liveVideoCallToolbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .liveVideoCallToolBtn {
+        width: auto;
+        min-width: 64px;
+        flex: 0 0 auto;
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .boardRoomAnnouncementsWrapper h3 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .boardRoomAnnouncementsWrapper h3 button {
+        position: static;
+        right: auto;
+        align-self: center;
+    }
+
+    .boardAnnouncementBodyHeaderButtons {
+        position: static;
+        top: auto;
+        right: auto;
+        justify-content: center;
+        margin-top: 8px;
+        flex-wrap: wrap;
+    }
+}
+
+.boardRoomSimpleSection h3 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 300;
+}
+.liveLectureRoomSubatitle p{
+    font-family: Poppins;
+    font-weight: 600 !important;
+    font-style: italic;
+}
+
+.boardRoomSimpleSection p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 300;
+}
+.liveLectureRoomTimerSection{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.liveNextLectureCourse{
+    width: fit-content;
+    background-color: #05233c;
+    border: 3px solid #8a098a;
+    padding: 10px 30px;
+}
+.liveNextLectureCourse2{
+    margin-top: 15px;
+    padding: 10px 25px;
+    width: 50%;
+}
+.liveLectureRoomOpenMessage{
+    margin-top: 30px;
+}
+.liveLectureRoomOpenMessage button{
+    background-color: #05233c;
+    border: 3px solid var(--secondColor);
+    color: white;
+    font-family: Shrikhand;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 5px 20px;
+    margin-top: 5px;
+}
+
+
+
+.boardRoomEmptyState p {
+    text-align: center;
+    font-size: 20px;
+}
+
+.boardRoomDiscussionWrapper {
+    width: 100%;
+    border: 3px solid #0a2c49;
+    border-radius: 16px;
+    margin-top: 24px;
+    padding: 22px 26px 26px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.boardRoomDiscussionWrapper h3 {
+    font-size: 30px;
+    line-height: 1;
+    text-align: center;
+}
+
+.boardRoomDiscussionWrapper > p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.boardRoomDiscussionComposer {
+    width: 100%;
+    border: 2px solid #0a2c49;
+    border-radius: 26px;
+    padding: 12px 18px 16px;
+    box-sizing: border-box;
+}
+
+.boardRoomDiscussionComposerInput {
+    width: 100%;
+    border: 2px solid #016efd;
+    border-radius: 28px;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 8px 16px;
+    box-sizing: border-box;
+}
+
+.boardRoomDiscussionComposerInput img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #8bb6ff;
+}
+
+.boardRoomDiscussionComposerInput input {
+    flex: 1;
+    background: transparent;
+    border: 0;
+    color: white;
+    font-size: 20px;
+    font-family: Poppins;
+    font-style: italic;
+    font-weight: 600;
+    outline: none;
+}
+
+.boardRoomDiscussionComposer button {
+    margin-top: 10px;
+    margin-left: auto;
+    display: block;
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    background-color: #04233f;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    padding: 2px 32px;
+
+}
+
+.boardRoomDiscussionCard {
+    width: 100%;
+    border: 3px solid #0a2c49;
+    border-radius: 28px;
+    padding: 16px 18px 10px 10px;
+    box-sizing: border-box;
+    display: flex;
+    gap: 18px;
+    background-color: #06233c;
+}
+
+.boardRoomDiscussionAvatar img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #8bb6ff;
+    margin-top: -10px;
+}
+
+.boardRoomDiscussionBody {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.boardRoomDiscussionAuthorLine {
+    font-size: 24px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+
+
+.boardRoomDiscussionAuthorLine span:last-child {
+    color: var(--secondColor);
+}
+
+.boardRoomDiscussionMessage {
+    margin-top: 8px;
+    font-size: 20px;
+    line-height: 1.15;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic;
+    margin-top: 13px !important;
+    text-align: center;
+}
+
+.boardRoomDiscussionActions {
+    margin-top: 12px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin-top: 20px;
+}
+
+.boardRoomDiscussionActions button {
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    background-color: #041d32;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    line-height: 1;
+    padding: 5px 15px;
+}
+
+.boardRoomDiscussionLike {
+    display: inline-flex;
+    align-items: end;
+    gap: 7px;
+    font-size: 20px;
+    color: white;
+}
+
+.boardRoomDiscussionLike svg {
+    font-size: 25px;
+    color: white;
+    fill: white;
+}
+
+.boardRoomDiscussionLike span {
+    color: white;
+    font-family: Shrikhand;
+    font-style: normal;
+    font-size: 15px;
+    line-height: 1px;
+    margin-left: -5px;
+}
+
+.boardRoomDiscussionDate {
+    margin-top: 8px;
+    align-self: flex-end;
+    font-size: 15px;
+}
+
+.boardRoomDiscussionReplyCard {
+    width: calc(100% - 160px);
+    margin-left: 160px;
+    border: 3px solid #0a2c49;
+    border-radius: 28px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background-color: #06233c;
+}
+
+.boardRoomDiscussionReplyBody h4 {
+    font-size: 20px;
+    line-height: 1;
+}
+
+.boardRoomDiscussionReplyBody p {
+    margin-top: 8px;
+    font-size: 20px;
+    line-height: 1.15;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.boardRoomPinnedWrapper {
+    width: 100%;
+    border: 3px solid #0a2c49;
+    border-radius: 16px;
+    margin-top: 24px;
+    padding: 22px 26px 26px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+}
+
+.boardRoomPinnedWrapper h3 {
+    font-size: 30px;
+    line-height: 1;
+    text-align: center;
+}
+
+.boardRoomPinnedWrapper > p {
+    text-align: center;
+    font-size: 20px;
+    line-height: 1;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.boardRoomPinnedGrid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7%;
+}
+
+.boardRoomPinnedCard {
+    border: 3px solid #a218d9;
+    border-radius: 28px;
+    background: #041e35;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 20px;
+    box-sizing: border-box;
+}
+
+.boardRoomPinnedIcon {
+    font-size: 36px;
+    color: white;
+    height: fit-content;
+    line-height: 0.5;
+}
+
+.boardRoomPinnedCard h4 {
+    margin-top: 8px;
+    font-size: 24px !important;
+    text-align: center;
+}
+
+.boardRoomPinnedCard h4 span {
+    color: var(--secondColor);
+}
+
+.boardRoomPinnedDescription {
+    margin-top: 18px;
+    text-align: center;
+    font-size: 18px !important;
+    line-height: 1.12;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic !important;
+    margin-top: 20px !important;
+    margin-bottom: 10px !important;
+}
+
+.boardRoomPinnedMeta {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 13px !important;
+    font-style: normal !important;
+    font-weight: 300 !important;
+}
+
+.boardRoomPinnedMeta u {
+    text-underline-offset: none;
+}
+
+.boardRoomPinnedCard button {
+    margin-top: 16px;
+    border: 3px solid var(--secondColor);
+    background: transparent;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    line-height: 1;
+    padding: 7px 22px;
+}
+
+@media (max-width: 1700px) {
+    .boardRoomSectionContent > h2 {
+        font-size: 30px;
+    }
+
+    .boardRoomSectionContent > p {
+        font-size: 20px;
+    }
+
+    .boardRoomSectionTopTabs button {
+        font-size: 20px;
+    }
+
+    .boardRoomAnnouncementsWrapper h3 {
+        font-size: 28px;
+    }
+
+    .boardRoomAnnouncementBody h4 {
+        font-size: 20px;
+    }
+
+    .boardRoomAnnouncementBody p {
+        font-size: 17px;
+    }
+
+    .boardRoomAnnouncementBody span {
+        font-size: 13px;
+    }
+
+    .boardRoomAnnouncementAuthor p {
+        font-size: 16px;
+    }
+
+    .boardRoomDiscussionWrapper h3 {
+        font-size: 30px;
+    }
+
+    .boardRoomDiscussionWrapper > p {
+        font-size: 20px;
+    }
+
+    .boardRoomDiscussionComposerInput input {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionComposer button {
+        font-size: 15px;
+    }
+
+    .boardRoomDiscussionAuthorLine {
+        font-size: 15px;
+    }
+
+    .boardRoomDiscussionMessage {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionActions button {
+        font-size: 15px;
+    }
+
+    .boardRoomDiscussionDate {
+        font-size: 15px;
+    }
+
+    .boardRoomDiscussionReplyBody h4 {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionReplyBody p {
+        font-size: 18px;
+    }
+
+    .boardRoomPinnedWrapper h3 {
+        font-size: 30px;
+    }
+
+    .boardRoomPinnedWrapper > p {
+        font-size: 20px;
+    }
+
+    .boardRoomPinnedCard h4 {
+        font-size: 30px;
+    }
+
+    .boardRoomPinnedDescription {
+        font-size: 20px;
+    }
+
+    .boardRoomPinnedMeta {
+        font-size: 15px;
+    }
+
+    .boardRoomPinnedCard button {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .boardRoomSectionContent > h2 {
+        font-size: 36px;
+    }
+
+    .boardRoomSectionContent > p {
+        font-size: 20px;
+    }
+
+    .boardRoomSectionTopTabs {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .boardRoomSectionTopTabs button {
+        font-size: 18px;
+        padding: 8px 16px;
+    }
+
+    .boardRoomAnnouncementsWrapper {
+        padding: 18px 14px;
+    }
+
+    .boardRoomAnnouncementsWrapper h3 {
+        font-size: 30px;
+    }
+
+    .boardRoomAnnouncementCard {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        border-radius: 18px;
+    }
+
+    .boardRoomAnnouncementAuthor {
+        min-width: 0;
+    }
+
+    .boardRoomAnnouncementBody h4 {
+        font-size: 28px;
+    }
+
+    .boardRoomAnnouncementBody p {
+        font-size: 17px;
+    }
+
+    .boardRoomAnnouncementBody span {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .boardRoomDiscussionWrapper {
+        padding: 16px 12px;
+    }
+
+    .boardRoomDiscussionWrapper h3 {
+        font-size: 30px;
+    }
+
+    .boardRoomDiscussionWrapper > p {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionComposerInput {
+        min-height: 56px;
+        gap: 10px;
+        padding: 7px 10px;
+    }
+
+    .boardRoomDiscussionComposerInput img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .boardRoomDiscussionComposerInput input {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionComposer button {
+        font-size: 18px;
+        padding: 5px 20px 7px;
+    }
+
+    .boardRoomDiscussionCard {
+        border-radius: 18px;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .boardRoomDiscussionAvatar img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .boardRoomDiscussionAuthorLine {
+        font-size: 14px;
+    }
+
+    .boardRoomDiscussionMessage {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionActions {
+        gap: 14px;
+    }
+
+    .boardRoomDiscussionActions button {
+        font-size: 18px;
+        padding: 5px 16px 7px;
+    }
+
+    .boardRoomDiscussionLike {
+        font-size: 16px;
+    }
+
+    .boardRoomDiscussionLike svg {
+        font-size: 18px;
+    }
+
+    .boardRoomDiscussionDate {
+        font-size: 14px;
+    }
+
+    .boardRoomDiscussionReplyCard {
+        width: calc(100% - 56px);
+        margin-left: 56px;
+        border-radius: 18px;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .boardRoomDiscussionReplyBody h4 {
+        font-size: 20px;
+    }
+
+    .boardRoomDiscussionReplyBody p {
+        font-size: 18px;
+    }
+
+    .boardRoomPinnedWrapper {
+        padding: 16px 12px;
+    }
+
+    .boardRoomPinnedWrapper h3 {
+        font-size: 30px;
+    }
+
+    .boardRoomPinnedWrapper > p {
+        font-size: 18px;
+    }
+
+    .boardRoomPinnedGrid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .boardRoomPinnedCard {
+        min-height: 220px;
+        border-radius: 18px;
+        padding: 16px;
+    }
+
+    .boardRoomPinnedIcon {
+        font-size: 30px;
+    }
+
+    .boardRoomPinnedCard h4 {
+        font-size: 28px;
+    }
+
+    .boardRoomPinnedDescription {
+        margin-top: 10px;
+        font-size: 18px;
+    }
+
+    .boardRoomPinnedMeta {
+        font-size: 14px;
+    }
+
+    .boardRoomPinnedCard button {
+        font-size: 18px;
+        padding: 6px 14px 8px;
+    }
+}
+
+.tutorInputImages{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.tutorInputImages img{
+    border: none;
+}
+.tutorInputImages img:nth-child(1){
+    width: 30px;
+    height: auto;
+}
+.tutorInputImages img:nth-child(2){
+    width: 60px;
+    height: 50px;
+    border-radius: 22px;
+}
+.discussionTutotInputMain p{
+    border: 2px solid #016efd !important;
+    padding: 2px 5px;
+    border-radius: 13px;
+}
+.discussionTutotInputMain{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.boardRoomMessagesTopMain{
+    display: flex;
+    justify-content: space-between;
+}
+.boardRoomMessagesTopMain button{
+    background-color: #03182a;
+    color: white;
+    border: 2px solid red;
+    padding: 2px 13px;
+    font-family: Shrikhand;
+    font-style: normal;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.boardRoomMessagesTopMain button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.boardRoomDiscussionCard--tutor {
+    border-color: var(--secondColor);
+}
+
+.boardRoomDiscussionComposer button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Pinned resources header + Pin to Cohort button */
+.boardRoomPinnedHeader {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.boardRoomPinnedHeader h3 {
+    margin: 0;
+}
+
+.boardRoomPinToCohortBtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #04233f;
+    color: white;
+    border: 3px solid #2bd24d;
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 6px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.boardRoomPinToCohortBtn:hover {
+    background-color: #0a2c49;
+}
+
+.boardRoomPinnedCard--unpinned {
+    opacity: 0.55;
+}
+
+.boardRoomPinnedActions {
+    margin-top: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.boardRoomPinnedActions .boardRoomPinnedOpenLink,
+.boardRoomPinnedActions button {
+    margin-top: 0 !important;
+    border: 3px solid var(--secondColor);
+    background: transparent;
+    color: white;
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    line-height: 1;
+    padding: 6px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boardRoomPinnedActions .boardRoomPinnedOpenLink:hover,
+.boardRoomPinnedActions button:hover:not(:disabled) {
+    background-color: rgba(255, 140, 0, 0.08);
+}
+
+.boardRoomPinnedActions button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.boardRoomPinnedActions .boardRoomPinnedUnpinBtn {
+    border-color: #2bd24d;
+}
+
+.boardRoomPinnedActions .boardRoomPinnedDeleteBtn {
+    border-color: #ff4d4d;
+}
+
+/* Resource dialog upload box */
+.boardRoomResourceUploadBox {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.boardRoomResourceUploadFile {
+    border: 1px solid white;
+    border-radius: 10px;
+    background-color: #041d32;
+    color: #fff;
+    font-family: Shrikhand, cursive;
+    font-size: 14px;
+    padding: 12px 14px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    overflow: hidden;
+    word-break: break-all;
+    width: 45%;
+}
+
+.boardRoomResourceUploadFile input[type="file"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.boardRoomResourceUploadFile img{
+    width: 30px;
+}
+
+.boardRoomResourceUploadOr {
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+    flex-shrink: 0;
+    display: none;
+}
+
+.boardRoomResourceUploadLink {
+    box-sizing: border-box;
+    border: 3px solid var(--secondColor);
+    border-radius: 10px;
+    background-color: #041d32;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    padding: 12px 14px;
+    width: 100%;
+}
+
+.boardRoomResourceUploadLink:focus {
+    outline: none;
+    border-color: #016efd;
+}
+
+.boardRoomResourceUploadLink::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+/* Confirm dialog */
+.boardRoomConfirmDialog {
+    max-width: 460px;
+    text-align: center;
+}
+
+.boardRoomConfirmDialogMessage {
+    margin: 0 !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 16px !important;
+    font-style: italic !important;
+    font-weight: 500 !important;
+}
+
+.boardRoomConfirmDialogActions {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+}
+
+.boardRoomConfirmDialogCancel,
+.boardRoomConfirmDialogConfirm {
+    border: 3px solid var(--secondColor);
+    background-color: #041d32;
+    color: #fff;
+    font-family: Shrikhand, cursive;
+    font-size: 17px;
+    padding: 6px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.boardRoomConfirmDialogConfirm {
+    border-color: #ff4d4d;
+}
+
+.boardRoomConfirmDialogCancel:disabled,
+.boardRoomConfirmDialogConfirm:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+    .boardRoomPinnedHeader {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .boardRoomPinToCohortBtn {
+        position: static;
+    }
+}
+
+.uploadNotesButton{
+    display: flex;
+    justify-content: end;
+}
+
+.plusButton{
+    background-color: transparent;
+    border: 2px solid #2bd24d;
+    color: white;
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    font-weight: 300;
+    padding: 2px 10px;
+    border-radius: 10px;
+}
+
+.notesActionB{
+    display: flex;
+    gap: 10px;
+    margin-right: 20px;
+}
+.notesActionB button{
+    border-color: red;
+}
+
+.lectureNotesHiddenInput {
+    display: none;
+}
+
+.lectureNotesEmpty {
+    width: 100%;
+    margin: 8px 0 0;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.lectureNotesNoFiles {
+    margin: 0;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    font-style: italic;
+    color: var(--secondColor) !important;
+}
+
+.lectureNotesActionBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+a.lectureNotesActionBtn {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.lectureNotesDialog {
+    width: min(520px, 92vw);
+}
+
+.lectureNotesDialogHint {
+    margin-left: 10px;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    color: var(--secondColor);
+}
+
+.lectureNotesDialogFilePicker {
+    width: 50%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: #03182a;
+    border: 2px solid var(--secondColor);
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    padding: 16px 14px;
+    cursor: pointer;
+    text-align: center;
+    transition: border-color 0.2s ease;
+}
+
+.lectureNotesDialogFilePicker:hover {
+    border-color: #016efd;
+}
+
+.lectureNotesDialogFileName {
+    color: #fff;
+    font-weight: 600;
+    font-style: italic;
+    word-break: break-word;
+}
+
+.lectureNotesDialogFilePlaceholder {
+    color: rgba(255, 255, 255, 0.65);
+    font-style: italic;
+}
+.lectureNotesDialogFilePlaceholder img{
+    width: 30px;
+}
+.tutorTwoButtons{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    gap: 20px;
+ 
+}
+.tutorTwoButtons{
+    margin-top: 18px;
+    margin-bottom: 6px;
+}
+.tutorTwoButtons button{
+       border: 2px solid white;
+    padding: 10px 20px;
+    font-family: shrikhand;
+    font-weight: 300;
+    font-size: 17px;
+    font-style: normal;
+    background-color: #03182a;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.tutorTwoButtons button.tutorTwoButtons--active {
+    border-color: #a218d9;
+}
+
+/* —— Create Assignment form —— */
+.createAssignmentPanel {
+    width: 100%;
+    margin-top: 18px;
+    padding: 26px 34px 34px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #016efd;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.createAssignmentTitle {
+    margin: 0 0 26px;
+    font-family: Shrikhand, cursive;
+    font-size: 26px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+}
+
+.createAssignmentTitle span {
+    color: var(--secondColor);
+}
+
+.createAssignmentGrid {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: start;
+    gap: 30px 40px;
+}
+
+.createAssignmentLeft,
+.createAssignmentRight {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 0;
+    width: 100%;
+}
+
+.createAssignmentField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.createAssignmentField > span {
+    font-family: Shrikhand, cursive;
+    font-size: 17px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    margin-left: 6px;
+}
+
+.createAssignmentField input,
+.createAssignmentField textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid var(--secondColor);
+    border-radius: 10px;
+    background-color: #03182a;
+    color: #ffffff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    padding: 12px 14px;
+    resize: vertical;
+}
+
+.createAssignmentField input:focus,
+.createAssignmentField textarea:focus {
+    outline: none;
+    border-color: #016efd;
+}
+
+.createAssignmentField input::placeholder,
+.createAssignmentField textarea::placeholder {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.createAssignmentFieldNum {
+    align-items: center;
+    text-align: center;
+}
+
+.createAssignmentFieldNum > span {
+    text-align: center;
+    margin-left: 0;
+    line-height: 1.25;
+}
+
+.createAssignmentFieldNum input {
+    width: 110px;
+}
+
+.createAssignmentUploadWrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.createAssignmentUploadLabel {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-size: 17px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+}
+
+.createAssignmentUploadArea {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: min(260px, 100%);
+    min-height: 110px;
+    padding: 18px;
+    box-sizing: border-box;
+    border: 2px solid rgba(255, 255, 255, 0.55);
+    border-radius: 14px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.createAssignmentUploadArea img {
+    width: 44px;
+}
+
+.createAssignmentUploadFileName {
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    font-style: italic;
+    color: #ffffff;
+    text-align: center;
+    word-break: break-word;
+}
+
+.createAssignmentInlineFields {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 6px;
+}
+
+.createAssignmentInlineField {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.createAssignmentInlineField > span {
+    flex-shrink: 0;
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    font-weight: 300;
+    font-style: italic;
+    color: #ffffff;
+    white-space: nowrap;
+}
+
+.createAssignmentInlineField input {
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 2px solid var(--secondColor);
+    border-radius: 999px;
+    background-color: #03182a;
+    color: #ffffff;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    padding: 7px 16px;
+}
+
+.createAssignmentInlineField input:focus {
+    outline: none;
+    border-color: #016efd;
+}
+
+.createAssignmentInlineField input::placeholder {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.createAssignmentActions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.createAssignmentActionBtn {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 18px;
+    font-style: italic;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    border-radius: 10px;
+    padding: 7px 22px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.createAssignmentActionBtn:hover {
+    background: rgba(255, 140, 0, 0.08);
+}
+
+@media (max-width: 900px) {
+    .createAssignmentGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .createAssignmentInlineField {
+        flex-wrap: wrap;
+    }
+}
+
+/* —— Material (tutor cohort teaching content) —— */
+
+.materialSection.boardRoomSectionContent {
+    gap: 18px;
+}
+
+.materialSectionPanel {
+    width: 100%;
+    margin-top: 8px;
+    padding: 36px 38px;
+    box-sizing: border-box;
+    background-color: #03182a;
+    border: 3px solid #0a2c49;
+    border-radius: 12px;
+}
+
+.materialSectionEmpty {
+    margin: 0;
+    padding: 24px 4px;
+    color: #9fb7cc;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+    text-align: center;
+}
+
+.materialSectionGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.materialSectionCard {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 22px 20px 24px;
+    background-color: #05233c;
+    border: 3px solid #016efd;
+    border-radius: 22px;
+    box-sizing: border-box;
+}
+
+.materialSectionCard--current {
+    border-color: var(--secondColor);
+}
+
+.materialSectionBadge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    font-style: italic;
+    color: #041d32;
+    background: var(--secondColor);
+    border-radius: 999px;
+    padding: 4px 10px;
+}
+
+.materialSectionCardTop {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 0;
+}
+
+.materialSectionCardImage {
+    width: 72px;
+    height: 72px;
+    border-radius: 14px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.materialSectionCardMeta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.materialSectionType {
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    font-style: italic;
+    color: #9fb7cc;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.materialSectionCardMeta h3 {
+    font-family: Shrikhand, cursive;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.15;
+    color: #fff;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.materialSectionCardActions {
+    display: flex;
+    flex-direction: row-reverse;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.materialSectionLiveBtn {
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    font-weight: 300;
+    font-style: italic;
+    border-radius: 12px;
+    padding: 10px 18px;
+    width: fit-content;
+    cursor: pointer;
+    white-space: nowrap;
+    color: #fff;
+    background: transparent;
+    border: 2px solid var(--secondColor);
+    transition: background 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.materialSectionLiveBtn:hover:not(:disabled) {
+    background: transparent;
+    border-color: var(--secondColor);
+}
+
+.materialSectionLiveBtn:disabled {
+    opacity: 0.72;
+    cursor: wait;
+}
+
+.materialSectionStartError {
+    margin: 16px 0 0;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 107, 107, 0.45);
+    background: rgba(255, 107, 107, 0.12);
+    color: #ffb4b4;
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.materialSectionPrimaryBtn,
+.materialSectionSecondaryBtn {
+    font-family: Shrikhand, cursive;
+    font-size: 16px;
+    font-weight: 300;
+    font-style: italic;
+    border-radius: 12px;
+    padding: 8px 18px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.materialSectionPrimaryBtn {
+    color: #fff;
+    background: #006efd;
+    border: 2px solid #006efd;
+}
+
+.materialSectionPrimaryBtn:hover {
+    background: #0056ca;
+    border-color: #0056ca;
+}
+
+.materialSectionSecondaryBtn {
+    color: #fff;
+    background: transparent;
+    border: 2px solid #0a2c49;
+}
+
+.materialSectionSecondaryBtn:hover {
+    border-color: #016efd;
+}
+
+@media (max-width: 900px) {
+    .materialSectionGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .materialSectionPanel {
+        padding: 24px 18px;
+    }
+}

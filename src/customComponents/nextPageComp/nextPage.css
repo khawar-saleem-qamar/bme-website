@@ -1,0 +1,408 @@
+.PaginationButton {
+  width: auto;
+  height: 45px;
+  border: 1px solid #00c3ff;
+  background-color: #020a11;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 5px 0;
+  border-radius: 8px;
+  width: 220px;
+}
+
+.nextPageCompMain {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nextPageCompMain.center {
+  justify-content: center;
+}
+
+.nextPageCompMain2 {
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.paginationClickMe {
+  padding: 12px 55px;
+  border: 0.94px solid #00c3ff;
+  background-color: #001221;
+  font-family: Shrikhand;
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.18899083137512207px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  border-radius: 8px;
+  box-shadow: 0px 0px 12.66px 0px #d400ff;
+  margin: 1rem 0;
+}
+
+.PaginationButton button {
+  background-color: transparent;
+  border: none;
+}
+
+.PaginationButton p {
+  font-family: Poppins;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+}
+.PaginationButton p .orangenumberBox {
+  border: 1px solid #686868;
+  padding: 0 5px;
+  border-radius: 4px;
+  margin: 0 3px;
+}
+.PaginationButton p span {
+  color: var(--secondColor);
+  padding: 0 3px;
+  font-family: Julee;
+  font-weight: 400;
+  line-height: 100.1px;
+}
+
+@keyframes gentleShake {
+  0% {
+    transform: translateX(0) rotate(0deg);
+  }
+  20% {
+    transform: translateX(-5px) rotate(-2deg);
+  }
+  40% {
+    transform: translateX(5px) rotate(2deg);
+  }
+  60% {
+    transform: translateX(-3px) rotate(-1deg);
+  }
+  80% {
+    transform: translateX(3px) rotate(1deg);
+  }
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+}
+
+.paginationClickMe.shake {
+  animation: gentleShake 0.5s ease-in-out;
+  transform-origin: center;
+}
+
+/* Smooth transitions for a better visual feel */
+.paginationClickMe {
+  transition: transform 0.25s ease, background-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+.paginationClickMe span {
+  color: var(--secondColor);
+}
+
+.customDialogOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.customDialog {
+  background: #001221;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  width: 70%;
+  height: 65vh;
+  box-shadow: 0px 0px 4px 4px #0090ff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  position: relative;
+  overflow-y: auto;
+  max-height: 490px;
+  max-width: 40%;
+}
+.customDialog::-webkit-scrollbar {
+  width: 15px;
+}
+/* Track */
+.customDialog::-webkit-scrollbar-track {
+  background-color: #001220;
+  box-shadow: inset 0 0 5px transparent;
+  /* border-radius: 10px; */
+  margin: 0 5px;
+}
+
+/* Handle */
+.customDialog::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #000d19;
+  border: 1px solid #006fff;
+  box-shadow: 0px 0px 4px 4px #00b7ffb5;
+}
+
+.customDialog button:hover {
+  background: #0056b3;
+}
+.customDialog img {
+  width: 3rem;
+}
+
+.congratsDilogHeading h2 {
+  color: #bef5ff;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 28px;
+  line-height: 36.76px;
+  letter-spacing: -2%;
+  margin: 0;
+}
+.congratsDilogHeading h2 span {
+  color: var(--secondColor);
+}
+.congratsDilogHeading{
+  margin-bottom: 0px;
+}
+
+.congratsDilogText p {
+  margin: 0;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 25.69px;
+  letter-spacing: 8%;
+  /* text-align: center; */
+  color: white;
+  margin: 0;
+  margin-bottom: 10px;
+  text-align: center !important;
+}
+.congratsDilogText p span {
+  color: var(--secondColor);
+}
+.dilogBoxCongratsButtons {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.dilogBoxCongratsButtons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 21.01px;
+  letter-spacing: -2%;
+  text-align: center;
+  color: #ffffff;
+}
+.dilogBoxCongratsButtons button:nth-child(2) {
+  background-color: var(--button-color);
+}
+.dilogBoxCongratsButtons button:nth-child(1) {
+  background-color: var(--secondColor);
+}
+.congratsCrossIcon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.congratsCrossIcon:hover {
+  transform: scale(1.1);
+}
+
+.dialog-content {
+  margin-bottom: 20px;
+  color: white;
+  margin: 0;
+  padding: 0;
+  font-family: Poppins;
+  margin-bottom: 1rem;
+}
+.dialog-content p {
+  margin: 0;
+  padding: 0;
+}
+.customDilogHeadingCourse h1 {
+  color: var(--secondColor);
+  margin: 0;
+}
+.dialog-content h1 {
+  color: var(--secondColor);
+}
+.dialog-close-btn {
+  padding: 10px 25px;
+  background-color: var(--secondColor);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: Shrikhand;
+  letter-spacing: 0.1rem;
+}
+
+.dialog-close-btn:hover {
+  background-color: #da190b;
+}
+
+.congratsContinueButton {
+  background-color: var(--secondColor);
+  color: white;
+  font-family: Shrikhand;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .nextPageCompMain {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    padding: 0 12px 110px;
+    box-sizing: border-box;
+  }
+
+  .paginationClickMe {
+    margin: 0.5rem 0 !important;
+    margin-right: 0 !important;
+    padding: 10px 18px;
+    font-size: 14px;
+    letter-spacing: 0;
+    width: auto;
+    max-width: calc(50% - 10px);
+    flex: 1 1 140px;
+    box-sizing: border-box;
+  }
+
+  .customDialog {
+    width: min(92vw, 420px);
+    max-width: 92vw;
+    height: auto;
+    max-height: min(88vh, 560px);
+    min-height: 0;
+    padding: 28px 18px 20px;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    gap: 16px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .congratsDilogHeading h2 {
+    font-size: 22px;
+    line-height: 1.25;
+    letter-spacing: 0;
+    padding: 0 20px;
+    word-break: break-word;
+  }
+
+  .congratsDilogText p {
+    font-size: 14px;
+    line-height: 1.45;
+    letter-spacing: 0;
+    padding: 0 4px;
+    word-break: break-word;
+  }
+
+  .dilogBoxCongratsButtons {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 8px;
+    width: 100%;
+  }
+
+  .dilogBoxCongratsButtons button {
+    width: 100%;
+    min-height: 44px;
+    padding: 12px 14px;
+    font-size: 14px;
+    line-height: 1.25;
+    box-sizing: border-box;
+  }
+
+  .congratsCrossIcon {
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 550px) {
+  .PaginationButton {
+    height: 40px;
+    width: 200px;
+  }
+
+  .customDialog {
+    width: min(94vw, 400px);
+    padding: 26px 14px 16px;
+    max-height: min(90vh, 520px);
+  }
+
+  .congratsDilogHeading h2 {
+    font-size: 20px;
+  }
+
+  .congratsDilogText p {
+    font-size: 13px;
+  }
+
+  .dilogBoxCongratsButtons button {
+    font-size: 13px;
+    padding: 11px 12px;
+  }
+}
+.auraa-mindset {
+  position: sticky;
+  bottom: 0;
+  left: 10;
+  width: 95%;
+}
+.min_coach {
+  height: 500px;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+.spinner {
+  border: 4px solid rgba(0, 0, 0, 0.1);
+  border-top: 4px solid var(--secondColor);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

@@ -1,0 +1,88 @@
+.rightbar-container-friend-profile{
+    background-color: #00213A;
+    padding: 5px;
+    border-radius: 20px;
+    margin-top: 18px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+    max-height:635px;
+    overflow: scroll;
+
+}
+
+.rightbar-container-friend-profile::-webkit-scrollbar {
+    width: 0px;
+}
+
+.rightbar-heading-friend-profile h3{
+    font-weight: 600;
+    font-size:16px;
+    margin:0;
+    font-family: poppins;
+    color: #fff;
+    padding: 13px;
+}
+
+@media (max-width: 940px) {
+    .rightbar-container-friend-profile{
+        display: none;
+    }
+}
+
+@media (min-width: 1190px) and (max-width: 1250px){
+    .rightbar-container-friend-profile{
+        max-height: 100vh; /* Adjust this value as needed */
+    }
+    
+}
+
+@media (min-width: 1000px) and (max-width: 1180px){
+    .rightbar-container-friend-profile{
+        max-height: 105vh; /* Adjust this value as needed */
+    }
+    
+}   
+
+@media (min-width: 950px) and (max-width: 960px){
+    .rightbar-container-friend-profile{
+        max-height: 110vh; /* Adjust this value as needed */
+    }
+    
+}
+
+@media (min-width: 960px) and (max-width: 998px){
+    .rightbar-container-friend-profile{
+        max-height: 110vh; /* Adjust this value as needed */
+    }
+    
+}
+
+
+/* Toggle Button */
+.sidebarToggle4 {
+    display: none;
+    position: absolute;
+    top: 42px;
+    right: 10px;
+    z-index: 10;
+    background-color: #00213A;
+    color: white;
+    border: none;
+    padding: 6px 16px;
+    font-size: 20px;
+    border-radius:12px;
+  }
+  @media (max-width:768px){
+    .sidebarToggle4 {
+        top: 42px;
+      right: 10px;
+      padding: 4px 12px;
+      font-size: 15px;
+      border-radius:8px;
+    }
+  }
+    /* Hide static sidebar on small screens */
+    @media (max-width: 992.5px) {
+        .sidebarToggle4 {
+          display: block;
+        }
+      }

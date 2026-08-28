@@ -1,0 +1,514 @@
+.footerMain {
+  display: flex;
+  justify-content: center;
+  background-image: url("../../assets//bean.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center calc(100% + 100px);
+}
+
+.footer {
+  width: 100%;
+  max-width: 1264px;
+  height: 410px;
+}
+
+.footerEmail {
+  width: 100%;
+  height: 100px;
+  background-color: rgba(61, 170, 255, 1);
+  border-radius: 50px;
+  margin-top: 45px;
+  padding-left: 49px;
+  padding-right: 37px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ellipse {
+  background: linear-gradient(180deg, #001a2e 0%, #005494 100%);
+  width: 100%;
+  height: 150%;
+  /* Adjusted height to fit appropriately */
+  border-radius: 90%;
+  position: absolute;
+  bottom: -70%;
+  /* Positioned at the bottom of the footer */
+  left: -10%;
+  z-index: -1;
+  /* Ensures it stays behind other content */
+}
+
+.footerEmailLeft {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+
+.footerEmailHeading {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+}
+
+.footerEmailHeading p {
+  font-family: Poppins;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 36.76px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin: 0;
+}
+
+.footerEmailDesc p {
+  font-family: Poppins;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 21.01px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin: 0;
+}
+
+.footerEmailRight {
+  width: 479px;
+  height: 52px;
+}
+
+.footerEmailInput {
+  width: 100%;
+  height: 100%;
+  border-radius: 50px;
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px;
+  box-sizing: border-box;
+}
+
+.footerEmailInput input {
+  width: 70%;
+  height: 100%;
+  border-radius: 50px;
+  border: 1px solid transparent;
+  /* Add a transparent border */
+  padding-left: 40px;
+  box-sizing: border-box;
+  outline: none;
+  /* Optional: Remove the default outline */
+  font-family: Poppins;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 19.69px;
+  letter-spacing: 0.12em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: rgba(0, 26, 46, 0.7);
+}
+
+.footerEmailInput input:focus {
+  border: 1px solid transparent;
+  /* Change border color on focus */
+}
+
+.footerEmailInput button {
+  width: 29%;
+  height: 100%;
+  background-color: rgba(61, 170, 255, 1);
+  border-radius: 50px;
+  border: none;
+  font-family: Inter;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26.26px;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+}
+
+.FooterLinks {
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.footerLink1 {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  padding-top: 3%;
+  padding-left: 33px;
+}
+
+.footerLinkHeading p {
+  font-family: Inter;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 42.02px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--FootHead);
+  margin: 0;
+}
+
+.instagramButton {
+  display: flex;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.instagramButton p:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.instagramButton:hover img {
+  transform: scale(1.1);
+  cursor: pointer;
+}
+
+.instagramButton p {
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 31.51px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin-left: 10px !important;
+  margin: 0;
+}
+
+.footerLink2 {
+  margin-top: 25px;
+}
+
+.footerLinksP p {
+  font-family: Inter;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 31.51px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+}
+
+.footerLinksP p:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.playbuttonsContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.googlePlayButton,
+.appStoreButton {
+  background-color: black;
+  width: 100%;
+  height: 60px;
+  display: flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 15px;
+  padding: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.googlePlayImg,
+.appStoreImg {
+  width: 40px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+.googlePlayImg img,
+.appStoreImg img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+.googlePlayText,
+.appStoreText {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+}
+.googlePlayText p:first-child,
+.appStoreText p:first-child {
+  font-size: 15px;
+  color: white;
+  margin: 0;
+  font-family: poppins;
+  line-height: 25px;
+}
+.googlePlayText p:last-child,
+.appStoreText p:last-child {
+  font-size: 20px;
+  color: white;
+  margin: 0;
+  font-family: poppins;
+  font-family: 0px;
+}
+.copyRight {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  position: relative;
+}
+.copyRight p {
+  font-family: Plus Jakarta Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  padding-bottom: 2rem !important;
+  margin: 0;
+}
+.copyRight span{
+  position: absolute;
+  left: 0;
+  color: #5ce1e6;
+  font-family: Shrikhand;
+  font-weight: 500;
+  font-size: 15px;
+  top: 5px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .footerEmailHeading p {
+    font-size: 22px;
+    line-height: 34.76px;
+  }
+  .footerEmailDesc p {
+    font-size: 12px;
+    line-height: 20.01px;
+  }
+  /* .footerEmail {
+    padding-left: 30px;
+    padding-right: 12px;
+  } */
+  .footerEmailRight {
+    width: 62%;
+    height: 46px;
+  }
+  .footerEmailInput button {
+    width: 98px;
+    font-size: 17px;
+    line-height: 25.26px;
+  }
+  .footerEmailInput input {
+    padding-left: 25px;
+    font-size: 14px;
+  }
+  .footerLinkHeading p {
+    font-size: 18px;
+    line-height: 40.02px;
+  }
+  .instagramButton p {
+    font-size: 18px;
+    line-height: 30.51px;
+  }
+  .footerLinksP p {
+    font-size: 14px;
+  }
+  .googlePlayImg img,
+  .appStoreImg img {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+  }
+  .googlePlayImg,
+  .appStoreImg {
+    align-items: center;
+    height: 100%;
+  }
+  .googlePlayText p:first-child,
+  .appStoreText p:first-child {
+    font-size: 11px;
+  }
+  .googlePlayText p:last-child,
+  .appStoreText p:last-child {
+    font-size: 15px;
+  }
+  .googlePlayButton,
+  .appStoreButton {
+    height: 58px;
+    width: 90%;
+  }
+  .footer {
+    width: 100%;
+    max-width: 1264px;
+    height: 100%;
+  }
+  .FooterLinks {
+    padding-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .footerLink1 {
+    width: 160px;
+    padding-top: 25px;
+    padding-left: 33px;
+  }
+  .footerLink2 {
+    margin-top: 25px;
+    padding-left: 15px;
+  }
+
+  .copyRight p {
+    padding-top: 20px;
+    font-size: 14px;
+    text-align: center;
+  }
+}
+@media (max-width: 610px) {
+  .footerEmailHeading p {
+    font-size: 21px;
+    line-height: 32.76px;
+  }
+  .copyRight p {
+    padding-top: 20px;
+    font-size: 13px;
+    text-align: center;
+  }
+}
+@media (max-width: 647px) {
+  .FooterLinks {
+    flex-direction: column;
+  }
+  .footerLink1 {
+    padding: 0;
+    margin-bottom: 25px;
+  }
+  .footerLink2 {
+    padding: 0;
+    margin-top: 0;
+  }
+}
+@media (max-width: 1300px) {
+  .footerMain {
+    padding: 0 20px;
+  }
+  .footer {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+@media (max-width: 1000px) {
+  .footerEmail {
+    border-radius: 10px;
+  }
+  .footerEmail {
+    flex-direction: column;
+    height: fit-content;
+    width: 100%;
+    gap: 10px;
+    padding: 20px;
+  }
+  .footerEmailLeft {
+    width: 100%;
+  }
+  .footerEmailRight {
+    width: 100%;
+  }
+  .footerMain,
+  .footer {
+    height: fit-content;
+  }
+}
+@media (max-width: 1200px) {
+  .footerMain {
+    background-image: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .footerMain {
+    padding: 0 12px;
+  }
+
+  .footerEmail {
+    padding: 16px 14px;
+  }
+
+  .footerEmailHeading p {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
+  .footerEmailInput {
+    flex-wrap: nowrap;
+    min-width: 0;
+  }
+
+  .footerEmailInput input {
+    width: 1%;
+    flex: 1 1 auto;
+    min-width: 0;
+    padding-left: 14px;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+  }
+
+  .footerEmailInput button {
+    width: auto;
+    flex: 0 0 auto;
+    min-width: 72px;
+    max-width: 38%;
+    padding: 0 10px;
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .footerLink1 {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 0;
+    box-sizing: border-box;
+  }
+
+  .googlePlayButton,
+  .appStoreButton {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .copyRight p {
+    font-size: 12px;
+    padding-left: 8px;
+    padding-right: 8px;
+    box-sizing: border-box;
+  }
+}
+

@@ -1,0 +1,105 @@
+.post-card-two-content {
+  padding: 3px;
+}
+
+.post-card-two {
+  background-color: #00213a;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+  padding: 16px;
+  border-radius: 24px;
+}
+
+.post-card-two-upper {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.post-card-two-content {
+}
+
+.post-card-two-upper {
+  width: 100%;
+}
+
+.post-card-two-title-image {
+  display: flex;
+  width: 60%;
+  flex-direction: column;
+}
+
+.post-card-two-title-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.post-card-two-title-image h3 {
+  font-size: 0.9rem;
+  margin: 0;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-family: poppins;
+  color: #fff;
+}
+.post_oracle {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.post_oracle_img {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.post_oracle_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.post-card-two-first-text {
+  width: 40%;
+}
+
+.post-card-two-first-text p {
+  font-family: poppins;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.post-card-two-first-text p {
+  margin: 0;
+}
+
+.post-card-two-lower {
+  margin-top: 10px;
+}
+
+.post-card-two-lower p {
+  font-family: poppins;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+@media (max-width: 768px) {
+  .post-card-two-upper {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .post-card-two-title-image,
+  .post-card-two-first-text {
+    width: 100%;
+  }
+}
+@media (max-width: 480px) {
+  .post-card-two {
+    padding: 12px;
+    border-radius: 16px;
+  }
+  .post_oracle {
+    flex-direction: column;
+  }
+}

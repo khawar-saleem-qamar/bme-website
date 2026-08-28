@@ -1,0 +1,894 @@
+.rank_perk_heading h2 {
+  font-family: Shrikhand;
+  color: #5ce1e6;
+  letter-spacing: 1px;
+  font-size: 45px;
+  font-weight: 500;
+  padding: 0;
+  margin: 0;
+  margin-top: 20px;
+}
+.rank_perk_heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.rank_perk_heading h2 span {
+  color: #ff7505;
+}
+.rank_perk_main {
+  max-width: 1700px;
+  width: 100%;
+  /* background-color: red; */
+  /* border: 3px solid #8a098a; */
+  border-radius: 25px;
+  width: 100%;
+  text-align: center;
+  /* background-color: #061f3c; */
+  background-color: #061d3b;
+  height: fit-content;
+  position: relative;
+  padding: 0 40px 80px 40px;
+  box-sizing: border-box;
+  /* background-color: red; */
+}
+.rank_perk_main_container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+  justify-content: center;
+  background-color: #061f3c;
+  padding: 0 20px;
+  box-sizing: border-box;
+  /* background-color: red; */
+}
+.rank_perk_main_container .ways_to_earn_points {
+  margin: 30px 0;
+  max-width: 1700px;
+}
+.rank_perk_profile {
+  width: 400px;
+  height: 400px;
+  /* background-color: red; */
+  margin-top: -80px;
+  border-radius: 30px;
+  overflow: hidden;
+}
+.rank_perk_profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.rank_perk_silver_img {
+  width: 120px;
+  height: 120px;
+  /* border-radius: 50%; */
+}
+.rank_perk_silver_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.rank_perk_silver_text h2 {
+  font-family: Shrikhand;
+  color: #b3bfcb;
+  font-weight: 500;
+  font-size: 20px;
+  padding: 0;
+  margin: 0;
+  white-space: nowrap;
+}
+.rank_perk_silver_contains {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 5px;
+  position: relative; /* Needed for pseudo-element */
+  z-index: 1;
+  /* background-color: red; */
+}
+
+.rank_perk_gold_ben::before {
+  background: radial-gradient(
+    circle closest-side,
+    rgb(223, 125, 5) 0%,
+    rgb(255, 142, 3) 70%,
+    rgba(173, 106, 24, 0.459) 100%,
+    transparent 100%
+  );
+  content: "";
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  filter: blur(25px);
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  animation: glowPulse 4s infinite ease-in-out;
+}
+.rank_perk_gold_platinum::before {
+  background: radial-gradient(
+    circle closest-side,
+    rgba(92, 225, 230, 0.75) 0%,
+    rgba(92, 225, 230, 0.45) 35%,
+    rgba(92, 225, 230, 0.15) 100%,
+    transparent 100%
+  );
+  content: "";
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  filter: blur(25px);
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  animation: glowPulse 4s infinite ease-in-out;
+}
+.rank_perk_silver_ben::before {
+  background: radial-gradient(
+    circle closest-side,
+    rgba(179, 191, 203, 0.75) 0%,
+    rgba(179, 191, 203, 0.781) 70%,
+    rgba(179, 191, 203, 0.15) 100%,
+    transparent 100%
+  );
+  content: "";
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  filter: blur(25px);
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  animation: glowPulse 4s infinite ease-in-out;
+}
+
+/* Only show glow on the active rank */
+.rank_perk_silver_contains.active-rank::before {
+  opacity: 1;
+}
+
+/* Perfect subtle pulse – exactly like your original image */
+@keyframes glowPulse {
+  0%,
+  100% {
+    opacity: 0.85;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.1);
+  }
+}
+.rank_perk_bar {
+  height: 5px;
+  background-color: #ae6711;
+  border-radius: 4px;
+  width: 100%;
+  margin-top: 58px;
+}
+.rank_perk_collide {
+  display: flex;
+  align-items: start;
+  gap: 15px;
+}
+
+.rank_perk_profile_clip {
+  display: flex;
+  align-items: start;
+  gap: 20px;
+  margin-top: 20px;
+}
+.gold-shown h2 {
+  color: #ae6711;
+}
+.platinum_shown h2 {
+  color: #5ce1e6;
+}
+.rank_perk_progressbar {
+  width: 100%;
+  height: 50px;
+  border: 2px solid #5ce1e6;
+  border-radius: 50px;
+  background-color: #0f304d;
+  /* overflow: hidden; */
+  position: relative;
+}
+.rank_perk_signature {
+  color: #b3bfcb;
+  font-family: Poppins;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.small_div_dot {
+  background-color: #b3bfcb;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+}
+.rank_perk_signature_ep {
+  /* color: #5ce1e6; */
+  font-family: Poppins;
+  font-weight: 600;
+  color: #b3bfcb;
+}
+.rank_perk_ground {
+  color: #b3bfcb;
+  font-family: Poppins;
+  font-weight: 500;
+}
+.rank_perk_ground span {
+  color: #ae6711;
+}
+.rank_perk_mountain {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.rank_perk_mountain_main {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+}
+.triangle-container {
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  left: 23px;
+  top: -18px;
+}
+.triangle-containera {
+  width: 22px;
+  height: 22px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+}
+.terinagle_cointainer_silver_tier {
+  left: 45px;
+  top: -18px;
+}
+.terinagle_cointainer_gold_tier {
+  left: 590px;
+  top: -18px;
+}
+.terinagle_cointainer_platinum_tier {
+  left: 1130px;
+  top: -18px;
+}
+.triangle {
+  width: 100%;
+  height: 100%;
+}
+.rank_perk_collide_main {
+  width: 100%;
+  background-color: #0a2a44;
+  padding: 20px 30px 35px 30px;
+  border-radius: 10px;
+  border: 2px solid #5ce1e677;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* background-color: red; */
+  position: relative;
+}
+.cuurent_tooltip_main {
+  position: absolute;
+  bottom: -70px;
+  z-index: 1;
+  left: -220px;
+}
+.current_tier_migrate {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 40px;
+}
+/* .current_tier_gold_span span {
+  color: #ae6711 !important;
+} */
+.curtrent_tier_silver_tooltip {
+  color: white;
+  font-family: Poppins;
+  font-size: 18px;
+  font-weight: 500;
+}
+.curtrent_tier_silver_tooltip span {
+  color: #5ce1e6;
+}
+.current_tier_perks_lam {
+  color: white;
+  font-family: Poppins;
+  font-size: 15px;
+  font-weight: 300;
+}
+.curtrent_tier_silver_mink {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.current_tier_silver_img {
+  width: 40px;
+  height: 40px;
+}
+.current_tier_silver_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.current_tier_silver_imged {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.current_tier_silver_imged_mill {
+  width: fit-content;
+  background-color: #1e3951;
+  padding: 15px;
+  border-radius: 10px;
+  border: 2px solid #5ce1e6;
+  position: relative;
+}
+.current_yield_current {
+  position: absolute;
+  top: 0;
+  right: 70px;
+}
+.crowd_elextra {
+  left: 00px !important;
+  right: auto !important;
+}
+/* Media Queries for Responsive Scaling */
+
+/* For medium screens (1200px and below) */
+@media screen and (max-width: 1200px) {
+  .rank_perk_main_container {
+    height: fit-content;
+    /* background-color: red; */
+    padding: 40px 0;
+  }
+  .rank_perk_main {
+    max-width: 95%;
+    padding: 20px 30px 60px;
+  }
+
+  .rank_perk_profile_clip {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 0 20px;
+  }
+
+  .rank_perk_profile {
+    width: 300px;
+    height: 300px;
+    margin-top: 0;
+  }
+
+  .rank_perk_silver_img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .rank_perk_silver_text h2 {
+    font-size: 17px;
+  }
+
+  .rank_perk_heading h2 {
+    font-size: 38px;
+  }
+
+  .terinagle_cointainer_gold_tier {
+    left: 440px;
+  }
+
+  .terinagle_cointainer_platinum_tier {
+    left: 840px;
+  }
+
+  .terinagle_cointainer_silver_tier {
+    left: 40px;
+  }
+
+  /* Remove absolute positioning for tooltips */
+  .cuurent_tooltip_main {
+    position: static;
+    left: auto;
+    bottom: auto;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+
+  /* Make tooltips stack normally */
+  .current_tier_migrate {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .current_tier_silver_imged_mill {
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+  }
+
+  /* Hide the decorative SVG paths on small screens */
+  .current_yield_current .triangle svg path,
+  .crowd_elextra .triangle svg path {
+    display: none;
+  }
+
+  /* Hide the decorative polygon as well */
+  .current_yield_current .triangle svg polygon,
+  .crowd_elextra .triangle svg polygon {
+    display: none;
+  }
+
+  /* Hide the entire decorative triangle container on small screens */
+  .current_yield_current,
+  .crowd_elextra {
+    display: none;
+  }
+
+  .current_tier_silver_img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .curtrent_tier_silver_tooltip {
+    font-size: 15px;
+  }
+
+  .current_tier_perks_lam {
+    font-size: 13px;
+  }
+
+  .rank_perk_collide_main {
+    padding: 18px 25px 35px;
+  }
+}
+
+/* For tablets (900px and below) */
+@media screen and (max-width: 900px) {
+  .rank_perk_main {
+    padding: 15px 25px 50px;
+  }
+
+  .rank_perk_profile {
+    width: 250px;
+    height: 250px;
+  }
+
+  .rank_perk_silver_img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .rank_perk_silver_text h2 {
+    font-size: 15px;
+  }
+
+  .rank_perk_heading h2 {
+    font-size: 32px;
+  }
+
+  .terinagle_cointainer_gold_tier {
+    left: 370px;
+  }
+
+  .terinagle_cointainer_platinum_tier {
+    left: 700px;
+  }
+
+  .terinagle_cointainer_silver_tier {
+    left: 35px;
+  }
+
+  .current_tier_silver_imged_mill {
+    max-width: 450px;
+  }
+
+  .current_tier_silver_img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .curtrent_tier_silver_tooltip {
+    font-size: 14px;
+  }
+
+  .current_tier_perks_lam {
+    font-size: 12px;
+  }
+
+  .rank_perk_collide_main {
+    padding: 15px 22px 30px;
+  }
+
+  .rank_perk_bar {
+    margin-top: 42px;
+  }
+
+  .rank_perk_gold_ben::before,
+  .rank_perk_gold_platinum::before,
+  .rank_perk_silver_ben::before {
+    width: 85px;
+    height: 85px;
+  }
+
+  .triangle-container {
+    width: 20px;
+    height: 20px;
+    top: -16px;
+  }
+}
+
+/* For mobile devices (600px and below) */
+@media screen and (max-width: 600px) {
+  .rank_perk_main_container {
+    padding: 10px;
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+
+  .rank_perk_main {
+    padding: 15px 20px 40px;
+    border-width: 2px;
+  }
+
+  .rank_perk_profile {
+    width: 200px;
+    height: 200px;
+  }
+
+  .rank_perk_silver_img {
+    width: 65px;
+    height: 65px;
+  }
+
+  .rank_perk_silver_text h2 {
+    font-size: 13px;
+  }
+
+  .rank_perk_heading h2 {
+    font-size: 26px;
+    margin-top: 10px;
+  }
+
+  .terinagle_cointainer_gold_tier {
+    left: 300px;
+  }
+
+  .terinagle_cointainer_platinum_tier {
+    left: 560px;
+  }
+
+  .terinagle_cointainer_silver_tier {
+    left: 30px;
+  }
+
+  .triangle-container {
+    width: 17px;
+    height: 17px;
+    top: -14px;
+  }
+
+  .current_tier_silver_imged_mill {
+    max-width: 400px;
+    padding: 10px;
+    border-width: 1.5px;
+  }
+
+  .current_tier_silver_img {
+    width: 24px;
+    height: 24px;
+  }
+
+  .curtrent_tier_silver_tooltip {
+    font-size: 12px;
+  }
+
+  .current_tier_perks_lam {
+    font-size: 11px;
+  }
+
+  .rank_perk_collide_main {
+    padding: 12px 18px 25px;
+    gap: 15px;
+    border-width: 1.5px;
+  }
+
+  .rank_perk_bar {
+    margin-top: 34px;
+    height: 4px;
+  }
+
+  .rank_perk_gold_ben::before,
+  .rank_perk_gold_platinum::before,
+  .rank_perk_silver_ben::before {
+    width: 65px;
+    height: 65px;
+    filter: blur(18px);
+  }
+
+  /* .rank_perk_progressbar {
+    height: 38px;
+  } */
+
+  .rank_perk_mountain {
+    gap: 8px;
+  }
+
+  .rank_perk_signature,
+  .rank_perk_signature_ep,
+  .rank_perk_ground {
+    font-size: 13px;
+  }
+
+  .small_div_dot {
+    width: 4px;
+    height: 4px;
+  }
+}
+
+/* For small mobile devices (480px and below) */
+@media screen and (max-width: 480px) {
+  .rank_perk_main {
+    padding: 12px 15px 35px;
+    border-radius: 20px;
+  }
+
+  .rank_perk_profile {
+    width: 180px;
+    height: 180px;
+  }
+
+  .rank_perk_silver_img {
+    width: 55px;
+    height: 55px;
+  }
+
+  .rank_perk_silver_text h2 {
+    font-size: 12px;
+    line-height: 1.2;
+  }
+
+  .rank_perk_heading h2 {
+    font-size: 24px;
+  }
+
+  .terinagle_cointainer_gold_tier {
+    left: 240px;
+    top: -13px;
+  }
+
+  .terinagle_cointainer_platinum_tier {
+    left: 450px;
+    top: -13px;
+  }
+
+  .terinagle_cointainer_silver_tier {
+    left: 25px;
+    top: -13px;
+  }
+
+  .triangle-container {
+    width: 15px;
+    height: 15px;
+    top: -13px;
+  }
+
+  .current_tier_silver_imged_mill {
+    max-width: 350px;
+  }
+
+  .current_tier_silver_img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .curtrent_tier_silver_tooltip {
+    font-size: 11px;
+  }
+
+  .current_tier_perks_lam {
+    font-size: 10px;
+  }
+
+  .rank_perk_collide {
+    gap: 10px;
+  }
+
+  .rank_perk_collide_main {
+    padding: 10px 15px 22px;
+  }
+
+  .rank_perk_bar {
+    margin-top: 28px;
+    height: 3px;
+  }
+
+  /* .rank_perk_progressbar {
+    height: 35px;
+  } */
+
+  .rank_perk_mountain {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .rank_perk_ground {
+    width: 100%;
+    font-size: 12px;
+  }
+}
+
+/* For very small mobile devices (360px and below) */
+@media screen and (max-width: 360px) {
+  .rank_perk_main_container {
+    padding: 8px;
+  }
+
+  .rank_perk_main {
+    padding: 10px 12px 30px;
+  }
+
+  .rank_perk_profile {
+    width: 150px;
+    height: 150px;
+  }
+
+  .rank_perk_silver_img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .rank_perk_silver_text h2 {
+    font-size: 11px;
+  }
+
+  .rank_perk_heading h2 {
+    font-size: 22px;
+  }
+
+  .terinagle_cointainer_gold_tier {
+    left: 200px;
+  }
+
+  .terinagle_cointainer_platinum_tier {
+    left: 380px;
+  }
+
+  .terinagle_cointainer_silver_tier {
+    left: 20px;
+  }
+
+  .triangle-container {
+    width: 14px;
+    height: 14px;
+  }
+
+  .current_tier_silver_imged_mill {
+    max-width: 300px;
+    padding: 8px;
+  }
+
+  .current_tier_silver_img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .curtrent_tier_silver_tooltip {
+    font-size: 10px;
+  }
+
+  .current_tier_perks_lam {
+    font-size: 9px;
+  }
+
+  .rank_perk_collide_main {
+    padding: 8px 12px 20px;
+  }
+
+  .rank_perk_bar {
+    margin-top: 25px;
+  }
+
+  /* .rank_perk_progressbar {
+    height: 32px;
+  } */
+}
+
+/* Landscape mode adjustments */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .rank_perk_main_container {
+    padding: 5px;
+    min-height: auto;
+  }
+
+  .rank_perk_profile_clip {
+    flex-direction: row;
+    gap: 20px;
+  }
+
+  .rank_perk_profile {
+    width: 150px;
+    height: 150px;
+  }
+
+  .rank_perk_main {
+    margin: 10px 0;
+  }
+
+  /* Show decorative triangle again in landscape */
+  .current_yield_current,
+  .crowd_elextra {
+    display: block;
+  }
+}
+.rank_histiry_monog {
+  text-align: center;
+  /* background-color: red; */
+  justify-content: center;
+}
+
+/* Override fixed px tier markers that overflow narrow bars */
+@media screen and (max-width: 480px) {
+  .rank_perk_progressbar {
+    overflow-x: hidden;
+  }
+
+  .terinagle_cointainer_silver_tier {
+    left: 6%;
+  }
+
+  .terinagle_cointainer_gold_tier {
+    left: 48%;
+  }
+
+  .terinagle_cointainer_platinum_tier {
+    left: calc(100% - 20px);
+  }
+
+  .current_tier_silver_imged_mill {
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .cuurent_tooltip_main {
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .current_tier_migrate {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}
+

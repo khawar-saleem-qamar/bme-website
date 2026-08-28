@@ -1,0 +1,174 @@
+/* Section 1 — Personal */
+
+.specialistAboutSection1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.specialistAboutSection1Row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px 24px;
+    width: 100%;
+}
+
+.specialistAboutSection1Row--three {
+    max-width: 1000px;
+}
+
+.specialistAboutSection1Row--two {
+    max-width: 720px;
+}
+
+.specialistAboutField {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    flex: 1 1 200px;
+    min-width: 180px;
+    max-width: 300px;
+}
+
+.specialistAboutField--wide {
+    flex: 1 1 300px;
+    max-width: 340px;
+    min-width: 240px;
+}
+
+.specialistAboutFieldLabel {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 18px;
+    font-style: italic;
+    color: #fff;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.specialistAboutInput {
+    width: 100%;
+    box-sizing: border-box;
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    background-color: #05233c;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 15px;
+    padding: 3px 20px;
+    outline: none;
+    text-align: center;
+}
+
+.specialistAboutInput:focus {
+    box-shadow: 0 0 0 1px rgba(255, 117, 5, 0.3);
+}
+
+.specialistAboutPhotoBlock {
+    width: 100%;
+    max-width: 1400px;
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.specialistAboutPhotoLabel {
+    margin-bottom: 14px;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 18px;
+    font-style: normal;
+}
+
+.specialistAboutPhotoRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px 32px;
+    width: 100%;
+    position: relative;
+}
+
+.specialistAboutPhotoUpload {
+    position: relative;
+    width: 280px;
+    height: 140px;
+    border: 2px solid #fff;
+    border-radius: 16px;
+    background-color: #041d32;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.specialistAboutPhotoIcon {
+    width: 64px;
+    height: auto;
+    object-fit: contain;
+}
+
+.specialistAboutPhotoPreview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.specialistAboutPhotoInput {
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.specialistAboutPhotoHelp {
+    margin: 0;
+    flex: 1 1 280px;
+    max-width: 520px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #fff;
+    text-align: left;
+    position: absolute;
+    right: 0;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .specialistAboutField,
+    .specialistAboutField--wide {
+        max-width: 100%;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .specialistAboutPhotoRow {
+        flex-direction: column;
+    }
+
+    .specialistAboutPhotoHelp {
+        text-align: center;
+        max-width: 100%;
+    }
+
+    .specialistAboutPhotoUpload {
+        width: 100%;
+        max-width: 320px;
+    }
+}

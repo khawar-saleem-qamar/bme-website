@@ -1,0 +1,117 @@
+/* CustomCheckbox.css */
+.institute_check_box_checked {
+  width: calc(50.73436px * var(--scale, 1));
+  height: calc(37.2264px * var(--scale, 1));
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(22px * var(--scale, 1));
+  position: relative;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.institue_checked_fill {
+  position: absolute;
+  top: calc(2.4696px * var(--scale, 1));
+  left: calc(3.58092px * var(--scale, 1));
+  background-color: #ff7505;
+  width: calc(44.696px * var(--scale, 1));
+  height: calc(32.2872px * var(--scale, 1));
+  border-radius: calc(14.8176px * var(--scale, 1));
+  animation: fillIn 0.2s ease;
+}
+
+@keyframes fillIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.institute_paragraph_text {
+  font-family: var(--popins);
+  font-weight: 500;
+  color: white;
+  font-style: italic;
+  font-size: calc(25px * var(--scale, 1));
+  font-weight: 600;
+  user-select: none;
+}
+
+/* Base container - Row wise by default */
+.institute_check_box_checked_mained {
+  display: flex;
+  align-items: center;
+  gap: calc(3.7044px * var(--scale, 1));
+  cursor: pointer;
+}
+
+.institute_check_box_checked_mained:hover .institute_check_box_checked {
+  border-color: #ff9933;
+}
+
+/* Column wise layout */
+.institute_check_column_wise {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(9.8784px * var(--scale, 1));
+}
+
+/* Row wise layout (explicit class) */
+.institute_check_row_wise {
+  flex-direction: row;
+  align-items: center;
+  gap: calc(3.7044px * var(--scale, 1));
+}
+
+/* Custom label styles you can use */
+.institute_label_large {
+  font-size: calc(17.2872px * var(--scale, 1));
+}
+
+.institute_label_multiline {
+  line-height: 1.5;
+}
+
+.institute_label_left_aligned {
+  text-align: left;
+}
+
+@media screen and (max-width: 800px) {
+  .institute_check_box_checked {
+    width: 24px;
+    height: 18px;
+    border-width: 2px;
+    border-radius: 10px;
+  }
+
+  .institue_checked_fill {
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 12px;
+    border-radius: 8px;
+  }
+
+  .institute_paragraph_text,
+  .institute_label_large {
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .institute_check_box_checked_mained {
+    gap: 8px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .institute_paragraph_text,
+  .institute_label_large {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,14 @@
+.contact-link {
+    color: var(--secondColor); /* Or any color you prefer */
+    cursor: pointer;
+    
+  }
+  .aboutUsDashboardTexts p:where(:nth-child(3), :nth-child(4), :nth-child(5)) {
+    font-weight: bolder;
+  }
+
+@media (max-width: 480px) {
+  .contact-link {
+    word-break: break-all;
+  }
+}

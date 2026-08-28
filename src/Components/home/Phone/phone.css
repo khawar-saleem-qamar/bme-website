@@ -1,0 +1,306 @@
+.phoneAppMian {
+  width: 98%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.phoneApp {
+  width: 100%;
+  max-width: 1372px;
+  display: flex;
+  justify-content: space-between;
+ 
+}
+.phoneComponent {
+  width: 1237px;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  height: fit-content;
+}
+.firstBg{
+  position: absolute;
+  z-index: -10;
+  left: 38%;
+}
+.seconfBg{
+  position: absolute;
+  z-index: -10 !important;
+  left: -180px;
+  bottom: -70px;
+  height: 500px;
+}
+.seconfBg img{
+  object-fit: fill !important;
+  width: 800px !important;
+  height: 600px;
+}
+.phoneComponent img:nth-child(1) {
+  width: 310px;
+  height: 636px;
+  object-fit: cover;
+}
+.phoneComponent img:nth-child(2) {
+  width: 281px;
+  height: 582px;
+  object-fit: cover;
+}
+.phoneComponent img:nth-child(3) {
+  width: 260px;
+  height: 534px;
+}
+.phoneComponent img:nth-child(4) {
+  width: 221px;
+  height: 451px;
+}
+.phoneComponentPlayButton {
+  width: 125px;
+  display: flex;
+  align-items: end;
+  padding-bottom: 15px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1200px) {
+  .phoneComponent {
+    width: 100%;
+  }
+  .phoneComponent img:nth-child(1) {
+    width: 250px;
+    height: fit-content;
+    object-fit: cover;
+  }
+  .phoneComponent img:nth-child(2) {
+    width: 230px;
+    height: fit-content;
+
+    object-fit: cover;
+  }
+  .phoneComponent img:nth-child(3) {
+    width: 210px;
+    height: fit-content;
+  }
+  .phoneComponent img:nth-child(4) {
+    width: 190px;
+    height: fit-content;
+  }
+  /* .phoneComponentPlayButton{
+        width: 100%;
+    } */
+}
+@media (max-width: 980px) {
+  .phoneComponent {
+    width: 100%;
+  }
+  .phoneComponent img:nth-child(1) {
+    width: 220px;
+    height: fit-content;
+    object-fit: cover;
+  }
+  .phoneComponent img:nth-child(2) {
+    width: 200px;
+    height: fit-content;
+
+    object-fit: cover;
+  }
+  .phoneComponent img:nth-child(3) {
+    width: 180px;
+    height: fit-content;
+  }
+  .phoneComponent img:nth-child(4) {
+    width: 150px;
+    height: fit-content;
+  }
+  /* .phoneComponentPlayButton{
+        width: 100%;
+    } */
+}
+@media (max-width: 850px) {
+  .phoneComponent {
+    width: 100%;
+  }
+  .phoneComponent img:nth-child(1) {
+    width: 180px;
+    height: fit-content;
+    object-fit: cover;
+  }
+  .phoneComponent img:nth-child(2) {
+    width: 160px;
+    height: fit-content;
+
+    object-fit: cover;
+  }
+  .phoneComponent img:nth-child(3) {
+    width: 140px;
+    height: fit-content;
+  }
+  .phoneComponent img:nth-child(4) {
+    width: 120px;
+    height: fit-content;
+  }
+  /* .phoneComponentPlayButton{
+        width: 100%;
+    } */
+}
+@media (max-width: 800px) {
+  .phoneComponent {
+    width: 100%;
+    /* flex-wrap: wrap;
+    display: flex;
+    justify-content: center; */
+  }
+  .phoneApp {
+    width: 100%;
+    /* max-width: 1372px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  }
+  /* .phoneComponent img:nth-child(1){
+        width: 180px;
+        height: fit-content;
+        object-fit: cover;
+    }
+    .phoneComponent img:nth-child(2){
+        width:160px;
+        height: fit-content;
+
+        object-fit: cover;
+    }
+    .phoneComponent img:nth-child(3){
+        width: 120px;
+        height: fit-content;
+
+    }
+    .phoneComponent img:nth-child(4){
+        width: 100px;
+        height: fit-content;
+
+    } */
+  .phoneComponentPlayButton {
+    width: 100%;
+    margin: 0;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .phoneAppMian {
+    margin-top: 55px;
+  }
+  /* .phoneComponentPlayButton{
+        width: 100%;
+    } */
+}
+@media screen and (max-width: 650px) {
+  .phoneComponent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .phoneComponent img:nth-child(1),
+  .phoneComponent img:nth-child(2),
+  .phoneComponent img:nth-child(3),
+  .phoneComponent img:nth-child(4) {
+    width: 220px;
+    height: fit-content;
+    object-fit: contain;
+  }
+}
+
+.phonecomp1{
+  width: 45%;
+  position: relative !important;
+  height: 690px;
+ overflow: visible !important;
+}
+.phonecomp1 h1 , .phonecomp1 p{
+  color: white;
+  margin: 0;
+  text-align: center;
+
+}
+.phonecomp1 h1{
+  font-family: Shrikhand;
+  font-size: 20px;
+  font-weight: 400;
+}
+.phonecomp1 p{
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 16px;
+}
+.phonecomp1 span{
+  color: var(--secondColor);
+}
+.phonecomp1:nth-child(1) img{
+  bottom: 0;
+  position: absolute;
+  z-index: 3 !important;
+  height: 500px !important;
+  right: -30px;
+  width: 110% !important;
+}
+.phonecomp1:nth-child(2) img{
+  top: 0;
+  position: absolute;
+  z-index: 1 !important;
+  height: 500px !important;
+  width: 100% !important;
+}
+.phonecomp1:nth-child(3) img{
+  bottom: 20px;
+  position: absolute;
+  z-index: 2 !important;
+  height: 480px !important;
+  width: 110% !important;
+  right: -20px;
+
+}
+.phonecomp1:nth-child(3) h1{
+ 
+  margin-top: 20px;
+
+}
+.phonecomp1:nth-child(4) img{
+  bottom: 0;
+  position: absolute;
+  z-index: 1 !important;
+  height: 500px !important;
+  width: 100% !important;
+}
+.phonecomp1:nth-child(4) {
+ 
+  width: 32%  !important;
+}
+.phonecomp1:nth-child(2) {
+ 
+  width: 35%  !important;
+}
+.phonecomp1:nth-child(2) {
+display: flex;
+flex-direction: column;
+justify-content: end;
+}
+.phonecomp1 img{
+  width: 110% !important;
+  height: 500px !important;
+  object-fit: fill !important;
+}
+
+.logobg{
+  position: absolute;
+  bottom: 20px;
+  left: 20%;
+
+}
+.logobg img{
+  width: 60px !important;
+  height: fit-content !important;
+  object-fit: cover;
+}

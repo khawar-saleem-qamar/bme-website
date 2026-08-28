@@ -1,0 +1,536 @@
+.bme_learn_stack_title {
+  color: #ff7505;
+  font-family: shrikhand;
+  font-size: calc(30px * var(--scale, 1));
+  line-height: calc(35px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_learn_Stack_subtitle {
+  color: white;
+  font-family: var(--popins);
+  line-height: calc(22px * var(--scale, 1));
+  font-size: calc(18px * var(--scale, 1));
+  text-align: center;
+  font-style: italic;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  font-weight: 600;
+}
+.bme_learn_stack_mained {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.bme_learn_stack_numbder {
+  color: white;
+  font-family: shrikhand;
+  font-size: calc(25px * var(--scale, 1));
+  line-height: calc(25px * var(--scale, 1));
+}
+.bme_what_stack {
+  font-family: shrikhand;
+  color: #ff7505;
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(25px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_learn_flex {
+  display: flex;
+  align-items: center;
+  gap: calc(37.044px * var(--scale, 1));
+  /* background-color: red; */
+  padding: 0;
+  margin: 0;
+  line-height: calc(14.8176px * var(--scale, 1));
+}
+.bme_learn_title_set {
+  font-family: var(--popins);
+  font-size: calc(15px * var(--scale, 1));
+  color: white;
+  font-style: italic;
+  font-weight: 600;
+  line-height: calc(18px * var(--scale, 1));
+}
+.bme_learn_flex_mained {
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+}
+.bme_learn_dot {
+  width: calc(2.4696px * var(--scale, 1));
+  height: calc(2.4696px * var(--scale, 1));
+  border-radius: 50%;
+  background-color: white;
+}
+.bme_learn_dot_contained {
+  display: flex;
+  align-items: center;
+  gap: calc(6.174px * var(--scale, 1));
+}
+.bme_learn_dot_contained_col {
+  display: flex;
+  flex-direction: column;
+}
+.bme_learn_flex_mained_blind {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border: calc(6px * var(--scale, 1)) solid #5ce1e6;
+  width: calc(382.788px * var(--scale, 1));
+  border-radius: calc(20px * var(--scale, 1));
+  padding: calc(14.8176px * var(--scale, 1)) calc(6.174px * var(--scale, 1))
+    calc(14.8176px * var(--scale, 1)) calc(6.174px * var(--scale, 1));
+  background-color: #05233c;
+  gap: calc(12.348px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  /* background-color: red; */
+}
+
+.bme_learn_flex_mained_blind:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1))
+      rgba(92, 225, 230, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(92, 225, 230, 0.2);
+  border-color: #5ce1e6;
+}
+.blink_max_width_set {
+  width: calc(450px * var(--scale, 1));
+  padding-bottom: calc(24.696px * var(--scale, 1));
+  /* background-color: red; */
+}
+.blink_gap_gone {
+  width: calc(500px * var(--scale, 1));
+}
+.blined_color_trim {
+  width: calc(650px * var(--scale, 1));
+  padding-right: calc(12.348px * var(--scale, 1));
+  padding-bottom: calc(25px * var(--scale, 1));
+  margin-top: calc(-60px * var(--scale, 1));
+}
+.blined_color_trim_cone {
+  width: calc(600px * var(--scale, 1));
+  padding-left: calc(12.348px * var(--scale, 1));
+  padding-right: calc(18.522px * var(--scale, 1));
+}
+.bme_stcked_headings {
+  font-size: calc(20px * var(--scale, 1));
+}
+.bme_learn_made_centere {
+  text-align: center;
+}
+.bme_learn_flex_mained_collide {
+  display: flex;
+  align-items: start;
+  gap: calc(6.174px * var(--scale, 1));
+  /* background-color: red; */
+  /* width: 100%; */
+}
+.bme_the_learning_text {
+  color: #ff7505;
+  font-family: shrikhand;
+  font-size: calc(30px * var(--scale, 1));
+  line-height: calc(35px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+.bme_its_about_text {
+  color: white;
+  font-family: var(--popins);
+  font-style: italic;
+  font-weight: 600;
+  font-size: calc(25px * var(--scale, 1));
+  line-height: calc(35px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+.bme_the_learning_text_mained {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+}
+.bme_learn_space_between {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: fit-content;
+  gap: calc(24.696px * var(--scale, 1));
+  /* background-color: red; */
+}
+.bme_three_months_learning {
+  color: #ff7505;
+  font-family: shrikhand;
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(12.348px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+.bme_learn_knight_riders {
+  text-align: center;
+  line-height: calc(20px * var(--scale, 1));
+  font-size: calc(15px * var(--scale, 1));
+}
+.bme_learn_space_between_mained {
+  display: flex;
+  align-items: start;
+  gap: calc(6.174px * var(--scale, 1));
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.learn_stack_page_root {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.learn_stack_footer_wrap {
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.learn_stack_disable_scale {
+  height: auto;
+  min-height: 0;
+  overflow-x: clip;
+  overflow-y: visible;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 24px 32px;
+  box-sizing: border-box;
+}
+
+.learn_stack_disable_scale .bme_learn_stack_mained_gogle {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.learn_stack_disable_scale .bme_learn_space_between_mained,
+.learn_stack_disable_scale .bme_learn_flex_mained_collide,
+.learn_stack_disable_scale .bme_Container_learniend,
+.learn_stack_disable_scale .bme_Container_learniend_collide {
+  justify-content: center;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.learn_stack_disable_scale .bme_learn_space_between {
+  width: 67%;
+  align-items: center;
+}
+
+.learn_stack_disable_scale .bme_learn_flex_mained_blind,
+.learn_stack_disable_scale .blink_max_width_set,
+.learn_stack_disable_scale .blink_gap_gone,
+.learn_stack_disable_scale .blined_color_trim,
+.learn_stack_disable_scale .blined_color_trim_cone,
+.learn_stack_disable_scale .bme_max-width_1 {
+  max-width: 100%;
+}
+
+@media (max-width: 1200px) {
+  .learn_stack_disable_scale {
+    padding: 0 20px 30px;
+  }
+
+  .learn_stack_disable_scale .bme_learn_space_between_mained {
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .learn_stack_disable_scale .bme_learn_space_between {
+    width: 100%;
+    align-items: center;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex_mained_blind,
+  .learn_stack_disable_scale .blink_max_width_set,
+  .learn_stack_disable_scale .blink_gap_gone,
+  .learn_stack_disable_scale .blined_color_trim,
+  .learn_stack_disable_scale .blined_color_trim_cone,
+  .learn_stack_disable_scale .bme_max-width_1 {
+    width: 100%;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex_mained_blind {
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 1024px) {
+  .learn_stack_disable_scale .bme_learn_space_between_mained,
+  .learn_stack_disable_scale .bme_learn_flex_mained_collide,
+  .learn_stack_disable_scale .bme_Container_learniend,
+  .learn_stack_disable_scale .bme_Container_learniend_collide {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .learn_stack_disable_scale .bme_learn_space_between {
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .learn_stack_disable_scale {
+    padding: 0 16px 26px;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex_mained_collide,
+  .learn_stack_disable_scale .bme_learn_space_between_mained,
+  .learn_stack_disable_scale .bme_Container_learniend {
+    gap: 18px;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex_mained_collide,
+  .learn_stack_disable_scale .bme_learn_space_between_mained,
+  .learn_stack_disable_scale .bme_Container_learniend,
+  .learn_stack_disable_scale .bme_Container_learniend_collide {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex_mained_blind {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .learn_stack_disable_scale .arrow_svg_img {
+    display: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .learn_stack_disable_scale {
+    padding: 0 14px 22px;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex {
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .learn_stack_disable_scale .bme_learn_stack_numbder {
+    min-width: 28px;
+  }
+}
+
+@media (max-width: 420px) {
+  .learn_stack_disable_scale {
+    padding: 0 12px 20px;
+  }
+
+  .learn_stack_disable_scale .bme_learn_flex_mained_blind {
+    max-width: 100%;
+  }
+  .bme_the_learning_text{
+    font-size: 20px;
+    line-height: 25px;
+  }
+  .bme_its_about_text{
+    font-size: 15px;
+    line-height: 20px;
+  }
+}
+
+
+.bme_learn_stack_mained_gogle {
+  display: flex;
+  flex-direction: column;
+  gap: calc(12.348px * var(--scale, 1));
+  align-items: center;
+  flex: 1;
+  min-height: 0;
+  max-width: 100%;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.bme_leander_oran {
+  font-size: calc(16px * var(--scale, 1));
+  color: #ff7505;
+  font-family: shrikhand;
+  line-height: calc(20px * var(--scale, 1));
+  text-align: center;
+}
+.bme_learn_title_set_fined {
+  display: flex;
+  flex-direction: column;
+  gap: calc(1.2348px * var(--scale, 1));
+}
+.bme_Container_learniend {
+  display: flex;
+  align-items: center;
+  gap: calc(12.348px * var(--scale, 1));
+}
+.bme_Container_learniend_collide {
+  display: flex;
+  align-items: start;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.arrow_svg_img {
+  width: calc(123.48px * var(--scale, 1));
+  height: fit-content;
+  transform: scaleX(-1) rotate(50deg);
+  margin-top: calc(37.044px * var(--scale, 1));
+}
+.arrow_svg_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.bme_max-width_1 {
+  width: calc(510px * var(--scale, 1));
+}
+
+@media (max-width: 800px) {
+  .learn_stack_page_root {
+    height: auto;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .bme_learn_stack_mained_gogle {
+    justify-content: flex-start;
+    padding: 18px 10px 24px;
+    box-sizing: border-box;
+    gap: 18px;
+  }
+
+  .bme_learn_stack_title {
+    font-size: 28px;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .bme_learn_Stack_subtitle,
+  .bme_the_learning_text,
+  .bme_its_about_text,
+  .bme_learn_title_set,
+  .bme_learn_knight_riders,
+  .bme_leander_oran {
+    font-size: 16px;
+    line-height: 1.45;
+    text-align: center;
+  }
+
+  .bme_learn_space_between_mained,
+  .bme_learn_flex_mained_collide,
+  .bme_Container_learniend,
+  .bme_Container_learniend_collide {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .bme_learn_space_between {
+    width: 100%;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .bme_learn_flex_mained_blind,
+  .blink_max_width_set,
+  .blink_gap_gone,
+  .blined_color_trim,
+  .blined_color_trim_cone,
+  .bme_max-width_1 {
+    width: 90%;
+    max-width: 680px;
+    margin-top: 0;
+    padding: 14px 10px;
+    box-sizing: border-box;
+  }
+
+  .bme_learn_flex {
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .bme_learn_stack_numbder {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .bme_what_stack {
+    font-size: 18px;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .bme_three_months_learning {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .arrow_svg_img {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .bme_learn_stack_mained_gogle {
+    padding: 14px 8px 20px;
+    margin-bottom: 20px;
+  }
+  .bme_Container_learniend{
+  flex-direction: column-reverse !important;
+}
+
+  .bme_learn_stack_title {
+    font-size: 24px;
+  }
+
+  .bme_what_stack {
+    font-size: 16px;
+  }
+
+  .bme_learn_Stack_subtitle,
+  .bme_the_learning_text,
+  .bme_its_about_text,
+  .bme_learn_title_set,
+  .bme_learn_knight_riders,
+  .bme_leander_oran {
+    font-size: 14px;
+  }
+
+  .bme_learn_flex_mained_blind,
+  .blink_max_width_set,
+  .blink_gap_gone,
+  .blined_color_trim,
+  .blined_color_trim_cone,
+  .bme_max-width_1 {
+    border-width: 3px;
+    border-radius: 14px;
+    padding: 10px 8px;
+  }
+}

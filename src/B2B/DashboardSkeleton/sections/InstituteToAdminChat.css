@@ -1,0 +1,209 @@
+/* Support Chat – full width & height, no outer scrollbar; BMEssentia theme */
+
+.instituteToAdminChat.seatControl {
+  width: 100%;
+  max-width: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 85vh;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.instituteToAdminChat .seatControl__header {
+  flex-shrink: 0;
+  margin-bottom: 20px;
+}
+
+.instituteToAdminChat__card {
+  background: var(--card-bg, #0a1e36);
+  border: 1px solid var(--border, #1e3a5a);
+  border-radius: 16px;
+  overflow: hidden;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.instituteToAdminChat__messages {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.instituteToAdminChat__messages::-webkit-scrollbar {
+  width: 8px;
+}
+
+.instituteToAdminChat__messages::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+}
+
+.instituteToAdminChat__messages::-webkit-scrollbar-thumb {
+  background: var(--border, #1e3a5a);
+  border-radius: 4px;
+}
+
+.instituteToAdminChat__empty {
+  color: var(--text-soft, rgba(255, 255, 255, 0.7));
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.instituteToAdminChat__message {
+  padding: 12px 16px;
+  border-radius: 12px;
+  max-width: 85%;
+}
+
+.instituteToAdminChat__message--institute {
+  align-self: flex-end;
+  background: rgba(0, 212, 255, 0.15);
+  border: 1px solid rgba(0, 212, 255, 0.3);
+}
+
+.instituteToAdminChat__message--admin {
+  align-self: flex-start;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border, #1e3a5a);
+}
+
+.instituteToAdminChat__messageSender {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--secondColor, #00d4ff);
+  margin-bottom: 4px;
+}
+
+.instituteToAdminChat__message--admin .instituteToAdminChat__messageSender {
+  color: #fcd34d;
+}
+
+.instituteToAdminChat__messageText {
+  margin: 0 0 6px 0;
+  color: var(--text, #f0f4f8);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.instituteToAdminChat__messageTime {
+  font-size: 0.75rem;
+  color: var(--text-soft, rgba(255, 255, 255, 0.5));
+}
+
+.instituteToAdminChat__form {
+  flex-shrink: 0;
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid var(--border, #1e3a5a);
+}
+
+.instituteToAdminChat__input {
+  flex: 1;
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border, #1e3a5a);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text, #f0f4f8);
+}
+
+.instituteToAdminChat__input:focus {
+  outline: none;
+  border-color: var(--secondColor, #00d4ff);
+}
+
+.instituteToAdminChat__input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.instituteToAdminChat__sendBtn {
+  padding: 14px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  border: none;
+  border-radius: 12px;
+  color: #001220;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.instituteToAdminChat__sendBtn:hover:not(:disabled) {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.instituteToAdminChat__sendBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 1250px) {
+  .instituteToAdminChat.seatControl {
+    padding: 8px;
+    min-height: 0;
+  }
+
+  .instituteToAdminChat .seatControl__header {
+    margin-bottom: 6px;
+  }
+
+  .instituteToAdminChat .seatControl__title {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  .instituteToAdminChat .seatControl__subtitle {
+    font-size: 0.78rem;
+    margin: 0;
+    line-height: 1.25;
+  }
+
+  .instituteToAdminChat__messages {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .instituteToAdminChat__form {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .instituteToAdminChat__input {
+    padding: 10px 12px;
+    font-size: 0.88rem;
+  }
+
+  .instituteToAdminChat__sendBtn {
+    padding: 10px 14px;
+    font-size: 0.88rem;
+  }
+
+  .instituteToAdminChat__message {
+    padding: 9px 12px;
+    border-radius: 10px;
+  }
+
+  .instituteToAdminChat__messageText {
+    font-size: 0.88rem;
+    margin-bottom: 4px;
+  }
+}

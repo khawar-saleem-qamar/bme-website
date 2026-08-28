@@ -1,0 +1,122 @@
+/* User details – same design as AllUsers / Seat Control */
+
+.userDetailsPage.seatControl {
+  /* Uses seatControl padding and layout */
+}
+
+.userDetailsPage__headerRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  justify-content: space-between;
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.userDetailsPage__back {
+  order: 1;
+}
+
+.userDetailsPage__titleInHeader {
+  margin: 0;
+  order: 2;
+  font-size: 2rem;
+}
+
+@media (max-width: 640px) {
+  .userDetailsPage__headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .userDetailsPage__titleInHeader {
+    font-size: 1.6rem;
+  }
+}
+
+.userDetailsPage__body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.userDetailsPage__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+  padding-bottom: 24px;
+}
+
+.userDetailsPage__card {
+  box-sizing: border-box;
+}
+
+.userDetailsPage__card--wide {
+  grid-column: 1 / -1;
+}
+
+.userDetailsPage__cardIcon {
+  margin-right: 8px;
+  opacity: 0.9;
+}
+
+.userDetailsPage__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.userDetailsPage__metaRow {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px;
+  align-items: baseline;
+}
+
+.userDetailsPage__metaLabel {
+  font-size: 0.9rem;
+  color: var(--text-soft, rgba(255, 255, 255, 0.65));
+  font-weight: 500;
+}
+
+.userDetailsPage__metaValue {
+  color: var(--text, #f0f4f8);
+  font-size: 0.98rem;
+  word-break: break-word;
+}
+
+.userDetailsPage__metaValue--mono {
+  font-family: ui-monospace, monospace;
+  font-size: 0.88rem;
+  color: #60a5fa;
+}
+
+.userDetailsPage__quizStats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.userDetailsPage__quizStats p {
+  margin: 0;
+  color: var(--text-soft, #c9d6e8);
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+
+.userDetailsPage .allUsers__empty {
+  margin: 0;
+  padding: 16px 0;
+}
+
+@media (max-width: 640px) {
+  .userDetailsPage__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .userDetailsPage__metaRow {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+}

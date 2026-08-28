@@ -1,0 +1,314 @@
+.internalAdminSection {
+  padding: 24px;
+  max-width: 100%;
+}
+
+.internalAdminSection__loading,
+.internalAdminSection__error,
+.internalAdminSection__empty {
+  color: rgba(255, 255, 255, 0.8);
+  padding: 16px 0;
+}
+
+.internalAdminSection__error {
+  color: #ff9999;
+}
+
+.internalAdminSection__title {
+  font-size: 1.35rem;
+  margin: 0 0 8px 0;
+  color: var(--secondColor, #fff);
+}
+
+.internalAdminSection__subtitle {
+  margin: 0 0 16px 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.internalAdminSection__prioritySupportNote {
+  margin: 0 0 16px 0;
+  padding: 12px 14px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(68, 96, 255, 0.12);
+  border: 1px solid rgba(68, 96, 255, 0.3);
+  border-radius: 8px;
+  line-height: 1.45;
+}
+
+.internalAdminSection__prioritySupportNote strong {
+  color: var(--secondColor, #fff);
+}
+
+.internalAdminSection__badge {
+  display: inline-block;
+  padding: 4px 10px;
+  background: var(--skeleton-primary, #4460ff);
+  color: #fff;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.internalAdminSection__tableWrap {
+  overflow-x: auto;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.internalAdminSection__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.internalAdminSection__table th,
+.internalAdminSection__table td {
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.internalAdminSection__table th {
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--secondColor, #fff);
+}
+
+.internalAdminSection__table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.internalAdminSection__select {
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  cursor: pointer;
+}
+
+.internalAdminSection__smallBtn {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.internalAdminSection__smallBtn.isOn {
+  background: var(--skeleton-primary, #4460ff);
+  border-color: var(--skeleton-primary, #4460ff);
+  color: #fff;
+}
+
+.internalAdminSection__smallBtn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.internalAdminSection__smallBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Internal admin panel wrapper with sub-nav */
+.internalAdminPanel {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.internalAdminPanel__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 16px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.internalAdminPanel__navBtn {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.internalAdminPanel__navBtn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--skeleton-primary, #4460ff);
+  color: #fff;
+}
+
+.internalAdminPanel__navBtn.active {
+  background: var(--skeleton-primary, #4460ff);
+  border-color: var(--skeleton-primary, #4460ff);
+  color: #fff;
+}
+
+.internalAdminPanel__content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.internalAdminSection__form {
+  max-width: 420px;
+}
+
+.internalAdminSection__field {
+  margin-bottom: 16px;
+}
+
+.internalAdminSection__field label {
+  display: block;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 6px;
+}
+
+.internalAdminSection__fieldRow {
+  display: flex;
+  gap: 16px;
+}
+
+.internalAdminSection__fieldRow .internalAdminSection__field {
+  flex: 1;
+}
+
+.internalAdminSection__input {
+  width: 100%;
+  max-width: 280px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.2);
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.internalAdminSection__row {
+  margin-bottom: 16px;
+}
+
+.internalAdminSection__row label {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.internalAdminSection__submitBtn {
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  background: var(--skeleton-primary, #4460ff);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.internalAdminSection__submitBtn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.internalAdminSection__submitBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.internalAdminSection__sectionTitle {
+  font-size: 1.05rem;
+  margin: 0 0 10px 0;
+  color: var(--secondColor, #fff);
+}
+
+.internalAdminSection__block {
+  margin-bottom: 24px;
+}
+
+.internalAdminSection__ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.internalAdminSection__ul li {
+  padding: 6px 0;
+  color: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.internalAdminSection__cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.internalAdminSection__card {
+  min-width: 140px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.internalAdminSection__cardValue {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--skeleton-primary, #4460ff);
+}
+
+.internalAdminSection__cardLabel {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 768px) {
+  .internalAdminSection {
+    padding: 12px;
+  }
+
+  .internalAdminPanel__nav {
+    padding: 12px;
+  }
+
+  .internalAdminPanel__content {
+    padding: 12px;
+  }
+
+  .internalAdminSection__table {
+    min-width: 560px;
+  }
+
+  .internalAdminSection__fieldRow {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .internalAdminSection__input {
+    max-width: 100%;
+  }
+
+  .internalAdminSection__cards {
+    flex-direction: column;
+  }
+
+  .internalAdminSection__card {
+    min-width: 0;
+    width: 100%;
+  }
+}

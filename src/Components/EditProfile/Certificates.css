@@ -1,0 +1,245 @@
+.certificates {
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  background-color: #00213a;
+  color: white;
+}
+
+.certificates-heading h3 {
+  font-size: 20px;
+  font-weight: 400;
+  font-family: Shrikhand;
+  margin-left: 15px;
+}
+
+.certificates-section {
+  display: flex;
+  flex-direction: row;
+  font-family: poppins;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 0px;
+  justify-content: center;
+}
+
+.certificates-list {
+  padding: 2px;
+  display: flex;
+  gap: 15px;
+  align-items: start;
+  border-right: 1px solid white;
+  align-items: end;
+  width: 22%;
+}
+
+.certificates-info h3 {
+  font-family: poppins;
+  font-size: 13px;
+  margin: 0;
+}
+
+.certificates-info p {
+  font-size: 12px;
+  margin-bottom: 9px;
+  margin-top: 9px;
+}
+
+.certificates-info {
+  width: 156px;
+}
+
+.semi {
+  color: rgba(219, 92, 0, 1);
+}
+
+.awards-heading {
+  font-size: 20px;
+  font-weight: 300;
+  margin-left: 15px;
+  font-family: Shrikhand;
+}
+
+.awards-section {
+  font-family: poppins;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 0px;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.awards-list {
+  padding: 2px;
+  border-right: 1px solid white;
+  display: flex;
+  gap: 13px;
+  width: 310px;
+  margin-bottom: 20px;
+}
+.awards {
+  padding: 0;
+}
+.awards-info h3 {
+  font-family: poppins;
+  margin: 0;
+  font-size: 13px;
+}
+
+.awards-info {
+  height: 115px;
+}
+
+.awards-info p {
+  font-size: 12px;
+  margin-bottom: 12px;
+  width: 148px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+  .certificates-heading h3 {
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .certificates-img img {
+    height: 80px;
+    width: 120px;
+    border-radius: 6px;
+  }
+
+  .certificates-list {
+    width: 10%;
+  }
+
+  .certificates-heading h3 {
+    font-size: 18px; /* Adjust the font size as needed */
+  }
+
+  .certificates-section {
+    flex-direction: row; /* Adjust the flex direction as needed */
+    gap: 5px; /* Adjust the gap as needed */
+  }
+
+  .certificates-list {
+    width: 100%; /* Adjust the width as needed */
+    padding: 5px; /* Adjust the padding as needed */
+    border: 0;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .certificates-info p {
+    font-size: 10px; /* Adjust the font size as needed */
+  }
+
+  .certificates-info h3 {
+    font-size: 11px; /* Adjust the font size as needed */
+  }
+
+  .certificates-info {
+    width: 100px; /* Adjust the width as needed */
+  }
+
+  .awards-heading {
+    font-size: 18px; /* Adjust the font size as needed */
+  }
+
+  .awards-section {
+    flex-direction: row; /* Adjust the flex direction as needed */
+    gap: 5px; /* Adjust the gap as needed */
+  }
+
+  .awards-list {
+    width: 100%; /* Adjust the width as needed */
+    padding: 5px; /* Adjust the padding as needed */
+    border: 0;
+  }
+
+  .awards-info p {
+    font-size: 10px; /* Adjust the font size as needed */
+  }
+
+  .awards-info {
+    width: 100px; /* Adjust the width as needed */
+    height: 100px; /* Adjust the height as needed */
+  }
+
+  .awards-img img {
+    height: 80px;
+    width: 120px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1100px) {
+  .certificates-list {
+    width: 40%;
+    padding: 5px;
+    border: 0;
+  }
+
+  .certificates-info {
+    width: 100px;
+  }
+
+  /* .certificates-list{
+        width:40%
+    } */
+
+  .certificates-info p {
+    font-size: 10px;
+  }
+
+  .certificates-info h3 {
+    font-size: 12px;
+  }
+
+  .awards-list {
+    width: 40%;
+    padding: 5px;
+    border: 0;
+    margin-bottom: 0;
+  }
+
+  .awards-info {
+    width: 100px;
+    height: 100px;
+  }
+
+  .awards-info p {
+    font-size: 10px;
+  }
+
+  .awards-info h3 {
+    font-size: 12px;
+  }
+
+  /* .awards-img img{
+        height: 80px;
+        width: 120px;
+    } */
+}
+
+@media (max-width: 992.5px) {
+  .certificates-heading h3 {
+    font-size: 18px;
+  }
+  .awards-heading {
+    font-size: 18px;
+  }
+}
+@media (max-width: 550px) {
+  .certificates-heading h3 {
+    font-size: 16px;
+  }
+  .awards-heading {
+    font-size: 16px;
+  }
+}

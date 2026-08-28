@@ -1,0 +1,154 @@
+.education-infra {
+  position: relative;
+  box-sizing: border-box;
+  color: #ffffff;
+  font-family: var(--popins);
+  padding-bottom: 60px;
+}
+
+.education-infra__inner {
+  margin: 0 auto;
+  max-width: 1200px;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.education-infra__title {
+  font-family: shrikhand;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 10px;
+   text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.education-infra__subtitle {
+  margin: 0 auto 26px;
+  font-size: 16px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.education-infra__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  justify-items: center;
+  margin: 0 15px;
+}
+
+.education-infra__card {
+  width: 100%;
+  min-width: 0;
+  max-width: 540px;
+  background: #05233c;
+  border: 2px solid #0b6dff;
+  border-radius: 14px;
+  padding: 18px 24px 20px;
+  text-align: center;
+  min-height: 210px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.education-infra__card--wide {
+  grid-column: 1 / -1;
+  /* max-width: 620px; */
+}
+
+.education-infra__icon {
+  width: 100px;
+  height: auto;
+}
+.education-infra__icon_location {
+  width: 50px;
+}
+.education-infra__icon_building{
+    width: 70px;
+}
+.education-infra__card-title {
+  font-family: shrikhand;
+  font-size: 25px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.education-infra__card-text {
+  font-size: 14.5px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.45;
+  margin: 0;
+  padding: 0 50px;
+  overflow-wrap: anywhere;
+}
+
+.education-infra .accent {
+  color: #ff7505;
+}
+
+@media (max-width: 900px) {
+  .education-infra__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-infra__card--wide {
+    grid-column: 1;
+    max-width: 540px;
+  }
+}
+
+@media (max-width: 720px) {
+  .education-infra {
+    padding: 24px 0 40px;
+  }
+
+  .education-infra__inner {
+    padding: 0 20px;
+  }
+
+  .education-infra__title {
+    font-size: 26px;
+  }
+
+  .education-infra__subtitle {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .education-infra__grid {
+    gap: 18px;
+  }
+
+  .education-infra__card {
+    padding: 16px 18px 18px;
+  }
+
+  .education-infra__card-title {
+    font-size: 22px;
+  }
+
+  .education-infra__card-text {
+    padding: 0 16px;
+    font-size: 13.5px;
+  }
+}
+
+@media (max-width: 420px) {
+  .education-infra__inner {
+    padding: 0 16px;
+  }
+
+  .education-infra__title {
+    font-size: 23px;
+  }
+
+  .education-infra__card-text {
+    padding: 0 10px;
+  }
+}
+
+
+

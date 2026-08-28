@@ -1,0 +1,178 @@
+.what-gain {
+  position: relative;
+  color: #ffffff;
+  font-family: var(--popins);
+  padding-bottom: 60px;
+}
+
+.what-gain__inner {
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.what-gain__title {
+  font-family: shrikhand;
+  font-size: 34px;
+  font-weight: 500;
+  margin: 0 0 18px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.what-gain__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 26px;
+  margin-bottom: 18px;
+  max-width: 1000px;
+  justify-self: center;
+  justify-content: center;
+}
+
+.what-gain__card {
+  background: #05233c;
+  border: 2px solid #0b6dff;
+  border-radius: 14px;
+  padding: 12px 18px 16px;
+  min-height: 150px;
+}
+
+.what-gain__icon {
+  width: 36px;
+  height: auto;
+  /* margin-bottom: 6px; */
+  filter: saturate(1.2);
+}
+.what-gain__icon_point {
+  width: 55px;
+}
+.what-gain__icon_idea {
+  width: 50px;
+}
+.what-gain__icon_shake {
+  width: 75px;
+}
+.what-gain__card-title {
+  font-family: shrikhand;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 6px 0 6px;
+}
+
+.what-gain__card-text {
+  font-size: 14.5px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.what-gain__discussion-title {
+  font-family: shrikhand;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 16px 0 10px;
+}
+
+.what-gain__discussion {
+  background: rgba(5, 35, 60, 0.75);
+  border: 3px solid #ff7a00;
+  border-radius: 16px;
+  padding: 12px 18px 12px;
+  text-align: left;
+  margin: 0 auto 12px;
+  /* background-color: red; */
+}
+
+.what-gain__discussion-name {
+  font-family: shrikhand;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.what-gain__discussion-time {
+  font-size: 10px;
+  font-weight: 500;
+  font-style: italic;
+  margin-bottom: 6px;
+  padding-left: 20px;
+}
+
+.what-gain__discussion-text {
+  font-size: 14px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.45;
+  margin: 0 0 8px;
+  padding-left: 10px;
+  text-align: center;
+}
+
+.what-gain__discussion-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 12px;
+  font-weight: 600;
+  font-style: italic;
+  padding-left: 100px;
+}
+
+.what-gain__meta-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+  transform: translateY(1px);
+}
+
+.what-gain__meta-icon svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.what-gain__meta-icon--like {
+  color: #ff8a00;
+}
+
+.what-gain__meta-icon--comment {
+  color: #ffffff;
+}
+
+.what-gain__meta-icon--like svg,
+.what-gain__meta-icon--comment svg {
+  fill: currentColor;
+}
+
+@media (max-width: 900px) {
+  .what-gain__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .what-gain__discussion-meta {
+    padding-left: 0;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 720px) {
+  .what-gain {
+    padding: 24px 0 40px;
+  }
+
+  .what-gain__inner {
+    padding: 0 20px;
+  }
+
+  .what-gain__title {
+    font-size: 26px;
+  }
+
+  .what-gain__discussion-title {
+    font-size: 20px;
+  }
+}

@@ -1,0 +1,429 @@
+[type="radio"] {
+  display: none;
+}
+
+.courseDetailsSliderMain {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.courseDetailsSliderA {
+  width: 100%;
+  max-width: 1300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.courseDetailsSliderAComp {
+  width: 80%;
+}
+
+.slide-image {
+  /* object-fit: cover; */
+  transition: border 0.3s ease, box-shadow 0.3s ease, filter 0.4s ease, opacity 0.4s ease;
+}
+
+.high-quality-image.loaded {
+  border: 3px solid white;
+  box-shadow: 0px 0px 4px 2px #0090ff;
+  box-sizing: border-box;
+}
+
+.slide-image.loading {
+
+}
+
+#slider {
+  height: 30vw;
+  max-height: 400px;
+  width: 65%;
+  margin: 0 auto;
+  position: relative;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+}
+
+.slide .image-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.intro-carousel-shimmer {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  border-radius: inherit;
+}
+
+.low-quality-image,
+.high-quality-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.low-quality-image {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.high-quality-image {
+  opacity: 1;
+  filter: none;
+}
+
+.slide .image-container:has(.blur-up-image--intro-slide-main.is-loaded)
+  .low-quality-image {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.slide {
+  position: absolute;
+  width: 95%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  border-radius: 4px;
+  transition: transform 0.4s ease, opacity 0.4s ease, z-index 0.4s ease;
+  cursor: pointer;
+}
+
+.slide.active {
+  transform: translate3d(0, 0, 0) scale(1);
+  opacity: 1;
+  z-index: 3;
+  width: 100%;
+}
+
+.slide.prev {
+  transform: translate3d(-40%, 0, -100px) scale(0.8);
+  z-index: 2;
+}
+
+.slide.morePrev {
+  transform: translate3d(-65%, 0, -100px) scale(0.6);
+  z-index: 1;
+}
+
+.slide.next {
+  transform: translate3d(40%, 0, -100px) scale(0.8);
+  z-index: 2;
+}
+
+.slide.moreNext {
+  transform: translate3d(65%, 0, -100px) scale(0.6);
+  z-index: 1;
+}
+
+.slide:not(.active):not(.prev):not(.next):not(.morePrev):not(.moreNext) {
+  transform: translate3d(0, 0, -200px) scale(0.6);
+  z-index: 0;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.courseSliderArrow {
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+}
+
+.courseSliderArrow img,
+.courseSliderArrow .skipopen {
+  width: 22px;
+  height: auto;
+  max-height: 36px;
+  display: block;
+  object-fit: contain;
+}
+
+.shimmer-placeholderSlider {
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 18, 33, 0.4);
+  position: relative;
+  overflow: hidden;
+  border-radius: inherit;
+  will-change: transform, opacity;
+}
+
+.shimmer-placeholderSlider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -200%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.3) 20%,
+    #001221,
+    #001221 80%,
+    transparent 100%
+  );
+  box-shadow: 0 550px 15px rgba(255, 255, 255, 0.5);
+  animation: shimmer 1.4s infinite ease-in-out, sparkle 1.4s infinite ease-in-out;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes sparkle {
+  0%,
+  100% {
+    opacity: 0.8;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(2.15);
+  }
+}
+
+.noImages {
+  height: 20rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+@media (max-width: 1024px) {
+  .courseDetailsSliderA {
+    width: 96%;
+    margin: 0 auto;
+    gap: 8px;
+  }
+
+  .courseDetailsSliderAComp {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #slider {
+    width: 84%;
+    height: 38vw;
+    max-height: 360px;
+  }
+}
+
+/* Mobile: full image, no crop / no letterbox — box sizes to the photo */
+@media (max-width: 768px) {
+  .courseDetailsSliderMain {
+    width: 100%;
+    max-width: 100%;
+    margin: 12px 0;
+    padding: 0 6px;
+    box-sizing: border-box;
+    overflow: visible;
+  }
+
+  .courseDetailsSliderA {
+    width: 100%;
+    max-width: 100%;
+    gap: 4px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .courseDetailsSliderAComp {
+    width: auto;
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: calc(100% - 56px);
+  }
+
+  .courseSliderArrow {
+    width: 24px;
+    min-width: 24px;
+    padding: 0;
+  }
+
+  .courseSliderArrow img,
+  .courseSliderArrow .skipopen {
+    width: 14px !important;
+    max-width: 14px;
+    height: auto !important;
+    max-height: 22px !important;
+  }
+
+  #slider {
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto;
+    margin: 0 auto;
+    overflow: visible;
+    perspective: none;
+    transform: none;
+    background: none;
+  }
+
+  .slide.prev,
+  .slide.morePrev,
+  .slide.next,
+  .slide.moreNext,
+  .slide:not(.active) {
+    display: none !important;
+  }
+
+  .slide,
+  .slide.active {
+    width: 100%;
+    height: auto;
+    position: relative;
+    transform: none;
+    opacity: 1;
+    z-index: 1;
+    background: none;
+  }
+
+  .slide .image-container {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    position: relative;
+    display: block;
+  }
+
+  .slide.active .image-container .blur-up-image--intro-slide-main {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 160px;
+    display: block;
+    pointer-events: auto;
+  }
+
+  .slide.active .image-container .blur-up-image--intro-slide-main .blur-up-image__img {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: min(52vh, 420px);
+    object-fit: contain !important;
+  }
+
+  .slide.active .image-container .blur-up-image--intro-slide-main.is-loaded {
+    min-height: 0;
+  }
+
+  .slide .image-container .blur-up-image--intro-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 160px;
+  }
+
+  .slide .low-quality-image {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: fill !important;
+    display: block;
+    background: transparent;
+  }
+
+  .slide .high-quality-image {
+    position: absolute !important;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+    background: transparent;
+  }
+
+  .slide .high-quality-image.loaded {
+    position: relative !important;
+    inset: auto;
+    height: auto !important;
+    display: block;
+  }
+
+  .slide .image-container:has(.high-quality-image.loaded) .low-quality-image {
+    display: none !important;
+  }
+
+  .slide .image-container .blur-up-image--intro-slide-main {
+    display: block;
+  }
+
+  .slide
+    .image-container:has(.blur-up-image--intro-slide-main.is-loaded)
+    .low-quality-image {
+    display: none !important;
+  }
+
+  .noImages {
+    height: auto;
+    min-height: 120px;
+    padding: 24px 12px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .courseDetailsSliderMain {
+    margin: 20px 0;
+    padding: 0 4px;
+  }
+
+  .courseDetailsSliderAComp {
+    max-width: calc(100% - 48px);
+  }
+
+  .courseSliderArrow {
+    width: 20px;
+    min-width: 20px;
+  }
+
+  .courseSliderArrow img,
+  .courseSliderArrow .skipopen {
+    width: 12px !important;
+    max-width: 12px;
+    max-height: 18px !important;
+  }
+
+  #slider {
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto;
+  }
+}

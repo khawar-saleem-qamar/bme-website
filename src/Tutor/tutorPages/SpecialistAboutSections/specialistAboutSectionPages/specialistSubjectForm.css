@@ -1,0 +1,470 @@
+/* Specialist subject form — outside library materials */
+
+.specialistSubjectFormMain {
+    width: 100%;
+    min-height: 100dvh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.specialistSubjectFormPage {
+    flex: 1;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 24px 48px;
+    box-sizing: border-box;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.specialistSubjectFormBlock + .specialistSubjectFormBlock {
+    margin-top: 40px;
+    padding-top: 40px;
+    border-top: 2px solid rgba(138, 9, 138, 0.35);
+}
+.specialistSubjectFormBlock{
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+
+}
+
+/* —— Title row (above panel) —— */
+
+.specialistSubjectFormTop {
+    display: flex;
+    align-items: flex-start;
+    justify-content: end;
+    gap: 16px 24px;
+    margin-bottom: 20px;
+}
+
+.specialistSubjectFormTitleWrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.specialistSubjectFormTitleLabel {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 20px;
+    font-style: italic;
+    color: #fff;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.specialistSubjectFormTitleInput {
+    width: 100%;
+    max-width: 520px;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    font-style: italic;
+    color: #fff;
+    background: transparent;
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 3px 22px;
+    outline: none;
+    text-align: center;
+}
+
+.specialistSubjectFormTitleInput:focus {
+    box-shadow: 0 0 14px rgba(219, 92, 0, 0.3);
+}
+
+.specialistSubjectFormAddBtn {
+    flex: 0 0 auto;
+    align-self: center;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 14px;
+    font-style: normal;
+    color: #fff;
+    background: transparent;
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 5px 18px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.specialistSubjectFormAddBtn:hover {
+    background: rgba(255, 117, 5, 0.12);
+}
+
+/* —— Purple panel —— */
+
+.specialistSubjectFormPanel {
+    border-radius: 16px;
+    padding: 24px 22px 28px;
+    box-sizing: border-box;
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.specialistSubjectFormColumns {
+    display: flex;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    justify-content: start;
+    gap: 10px;
+    max-width: 1000px;
+}
+
+.specialistSubjectFormCol {
+    min-width: 0;
+}
+.specialistSubjectFormField2{
+    max-width: 350px;
+}
+.specialistSubjectFormCol--right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.specialistSubjectFormFieldTitle {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 22px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.2;
+    text-align: left;
+
+}
+.specialistSubjectFormFieldTitle2{
+    text-align: center;
+}
+
+.specialistSubjectFormFieldTitle span {
+    color: var(--secondColor);
+}
+
+.specialistSubjectFormFieldTitle--image {
+    text-align: center;
+    font-size: 16px;
+}
+
+.specialistSubjectFormFieldSub {
+    margin: 8px 0 12px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.4;
+}
+
+.specialistSubjectFormTextarea {
+    width: 100%;
+    max-width: 500px;
+    min-height: 140px;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    font-style: italic;
+    color: #fff;
+    background: #041d32;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    padding: 14px 16px;
+    resize: vertical;
+    outline: none;
+}
+
+.specialistSubjectFormTextarea:focus {
+    border-color: #5ce1e6;
+}
+
+.specialistSubjectFormField--schedule {
+    margin-top: 28px;
+}
+
+.specialistSubjectFormScheduleLead {
+    margin: 0 0 8px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 14px;
+    font-style: italic;
+    color: #fff;
+    line-height: 1.45;
+    text-align: left;
+}
+
+.specialistSubjectFormScheduleLead span {
+    color: var(--secondColor);
+    font-weight: 600;
+}
+
+/* —— Day / time schedule (matches teaching dialog) —— */
+
+.specialistSubjectFormDayRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.specialistSubjectFormDayColumn {
+    min-width: 0;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.specialistSubjectFormDayColumn.hasTimes .specialistSubjectFormDayBtn {
+    border-color: var(--secondColor);
+    box-shadow: 0 0 10px rgba(219, 92, 0, 0.22);
+}
+
+.specialistSubjectFormDayBtn {
+    font-family: Shrikhand, cursive;
+    font-size: 11px;
+    font-weight: 300;
+    font-style: normal !important;
+    color: #fff;
+    background: transparent;
+    border: 3px solid #fff;
+    border-radius: 999px;
+    padding: 1px 7px;
+    cursor: pointer;
+    text-align: center;
+    white-space: nowrap;
+    transition: border-color 0.2s, box-shadow 0.25s;
+}
+
+.specialistSubjectFormDayBtn.selected {
+    border-color: var(--secondColor);
+}
+
+.specialistSubjectFormDayTimes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    max-width: 88px;
+}
+
+.specialistSubjectFormTimePill {
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+    font-style: italic;
+    background: transparent;
+    border: 3px solid #fff;
+    border-radius: 999px;
+    padding: 1px 8px;
+    cursor: pointer;
+    min-width: 64px;
+}
+
+.specialistSubjectFormTimePill:hover {
+    border-color: var(--secondColor);
+    background: rgba(255, 117, 5, 0.08);
+}
+
+.specialistSubjectFormTimeTo {
+    font-family: Shrikhand, cursive;
+    font-size: 13px;
+    color: #fff;
+    font-style: normal;
+}
+
+.specialistSubjectFormTimeUtc {
+    font-family: Shrikhand, cursive;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* —— Upload areas —— */
+
+.specialistSubjectFormUploadBox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 160px;
+    background: #041d32;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+    cursor: pointer;
+    padding: 20px;
+    box-sizing: border-box;
+    transition: border-color 0.2s, background 0.2s;
+    margin-top: 40px;
+}
+
+.specialistSubjectFormUploadBox.compact {
+    min-height: 100px;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.specialistSubjectFormUploadBox:hover {
+    border-color: #8a098a;
+    background: rgba(138, 9, 138, 0.08);
+}
+
+.specialistSubjectFormUploadIcon {
+    width: 56px;
+    height: auto;
+    object-fit: contain;
+    opacity: 0.95;
+}
+
+.specialistSubjectFormUploadBox.compact .specialistSubjectFormUploadIcon {
+    width: 44px;
+}
+
+.specialistSubjectFormFileInput {
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.specialistSubjectFormUploadMeta,
+.specialistSubjectFormUploadFormats {
+    margin: 0px 0 0;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+}
+
+.specialistSubjectFormUploadFormats {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.specialistSubjectFormUploadCount {
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    color: #5ce1e6;
+    font-weight: 600;
+    text-align: center;
+}
+
+.specialistSubjectFormDisclaimer {
+    margin: 0px 0 0;
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.75);
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* —— Subject image row —— */
+
+.specialistSubjectFormImageSection {
+    margin-top: 28px;
+}
+
+.specialistSubjectFormImageRow {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.specialistSubjectFormImageCopy {
+    flex: 1 1 200px;
+    min-width: 0;
+    max-width: 500px;
+}
+
+.specialistSubjectFormImageText {
+    margin: 8px 0 0;
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.45;
+    text-align: center;
+}
+
+/* —— Submit —— */
+
+.specialistSubjectFormSubmitWrap {
+    margin-top: 48px;
+    display: flex;
+    justify-content: center;
+    padding: 3px;
+    border: 3px solid var(--secondColor);
+    border-radius: 25px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.specialistSubjectFormSubmit {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 15px;
+    font-style: normal;
+    color: #fff;
+    background-color: #041d32;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    padding: 6px 36px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+
+@media (max-width: 900px) {
+    .specialistSubjectFormColumns {
+        grid-template-columns: 1fr;
+    }
+
+    .specialistSubjectFormTop {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .specialistSubjectFormAddBtn {
+        width: 100%;
+        max-width: 360px;
+    }
+}
+
+@media (max-width: 768px) {
+    .specialistSubjectFormTitleLabel,
+    .specialistSubjectFormFieldTitle {
+        font-size: 19px;
+    }
+
+    .specialistSubjectFormPage {
+        padding: 28px 16px 40px;
+    }
+
+    .specialistSubjectFormPanel {
+        padding: 18px 14px 22px;
+    }
+}

@@ -1,0 +1,25 @@
+.masterMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.master{
+    width: 100%;
+    max-width: 1361px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+@media (max-width:1350px) {
+    .master{
+        padding: 20px;
+        box-sizing: border-box;
+    }
+}
+@media (max-width:890px) {
+    .master{
+        flex-direction: column;
+        align-items: center;
+    }
+}

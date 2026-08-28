@@ -1,0 +1,773 @@
+.payment-slider-section {
+  width: 100%;
+  box-sizing: border-box;
+  position: relative;
+  padding-bottom: 60px;
+}
+
+.payment-slider-title {
+  margin: 0 0 28px;
+  text-align: center;
+  font-family: shrikhand;
+  font-weight: 400;
+  font-size: clamp(24px, 3vw, 40px);
+  color: #ffffff;
+  letter-spacing: 0.3px;
+}
+
+.payment-slider-title span {
+  color: #ff7505;
+}
+
+.paymentError {
+  background-color: #ff4444;
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin: 0 auto 20px;
+  text-align: center;
+  font-family: Poppins, Arial, sans-serif;
+  font-size: 13px;
+  max-width: 680px;
+}
+
+/* ─── Shell / Nav / Viewport ─────────────────────────────────────────────── */
+
+.payment-slider-shell {
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+}
+
+.payment-slider-nav {
+  background: transparent;
+  border: none;
+  flex-shrink: 0;
+  width: 70px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.payment-slider-nav:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+.payment-slider-arrow {
+  width: 0;
+  height: 0;
+  border-top: 26px solid transparent;
+  border-bottom: 26px solid transparent;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.25));
+}
+
+.payment-slider-arrow-left  { border-right: 36px solid #b100b6; }
+.payment-slider-arrow-right { border-left:  36px solid #b100b6; }
+
+.payment-slider-nav:hover .payment-slider-arrow-left  { border-right-color: #d60ad8; }
+.payment-slider-nav:hover .payment-slider-arrow-right { border-left-color:  #d60ad8; }
+
+.payment-slider-viewport {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  height: auto;
+  transition: height 0.35s ease;
+}
+
+.payment-slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  align-items: flex-start;
+  height: auto;
+}
+
+.payment-slider-slide {
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: auto;
+}
+
+/* ─── Card shell ─────────────────────────────────────────────────────────── */
+
+.payment-slider-card {
+  width: min(980px, 100%);
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.payment-slider-card--blue,
+.payment-slider-card--orange {
+  width: 600px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ─── Plan cards ─────────────────────────────────────────────────────────── */
+
+.payment-slider-section .freePlanCard,
+.payment-slider-section .monthlyCard,
+.payment-slider-section .quarterlyCard,
+.payment-slider-section .yearlyCard {
+  width: 100%;
+  background-color: #05233c;
+  border-radius: 14px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  box-sizing: border-box;
+}
+
+.payment-slider-section .freePlanCard   { border: 2px solid #4ca626; }
+.payment-slider-section .monthlyCard    { border: 2px solid #006efd; }
+.payment-slider-section .quarterlyCard  { border: 2px solid #ff7505; }
+.payment-slider-section .yearlyCard     { border: 2px solid #8a098a; }
+
+.payment-slider-section .freePlanCard h1,
+.payment-slider-section .monthlyCard h1,
+.payment-slider-section .quarterlyCard h1,
+.payment-slider-section .yearlyCard h1 {
+  margin: 0;
+  text-align: center;
+  font-family: shrikhand;
+  font-weight: 400;
+  font-size: clamp(18px, 2.5vw, 30px);
+  color: #ffffff;
+  line-height: 1.3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.payment-slider-section .freePlanCard span { color: #ff7505; }
+.payment-slider-section .monthlyCard span  { color: #006efd; }
+.payment-slider-section .quarterlyCard span{ color: #ff7505; }
+
+.payment-slider-section .paymentSpan {
+  padding-left: 4px;
+  color: #ff7505;
+}
+
+.payment-slider-section .freePlanCard h1 p {
+  color: #4ca626;
+  margin: 0;
+  font-family: shrikhand;
+}
+
+/* ─── Body text ──────────────────────────────────────────────────────────── */
+
+.payment-slider-section p,
+.payment-slider-section ul li {
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: #ffffff;
+  font-family: Poppins, Arial, sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.payment-slider-section .PyementWorking {
+  font-family: shrikhand;
+  font-style: normal;
+  margin: 12px 0 6px;
+}
+
+.payment-slider-section .PyementWorking2 {
+  margin-bottom: 4px;
+}
+
+.payment-slider-section .monthlyCardPrice {
+  font-size: clamp(20px, 2.8vw, 32px);
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.payment-slider-section .monthlyCardPrice p {
+  font-family: shrikhand;
+  font-size: 14px;
+  margin: 0 0 2px;
+}
+
+/* ─── Highlights / pills ─────────────────────────────────────────────────── */
+
+.payment-slider-section .freeTrialHighlight {
+  border: 1px solid #4ca626;
+  border-radius: 999px;
+  padding: 6px 16px;
+  text-align: center;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.payment-slider-section .freeTrialHighlight p {
+  font-family: shrikhand;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.payment-slider-section .freeTrialHighlight span { color: #4ca626; }
+
+.payment-slider-section .freeTrialHighlight2           { padding: 8px 20px; }
+.payment-slider-section .freeTrialHighlightMonth       { border-color: #006efd; }
+.payment-slider-section .freeTrialHighlightQuar        { border-color: #ff7505; }
+.payment-slider-section .yearlyHighlight               { border-color: #8a098a; }
+.payment-slider-section .freeTrialHighlightMonth span  { color: #006efd; }
+.payment-slider-section .freeTrialHighlightQuar span   { color: #ff7505; }
+.payment-slider-section .yearlyHighlight span          { color: #8a098a; }
+
+/* ─── Points list ────────────────────────────────────────────────────────── */
+
+.payment-slider-section .paymentPoints {
+  width: 100%;
+}
+
+.payment-slider-section .paymentPoints ul {
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+
+.payment-slider-section .paymentPoints ul li {
+  margin-bottom: 10px;
+}
+
+/* ─── Logo / button ──────────────────────────────────────────────────────── */
+
+.paymentLogo {
+  width: 34px;
+  margin-bottom: -12px;
+}
+
+.payment-slider-button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+.payment-slider-section .planButton button {
+  border: 3px solid #4ca626;
+  background-color: #05233c;
+  padding: 8px 26px;
+  font-family: shrikhand;
+  font-size: 20px;
+  color: #ffffff;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.payment-slider-section .planButton button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.payment-slider-section .planButton button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 16px rgba(0, 0, 0, 0.25);
+}
+
+.payment-slider-card--blue   .planButton button { border-color: #006efd; }
+.payment-slider-card--orange .planButton button { border-color: #ff7505; }
+.payment-slider-card--purple .planButton button { border-color: #8a098a; }
+
+/* ─── Dots ───────────────────────────────────────────────────────────────── */
+
+.payment-slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.payment-slider-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #ffffff70;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.payment-slider-dot.is-active {
+  background-color: #ffffff;
+  transform: scale(1.2);
+}
+
+/* ─── Accessibility ──────────────────────────────────────────────────────── */
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ─── Arrow images (SVG nav) ─────────────────────────────────────────────── */
+
+.arrow_forward_one_piece {
+  width: 40px;
+  height: fit-content;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.arrow_Forward_one_left_Scale {
+  transform: scale(-1);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Large tablets (≤ 1100px) ───────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .payment-slider-shell {
+    padding: 0 24px;
+  }
+}
+
+/* ─── Tablets portrait / small laptop (≤ 900px) ─────────────────────────── */
+@media (max-width: 900px) {
+  .payment-slider-shell {
+    gap: 12px;
+    padding: 0 16px;
+  }
+
+  .payment-slider-nav {
+    width: 48px;
+    height: 80px;
+  }
+
+  .payment-slider-arrow {
+    border-top-width: 18px;
+    border-bottom-width: 18px;
+  }
+
+  .payment-slider-arrow-left  { border-right-width: 26px; }
+  .payment-slider-arrow-right { border-left-width:  26px; }
+
+  .arrow_forward_one_piece { width: 32px; }
+
+  /* Cards: full-width on tablets so content breathes */
+  .payment-slider-card--blue,
+  .payment-slider-card--orange {
+    width: 100%;
+  }
+
+  .payment-slider-section .freePlanCard,
+  .payment-slider-section .monthlyCard,
+  .payment-slider-section .quarterlyCard,
+  .payment-slider-section .yearlyCard {
+    padding: 20px 18px;
+  }
+
+  .payment-slider-section .planButton button {
+    font-size: 18px;
+  }
+}
+
+/* ─── Tablets narrow / large phones landscape (≤ 768px) ─────────────────── */
+@media (max-width: 768px) {
+  .payment-slider-section {
+    padding-bottom: 44px;
+  }
+
+  .payment-slider-title {
+    font-size: clamp(20px, 5vw, 30px);
+    padding: 0 12px;
+    margin-bottom: 20px;
+  }
+
+  .payment-slider-shell {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .payment-slider-nav {
+    width: 40px;
+    height: 64px;
+  }
+
+  .payment-slider-arrow {
+    border-top-width: 16px;
+    border-bottom-width: 16px;
+  }
+
+  .payment-slider-arrow-left  { border-right-width: 22px; }
+  .payment-slider-arrow-right { border-left-width:  22px; }
+
+  .arrow_forward_one_piece { width: 26px; }
+
+  .payment-slider-section .freePlanCard h1,
+  .payment-slider-section .monthlyCard h1,
+  .payment-slider-section .quarterlyCard h1,
+  .payment-slider-section .yearlyCard h1 {
+    font-size: clamp(15px, 4vw, 22px);
+  }
+
+  .payment-slider-section .monthlyCardPrice {
+    font-size: clamp(18px, 4.5vw, 26px);
+  }
+
+  .payment-slider-section p,
+  .payment-slider-section ul li {
+    font-size: 12.5px;
+  }
+
+  .payment-slider-section .freeTrialHighlight {
+    border-radius: 14px;
+  }
+
+  .payment-slider-section .freeTrialHighlight p {
+    font-size: 13px;
+  }
+
+  .payment-slider-section .planButton button {
+    font-size: 16px;
+    padding: 8px 20px;
+  }
+}
+
+/* ─── Phones landscape / small tablets (≤ 640px) ────────────────────────── */
+@media (max-width: 640px) {
+  .payment-slider-section {
+    margin: 40px 0;
+    padding: 36px 0 44px;
+  }
+
+  .payment-slider-title {
+    padding: 0 16px;
+  }
+
+  /* Float navs over the card on narrow screens */
+  .payment-slider-shell {
+    gap: 0;
+    padding: 0;
+    position: relative;
+  }
+
+  .payment-slider-viewport {
+    padding: 0 44px;
+  }
+
+  .payment-slider-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    background: rgba(5, 35, 60, 0.75);
+    border-radius: 50%;
+    z-index: 2;
+  }
+
+  .payment-slider-shell .payment-slider-nav:first-of-type { left: 0; }
+  .payment-slider-shell .payment-slider-nav:last-of-type  { right: 0; }
+
+  .arrow_forward_one_piece { width: 20px; }
+
+  .payment-slider-section .freePlanCard,
+  .payment-slider-section .monthlyCard,
+  .payment-slider-section .quarterlyCard,
+  .payment-slider-section .yearlyCard {
+    padding: 16px 14px;
+  }
+
+  .payment-slider-section .freeTrialHighlight {
+    border-radius: 14px;
+    padding: 6px 12px;
+  }
+
+  .payment-slider-section .freeTrialHighlight2 {
+    border-radius: 14px;
+    padding: 8px 14px;
+  }
+
+  .payment-slider-section .paymentPoints ul {
+    padding-left: 18px;
+  }
+
+  .payment-slider-section .freePlanCard h1,
+  .payment-slider-section .monthlyCard h1,
+  .payment-slider-section .quarterlyCard h1,
+  .payment-slider-section .yearlyCard h1 {
+    font-size: clamp(14px, 4.5vw, 20px);
+  }
+
+  .payment-slider-section .monthlyCardPrice {
+    font-size: clamp(18px, 5vw, 24px);
+  }
+
+  .payment-slider-section .monthlyCardPrice p {
+    font-size: 12px;
+  }
+
+  .payment-slider-section p,
+  .payment-slider-section ul li {
+    font-size: 12px;
+  }
+
+  .payment-slider-section .freeTrialHighlight p {
+    font-size: 12.5px;
+  }
+
+  .payment-slider-section .planButton button {
+    font-size: 15px;
+    padding: 8px 18px;
+  }
+}
+
+/* ─── Phones (≤ 520px) ───────────────────────────────────────────────────── */
+@media (max-width: 520px) {
+  .payment-slider-viewport {
+    padding: 0 36px;
+  }
+
+  .payment-slider-nav {
+    width: 32px;
+    height: 32px;
+  }
+
+  .arrow_forward_one_piece { width: 18px; }
+
+  .payment-slider-section .freePlanCard,
+  .payment-slider-section .monthlyCard,
+  .payment-slider-section .quarterlyCard,
+  .payment-slider-section .yearlyCard {
+    padding: 14px 10px;
+  }
+
+  .payment-slider-section .PyementWorking {
+    font-size: 14px;
+  }
+
+  .payment-slider-section .planButton button {
+    font-size: 14px;
+    padding: 7px 16px;
+  }
+}
+
+/* ─── Small phones (≤ 420px) ─────────────────────────────────────────────── */
+@media (max-width: 420px) {
+  .payment-slider-section {
+    padding: 0px 0 0px;
+  }
+
+  .payment-slider-viewport {
+    padding: 0 30px;
+  }
+
+  .payment-slider-nav {
+    width: 28px;
+    height: 28px;
+  }
+
+  .arrow_forward_one_piece { width: 15px; }
+
+  .payment-slider-title {
+    font-size: clamp(16px, 5.5vw, 22px);
+    padding: 0 10px;
+  }
+
+  .payment-slider-section .freePlanCard,
+  .payment-slider-section .monthlyCard,
+  .payment-slider-section .quarterlyCard,
+  .payment-slider-section .yearlyCard {
+    padding: 12px 8px;
+  }
+
+  .payment-slider-section .freePlanCard h1,
+  .payment-slider-section .monthlyCard h1,
+  .payment-slider-section .quarterlyCard h1,
+  .payment-slider-section .yearlyCard h1 {
+    font-size: clamp(13px, 4.2vw, 17px);
+  }
+
+  .payment-slider-section .monthlyCardPrice {
+    font-size: clamp(16px, 5vw, 20px);
+  }
+
+  .payment-slider-section p,
+  .payment-slider-section ul li {
+    font-size: 11.5px;
+  }
+
+  .payment-slider-section .freeTrialHighlight p {
+    font-size: 11.5px;
+  }
+
+  .payment-slider-section .freeTrialHighlight {
+    padding: 5px 8px;
+    border-radius: 10px;
+  }
+
+  .payment-slider-section .freeTrialHighlight2 {
+    padding: 6px 10px;
+    border-radius: 10px;
+  }
+
+  .payment-slider-section .paymentPoints ul {
+    padding-left: 14px;
+  }
+
+  .payment-slider-section .planButton button {
+    font-size: 13px;
+    padding: 6px 14px;
+  }
+}
+
+/* ─── Tiny phones (≤ 360px) ──────────────────────────────────────────────── */
+@media (max-width: 360px) {
+  .payment-slider-viewport {
+    padding: 0 24px;
+  }
+
+  .payment-slider-nav {
+    width: 24px;
+    height: 24px;
+  }
+
+  .arrow_forward_one_piece { width: 12px; }
+
+  .payment-slider-section .freePlanCard h1,
+  .payment-slider-section .monthlyCard h1,
+  .payment-slider-section .quarterlyCard h1,
+  .payment-slider-section .yearlyCard h1 {
+    font-size: 12px;
+  }
+
+  .payment-slider-section p,
+  .payment-slider-section ul li {
+    font-size: 11px;
+  }
+
+  .payment-slider-section .planButton button {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+}
+
+/* ─── Mobile/Tablet hard override: strict single-card viewport ───────────── */
+@media (max-width: 1024px) {
+  .payment-slider-shell {
+    position: relative;
+    gap: 0;
+    padding: 0 12px;
+  }
+
+  .payment-slider-viewport {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 16px;
+  }
+
+  .payment-slider-track {
+    width: 100%;
+  }
+
+  .payment-slider-slide {
+    min-width: 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  .payment-slider-card,
+  .payment-slider-card--blue,
+  .payment-slider-card--orange {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .payment-slider-nav {
+    position: absolute;
+    top: 35%;
+    transform: translateY(-50%);
+    width: 34px;
+    height: 34px;
+    background: rgba(5, 35, 60, 0.88);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 50%;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .payment-slider-shell .payment-slider-nav:first-of-type {
+    left: 6px;
+  }
+
+  .payment-slider-shell .payment-slider-nav:last-of-type {
+    right: 6px;
+  }
+
+  .arrow_forward_one_piece {
+    width: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .payment-slider-nav {
+    width: 30px;
+    height: 30px;
+  }
+
+  .arrow_forward_one_piece {
+    width: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .payment-slider-nav {
+    width: 26px;
+    height: 26px;
+  }
+
+  .payment-slider-shell .payment-slider-nav:first-of-type {
+    left: -5px;
+  }
+
+  .payment-slider-shell .payment-slider-nav:last-of-type {
+    right: -5px;
+  }
+
+  .arrow_forward_one_piece {
+    width: 12px;
+  }
+}

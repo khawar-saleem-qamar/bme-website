@@ -1,0 +1,257 @@
+/* Shared Specialist About layout — header/footer reused across steps */
+
+.specialistAboutMain {
+    width: 100%;
+    min-height: 100dvh;
+    box-sizing: border-box;
+    padding: 0px 0px;
+}
+
+
+
+.specialistAbout {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100dvh - 72px);
+    box-sizing: border-box;
+}
+
+.specialistAboutHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.specialistAboutHeaderBox {
+    flex: 1 1 480px;
+    max-width: 750px;
+    background-color: #041d32;
+    border: 2px solid #0a2c49;
+    padding: 12px 20px;
+    box-sizing: border-box;
+}
+
+
+
+.specialistAboutHeaderBox--verification h1 {
+    font-size: 26px;
+}
+
+
+
+.specialistAboutHeader--verification {
+    align-items: flex-start;
+}
+
+.specialistAboutContent--verification {
+    align-items: flex-start;
+    margin-top: 28px;
+}
+
+.specialistAboutContent--verification-confirm {
+    align-items: center;
+}
+
+.specialistAboutHeaderBox h1 {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 26px;
+    text-align: center;
+    font-style: normal;
+    color: #fff;
+    margin: 0;
+    line-height: 1;
+}
+
+.specialistAboutHeaderBox h1 span {
+    color: var(--secondColor);
+}
+
+.specialistAboutHeaderSubtitle {
+    margin: 12px 0 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.45;
+    color: #fff;
+    margin: 0;
+}
+
+.specialistAboutStepBadge {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 8px;
+    min-width: 120px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.specialistAboutStepNum {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 1;
+    color: var(--secondColor);
+}
+
+.specialistAboutStepTitle {
+    margin: 4px 0 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 25px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.specialistAboutStepTitle span {
+    color: var(--secondColor);
+}
+
+.specialistAboutContent {
+    flex: 1;
+    width: 100%;
+    margin-top: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.specialistAboutFooter {
+    position: relative;
+    width: 100%;
+    margin-top: 48px;
+    min-height: 72px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 8px;
+}
+
+.specialistAboutCopyright {
+    position: absolute;
+    left: 0;
+    bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.specialistAboutCopyright img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    opacity: 0.85;
+}
+
+.specialistAboutCopyright span {
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.2;
+}
+
+.specialistAboutSubmitWrap {
+    padding: 3px;
+    border: 3px solid var(--secondColor);
+    border-radius: 25px;
+    background-color: transparent;
+}
+
+.specialistAboutSubmit {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 15px;
+    font-style: italic;
+    color: #fff;
+    background-color: #041d32;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    padding: 7px 24px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.specialistAboutSubmit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+
+
+@media (max-width: 900px) {
+    .specialistAboutMain {
+        padding: 24px 16px 32px;
+    }
+
+    .specialistAboutHeader {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .specialistAboutHeaderBox {
+        width: 100%;
+        max-width: none;
+    }
+
+    .specialistAboutStepBadge {
+        padding-top: 0;
+    }
+
+    .specialistAboutFooter {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding-bottom: 0;
+    }
+
+    .specialistAboutCopyright {
+        position: static;
+        order: 2;
+    }
+
+    .specialistAboutSubmitWrap {
+        order: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .specialistAboutMain {
+        padding: 16px 12px 24px;
+        overflow-x: hidden;
+    }
+
+    .specialistAboutHeaderBox {
+        flex: 1 1 100%;
+        padding: 10px 14px;
+        min-width: 0;
+    }
+
+    .specialistAboutHeaderBox h1,
+    .specialistAboutHeaderBox--verification h1 {
+        font-size: 20px;
+    }
+
+    .specialistAboutHeaderSubtitle {
+        font-size: 13px;
+    }
+
+    .specialistAboutStepBadge {
+        min-width: 0;
+        padding: 12px 8px;
+        width: 100%;
+    }
+}
+

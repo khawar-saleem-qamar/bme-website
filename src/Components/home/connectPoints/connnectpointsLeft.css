@@ -1,0 +1,79 @@
+.connectPointsLeft {
+  width: 680px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.connectPointsLeftImggroup1,
+.connectPointsLeftImggroup2 {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.connectPointsLeftImggroup1 img,
+.connectPointsLeftImggroup2 img {
+  cursor: pointer;
+  border-radius: 2px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.connectPointsLeftImggroup1 img:nth-child(1),
+.connectPointsLeftImggroup2 img:nth-child(2) {
+  width: 300px;
+  height: 285px;
+}
+
+.connectPointsLeftImggroup1 img:nth-child(2),
+.connectPointsLeftImggroup2 img:nth-child(1) {
+  width: 274px;
+  height: 240px;
+}
+
+@media (max-width: 900px) {
+  .connectPointsLeftImggroup1,
+  .connectPointsLeftImggroup2 {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media (max-width: 768px) {
+  .connectPointsLeftImggroup1,
+  .connectPointsLeftImggroup2 {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+  .connectPointsLeftImggroup1 img,
+  .connectPointsLeftImggroup2 img {
+    cursor: pointer;
+    border-radius: 2px;
+    transition: transform 0.3s ease-in-out;
+    width: 240px !important;
+    height: auto !important;
+  }
+}
+@media (max-width: 510px) {
+  .connectPointsLeftImggroup1 img,
+  .connectPointsLeftImggroup2 img {
+    cursor: pointer;
+    border-radius: 2px;
+    transition: transform 0.3s ease-in-out;
+    width: 180px !important;
+    height: auto !important;
+  }
+}
+@media (max-width: 390px) {
+  .connectPointsLeftImggroup1 img,
+  .connectPointsLeftImggroup2 img {
+    cursor: pointer;
+    border-radius: 2px;
+    transition: transform 0.3s ease-in-out;
+    width: 140px !important;
+    height: auto !important;
+  }
+}

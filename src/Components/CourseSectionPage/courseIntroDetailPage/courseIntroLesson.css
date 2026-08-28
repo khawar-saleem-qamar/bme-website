@@ -1,0 +1,588 @@
+.courseIntroLesson {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.courseIntroLessonHeading {
+    display: flex;
+    justify-content: start;
+    width: 75%;
+    max-width: 1020px;
+}
+
+.checkMarkCompleted {
+    display: flex;
+    justify-content: end;
+    position: absolute;
+    z-index: 10;
+    right: 15px;
+    top: 15px;
+    pointer-events: none;
+}
+
+.lesson-complete-check {
+    color: white !important;
+    font-size: 28px !important;
+    width: 28px !important;
+    height: 28px !important;
+}
+
+.courseIntroLessonHeading p {
+    color: var(--secondColor);
+    font-family: Shrikhand;
+    font-size: 40px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 48.47px;
+    text-align: left;
+    text-decoration: none;
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    margin-top: -20px;
+    margin-bottom: 40px;
+}
+
+.section {
+    max-width: 1360px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.courseIntroCloseable {
+    width: 75%;
+    max-width: 1020px;
+    border: 2px solid #FFFFFF;
+    box-shadow: 0px 0px 4px 6px #4460FF;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 16px 20px 30px;
+    box-sizing: border-box;
+    border-radius: 22px;
+    margin-bottom: 25px;
+}
+
+.courseIntroCloseable p {
+    font-family: Poppins;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 44.8px;
+    letter-spacing: 0.18899083137512207px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    padding: 0;
+    margin: 0;
+}
+
+.cardsContainer {
+    width: 75%;
+    max-width: 1020px;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 30px;
+    margin: 20px auto 50px;
+    padding-top: 64px;
+    box-sizing: border-box;
+}
+
+.cardCourseIntroLesson {
+    height: 250px;
+    background-color: #001221;
+    border: 3px solid #FFFFFF;
+    box-shadow: 0px 0px 4px 6px #4460FF;
+    width: calc((100% - 60px) / 3);
+    border-radius: 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    cursor: pointer;
+    margin: 0 0 30px 0;
+    position: relative;
+}
+
+.cardTitleIntroLesson {
+    font-family: Julee;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--secondColor);
+    margin: 0;
+}
+
+.cardDescriptionintroLesson {
+    font-family: Shrikhand;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: 4px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin-top: 20px;
+    word-break: break-word;
+}
+
+.OpendSectionContent {
+    font-family: Poppins;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 30.8px;
+    letter-spacing: 0.18899083137512207px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    padding: 0;
+}
+
+.courseIntroContent.cardsContent {
+    position: relative;
+    overflow: visible;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media (max-width: 1300px) {
+    .cardDescriptionintroLesson {
+        font-size: 19px;
+        font-weight: 400;
+        letter-spacing: 4px;
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .cardTitleIntroLesson {
+        font-size: 30px;
+        line-height: 38px;
+    }
+    .cardDescriptionintroLesson {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .courseIntroLessonHeading p {
+        font-size: 34px;
+    }
+    .courseIntroCloseable p {
+        font-size: 24px;
+    }
+    .OpendSectionContent {
+        font-size: 18px;
+        line-height: 30.8px;
+    }
+    .cardsContainer {
+        justify-content: flex-start;
+        gap: 20px;
+    }
+    .cardCourseIntroLesson {
+        height: 250px;
+        width: calc((100% - 40px) / 3);
+        margin-bottom: 22px;
+    }
+}
+
+@media (max-width: 910px) {
+    .cardsContainer {
+        justify-content: flex-start;
+        gap: 18px;
+    }
+    .cardCourseIntroLesson {
+        width: calc((100% - 18px) / 2);
+        margin-bottom: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .courseIntroLesson {
+        width: 100%;
+        padding: 0;
+        box-sizing: border-box;
+        overflow-x: clip;
+    }
+
+    .courseIntroLessonHeading {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 4px;
+        box-sizing: border-box;
+        justify-content: flex-start;
+    }
+
+    .courseIntroLessonHeading p {
+        font-size: 22px;
+        line-height: 1.25;
+        word-break: break-word;
+        margin-top: 0 !important;
+        margin-bottom: 14px !important;
+    }
+
+    .courseIntroCloseable {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 12px;
+        padding: 12px 14px;
+        box-sizing: border-box;
+        border-radius: 14px;
+        border-width: 1.5px;
+        /* Soft glow — large 6px shadow was clipping / crowding on mobile */
+        box-shadow: 0 0 0 2px #4460FF;
+        align-items: center;
+        gap: 10px;
+        min-height: 48px;
+    }
+
+    .courseIntroCloseable p {
+        font-size: 14px;
+        line-height: 1.35;
+        letter-spacing: 0;
+        flex: 1 1 auto;
+        min-width: 0;
+        word-break: break-word;
+        padding-right: 4px;
+    }
+
+    .courseIntroCloseable img,
+    .courseIntroCloseable .skipopen {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+        margin-left: auto;
+    }
+
+    .OpendSectionContent {
+        font-size: 14px;
+        line-height: 1.5;
+        word-break: break-word;
+    }
+
+    .cardTitleIntroLesson {
+        font-size: 18px;
+        line-height: 1.25;
+        letter-spacing: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0 2px;
+        word-break: break-word;
+    }
+
+    .cardDescriptionintroLesson {
+        font-size: 14px;
+        margin-top: 8px;
+        margin-bottom: 0;
+        line-height: 1.4;
+        letter-spacing: 0;
+        width: 100%;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+        overflow: hidden;
+        word-break: break-word;
+    }
+
+    .cardsContainer {
+        width: 100%;
+        max-width: 100%;
+        gap: 10px;
+        justify-content: center;
+        align-items: stretch;
+        padding: 8px 2px 16px;
+        margin: 8px 0 12px;
+        box-sizing: border-box;
+    }
+
+    .cardCourseIntroLesson,
+    .cardCourseIntroLesson.tooltip-container {
+        height: auto;
+        min-height: 0;
+        width: calc((100% - 10px) / 2);
+        max-width: none;
+        min-width: 0;
+        margin-bottom: 0;
+        padding: 30px 10px 14px;
+        box-sizing: border-box;
+        border-width: 2px;
+        border-radius: 14px;
+        box-shadow: 0 0 0 2px #4460FF;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 4px;
+    }
+
+    .checkMarkCompleted {
+        right: 6px;
+        top: 6px;
+    }
+
+    .checkMarkCompleted .lesson-complete-check,
+    .checkMarkCompleted .MuiSvgIcon-root,
+    .checkMarkCompleted svg {
+        font-size: 22px !important;
+        width: 22px !important;
+        height: 22px !important;
+    }
+
+    .section {
+        padding: 0;
+        max-width: 100%;
+        width: 100%;
+        box-sizing: border-box;
+        overflow-x: clip;
+    }
+}
+
+@media (max-width: 600px) {
+    .courseIntroLessonHeading p {
+        font-size: 20px;
+        margin-top: 0 !important;
+        margin-bottom: 12px !important;
+    }
+
+    .courseIntroLessonHeading {
+        width: 100%;
+        max-width: none;
+        padding: 0 2px;
+        box-sizing: border-box;
+    }
+
+    .courseIntroCloseable p {
+        font-size: 13px;
+        line-height: 1.35;
+    }
+
+    .courseIntroCloseable {
+        width: 100%;
+        max-width: none;
+        padding: 11px 12px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+    }
+
+    .section {
+        padding: 0;
+    }
+
+    .OpendSectionContent {
+        font-size: 13px;
+        line-height: 1.45;
+        margin: 0;
+        padding-bottom: 12px;
+    }
+
+    .cardsContainer {
+        width: 100%;
+        max-width: none;
+        gap: 8px;
+        margin: 8px 0 10px;
+        justify-content: center;
+    }
+
+    .cardCourseIntroLesson,
+    .cardCourseIntroLesson.tooltip-container {
+        height: auto;
+        min-height: 0;
+        width: calc((100% - 8px) / 2);
+        max-width: none;
+        padding: 24px 8px 10px;
+    }
+
+    .cardTitleIntroLesson {
+        font-size: 17px;
+        line-height: 1.25;
+        letter-spacing: 0;
+    }
+
+    .cardDescriptionintroLesson {
+        font-size: 13px;
+        margin-top: 6px;
+        letter-spacing: 0;
+        -webkit-line-clamp: 4;
+        line-clamp: 4;
+    }
+
+    .checkMarkCompleted {
+        right: 5px;
+        top: 5px;
+    }
+
+    .checkMarkCompleted .lesson-complete-check,
+    .checkMarkCompleted .MuiSvgIcon-root,
+    .checkMarkCompleted svg {
+        font-size: 20px !important;
+        width: 20px !important;
+        height: 20px !important;
+    }
+}
+
+@media (max-width: 380px) {
+    .courseIntroCloseable p {
+        font-size: 12px;
+    }
+
+    .cardCourseIntroLesson,
+    .cardCourseIntroLesson.tooltip-container {
+        min-height: 0;
+        padding: 26px 8px 12px;
+    }
+
+    .cardTitleIntroLesson {
+        font-size: 16px;
+    }
+
+    .cardDescriptionintroLesson {
+        font-size: 12px;
+    }
+}
+
+/* Tooltip Styles */
+.tooltip-container {
+    position: relative;
+}
+
+/* Keep lesson cards as flex — .tooltip-container must not collapse them to inline-block */
+.cardCourseIntroLesson.tooltip-container {
+    display: flex;
+}
+
+.tooltip {
+    position: absolute;
+    bottom: calc(100% + 15px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 12px 20px;
+    background-color: #001221;
+    border-radius: 10px;
+    box-shadow: 0px 0px 4px 3px #4460FF;
+    border: 3px solid #FFFFFF;
+    color: white;
+    font-size: 14px;
+    font-family: Poppins;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1200;
+    box-sizing: border-box;
+    --arrow-left: 50%;
+}
+
+/* Tooltip arrow — always aimed at the hovered lesson card center via --arrow-left */
+.tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: var(--arrow-left, 50%);
+  transform: translateX(-50%);
+  border-width: 8px;
+  border-style: solid;
+  border-color: #ffffff transparent transparent transparent;
+  pointer-events: none;
+}
+
+.tooltip-container:hover .tooltip {
+    opacity: 1;
+    visibility: visible;
+    /* Do not override transform here — JS shifts the box on overflow while keeping the arrow on the card */
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+    }
+    50% {
+        text-shadow: 0 0 20px rgba(99, 102, 241, 0.7);
+    }
+    100% {
+        text-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+    }
+}
+
+.tooltip strong {
+    animation: glow 2s infinite;
+    font-weight: 600;
+}
+
+.tooltip i {
+    margin-right: 6px;
+    color: #6366f1;
+}
+
+@media (max-width: 768px) {
+    .tooltip {
+        font-size: 13px;
+        padding: 10px 16px;
+    }
+}
+
+/* Shimmer Effects */
+.shimmer-container {
+    width: 100%;
+}
+
+.shimmer-section {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.shimmer-header {
+    width: 60%;
+    height: 44.8px;
+    background: linear-gradient(90deg, #1a2a44 25%, #2a3b55 50%, #1a2a44 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 8px;
+}
+
+.shimmer {
+    position: relative;
+    overflow: hidden;
+}
+
+.shimmer-title {
+    width: 80%;
+    height: 45.95px;
+    background: linear-gradient(90deg, #1a2a44 25%, #2a3b55 50%, #1a2a44 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.shimmer-description {
+    width: 100%;
+    height: 55.44px;
+    background: linear-gradient(90deg, #1a2a44 25%, #2a3b55 50%, #1a2a44 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 8px;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}

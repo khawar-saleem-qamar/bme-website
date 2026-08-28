@@ -1,0 +1,247 @@
+.post-container {
+  margin-top: 10px;
+  background-color: #00213a;
+  padding: 16px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+  /* background-color: red; */
+}
+
+.profile-and-input {
+  display: flex;
+  justify-self: start;
+  align-items: flex-start;
+  gap: 16px;
+  width: 100%;
+}
+
+.post-input {
+  display: flex;
+  border: 3px solid #0090ff;
+  align-items: center;
+  background-color: transparent;
+  gap: 10px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 28px;
+  min-height: auto;
+  height: auto;
+  box-sizing: border-box;
+}
+/* .main-content{
+  padding:6px 7px;
+} */
+.post_input-image {
+  border: 1px solid #0090ff;
+  border-radius: 100%;
+  width: 60px;
+  height: 60px;
+  position: relative;
+  flex: 0 0 auto;
+  min-width: 60px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.postInputImg {
+  border-radius: 100%;
+}
+.post-input textarea::placeholder {
+  color: #fff;
+  font-family: plus jakarta sans;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.post-input textarea {
+  flex: 1;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  width: 100%;
+  min-height: 24px;
+  max-height: 140px;
+  font-weight: 100;
+  color: white;
+  font-size: 1.2rem;
+  line-height: 1.3;
+  outline: none;
+  resize: none;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  box-sizing: border-box;
+  font-family: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+
+.post-input textarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+.post-input textarea::-webkit-scrollbar-thumb {
+  background: #0090ff;
+  border-radius: 10px;
+}
+
+.post-input textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.share-options {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.share-option {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.share-option p {
+  margin: 0;
+  font-size: 20px;
+  font-family: plus jakarta sans;
+  color: white;
+}
+
+.share-option img {
+  margin-bottom: 0;
+  width: 40px;
+  height: 40px;
+}
+
+@media (max-width: 1400px) {
+  .post-input textarea {
+    padding: 10px;
+    font-size: 1rem;
+  }
+  .post-input textarea::placeholder {
+    padding: 10px;
+    font-size: 1rem;
+  }
+  .share-option p {
+    font-size: 16px;
+  }
+  .share-option img {
+    width: 30px;
+    height: 30px;
+  }
+}
+@media (max-width: 992px) {
+  .post_input-image {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    min-height: 50px;
+  }
+  .post_input-image > img:last-child {
+    right: -10px !important;
+    bottom: 10px !important;
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .postInputImg {
+    width: 50px;
+    height: 50px;
+  }
+  .post-input textarea {
+    padding: 6px;
+    font-size: 0.8rem;
+  }
+  .post-input textarea::placeholder {
+    padding: 10px;
+    font-size: 0.8rem;
+  }
+  .share-option p {
+    font-size: 14px;
+  }
+  .share-option img {
+    width: 22px;
+    height: 22px;
+  }
+}
+@media (max-width: 550px) {
+  .post_input-image {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .post_input-image > img:last-child {
+    right: -8px !important;
+    bottom: 8px !important;
+    width: 20px !important;
+    height: 20px !important;
+  }
+  .postInputImg {
+    width: 40px;
+    height: 40px;
+  }
+  .post-input textarea {
+    padding: 0px;
+    font-size: 0.6rem;
+  }
+  .profile-and-input {
+    gap: 10px;
+  }
+  .post-input textarea::placeholder {
+    padding: 0px;
+    font-size: 0.6rem;
+  }
+  .share-option p {
+    font-size: 11px;
+  }
+  .share-options {
+    gap: 8px;
+  }
+  .share-option {
+    gap: 6px;
+  }
+  .share-option img {
+    width: 18px;
+    height: 18px;
+  }
+}
+.preview-container {
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+/* Only constrain inline preview media — not the body-ported slider modal */
+.preview-container > video,
+.preview-container .community-image-gallery img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+}
+.preview-container video {
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: cover;
+}
+
+.post-preview-photos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.post-preview-photo {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}

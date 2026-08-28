@@ -1,0 +1,38 @@
+.deviceLibraryTabsMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.deviceLibraryTabs{
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .deviceLibraryTabsMain {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .deviceLibraryTabs {
+    width: 100%;
+    max-width: 100%;
+    gap: 8px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .deviceLibraryTabsMain {
+    padding: 0 8px;
+  }
+
+  .deviceLibraryTabs {
+    gap: 6px;
+  }
+}

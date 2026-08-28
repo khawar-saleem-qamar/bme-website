@@ -1,0 +1,299 @@
+.feedBackLogo {
+  display: flex;
+  justify-content: center;
+}
+
+.feedBackLogo img {
+  width: 117px;
+}
+
+.feedBackBoxMain {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.feedBackBox {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  padding: 30px;
+  box-sizing: border-box;
+  background: linear-gradient(
+    61.09deg,
+    #134064 0%,
+    #00213a 34.33%,
+    #001220 69.31%
+  );
+  box-shadow: 0px 0px 4px 4px #4460ff;
+  border: 1px solid #4460ff;
+  border-radius: 25px;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feedBackBoxHeading p {
+  margin: 0;
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 35px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: white;
+}
+
+.feedBackBoxDesc p {
+  margin: 0;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #e1d2d2;
+}
+
+.feedBackBoxRatings {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.feedBackBoxRatingStars {
+  display: flex;
+  gap: 22px;
+}
+
+.feedBackBoxRatingStars img {
+  cursor: pointer;
+}
+
+.feedBackLocked .feedBackBoxRatingStars img {
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.feedBackLocked .feedBackAdditionalInput textarea:disabled,
+.feedBackLocked .feedBackSubmit button:disabled,
+.feedBackLocked .feedBackHomeButton button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.feedBackBoxRatingDigits p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  color: white;
+}
+
+.feedBackAdditional {
+  width: 92%;
+}
+
+.feedBackAdditionalHeading {
+  width: 100%;
+  padding-left: 15px;
+  box-sizing: border-box;
+}
+
+.feedBackAdditionalHeading p {
+  margin: 0;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  color: #fffafa;
+}
+.feedBackAdditionalInput {
+  width: 100%;
+  margin-top: 5px;
+}
+.feedBackAdditionalInput textarea {
+  width: 100%;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  background-color: transparent;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  color: #e1d2d2;
+}
+.feedBackAdditionalInput textarea::placeholder {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  color: #e1d2d2;
+}
+
+.feedBackSubmit {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 20px;
+}
+.feedBackSubmit button {
+  width: 90%;
+  background-color: #660066;
+  padding: 10px;
+  border: 1px solid #7f56d9;
+  border-radius: 8px;
+  font-family: Inter;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: white;
+}
+.feedBackSubmitOr {
+  display: flex;
+  justify-content: center;
+  margin: 22px;
+}
+.feedBackSubmitOr p {
+  margin: 0;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  letter-spacing: 0%;
+  color: #6b7280;
+}
+
+.feedBackHomeButton {
+  display: flex;
+  justify-content: center;
+}
+.feedBackHomeButton button {
+  width: 190px;
+  padding: 10px 0;
+  background: linear-gradient(90deg, #ff5900 0%, #ff7429 100%);
+  box-shadow: 0px 4px 4px 0px #00000040;
+  color: white;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  border-radius: 10px;
+}
+
+@media (max-width: 600px) {
+  .feedBackLogo img {
+    width: 100px;
+  }
+  .feedBackBoxHeading p {
+    font-size: 20px;
+  }
+  .feedBackBoxDesc p {
+    font-size: 12px;
+  }
+  .feedBackBoxRatingStars img {
+    width: 22px;
+  }
+  .feedBackBoxRatingStars {
+    gap: 10px;
+  }
+  .feedBackBoxRatingDigits p {
+    font-size: 12px;
+  }
+  .feedBackBoxRatings {
+    gap: 15px;
+    margin: 12px 0;
+  }
+  .feedBackAdditionalHeading p {
+    font-size: 12px;
+  }
+  .feedBackAdditionalInput textarea {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .feedBackAdditionalInput textarea::placeholder {
+    font-size: 12px;
+  }
+  .feedBackBox {
+    padding-bottom: 10px;
+    padding-left: 0px;
+    padding-top: 10px;
+    padding-right: 0px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .feedBackSubmit button {
+    width: 92%;
+    padding: 8px;
+    font-size: 14px;
+  }
+  .feedBackSubmitOr p {
+    font-size: 12px;
+  }
+  .feedBackHomeButton button {
+    width: 160px;
+    font-size: 14px;
+    gap: 4px;
+  }
+  .feedBackSubmitOr {
+    margin: 16px;
+  }
+}
+@media (max-width: 450px) {
+  .feedBackBoxRatings {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .feedBackBox {
+    margin-top: 16px;
+    padding: 20px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .feedBackBox {
+    padding: 14px 10px;
+    border-radius: 18px;
+  }
+
+  .feedBackBoxRatingStars {
+    gap: 8px;
+  }
+
+  .feedBackBoxRatingStars img {
+    width: 20px;
+  }
+
+  .feedBackSubmit button {
+    width: 100%;
+  }
+
+  .feedBackHomeButton button {
+    width: 100%;
+    max-width: 220px;
+  }
+}

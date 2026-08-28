@@ -1,0 +1,194 @@
+.masterLeftMain {
+    width: 576px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 40rem;
+}
+
+.masterHeading p {
+    font-family: Shrikhand;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 37px;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--heading);
+}
+.masterHeading p span{
+    color: var(--secondColor);
+}
+
+.masterDesc ul li {
+    font-family: Poppins;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.51px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+}
+.masterDesc ul li::marker{
+    color: var(--secondColor);
+    font-size: 28px;
+}
+
+@media (max-width:1360px) {
+    .masterLeftMain{
+        width: 100vh;
+    }
+    .masterHeading p{
+        width: 100%;
+    }
+}
+@media (max-width:1170px) {
+    .masterHeading p{
+        font-size: 26px;
+    }
+    .masterLeftMainDec p{
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+    .masterDesc ul li{
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    .masterDesc ul li::marker{
+        font-size: 24px;
+    }
+}
+
+@media (max-width:1020px) {
+    .masterHeading p{
+        font-size: 27px;
+    }
+    .masterLeftMainDec p{
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+    .masterDesc ul li{
+        font-size: 17px;
+        margin-bottom: 14px;
+    }
+    .masterDesc ul li::marker{
+        font-size: 20px;
+    }
+}
+@media (max-width:900px) {
+    .masterHeading p{
+        font-size: 23px;
+    }
+    .masterLeftMainDec p{
+        font-size: 14px;
+        margin-bottom: 7px;
+    }
+    .masterDesc ul li{
+        font-size: 14px;
+        margin-bottom: 7px;
+    }
+    .masterDesc ul li::marker{
+        font-size: 16px;
+    }
+}
+@media (max-width:780px) {
+    .masterLeftMain{
+        width: 100%;
+        height: fit-content;
+        margin-top: 3rem;
+    }
+    .masterHeading p{
+        font-size: 30px;
+        text-align: center;
+    }
+    .masterLeftMainDec p{
+        font-size: 20px;
+        margin-bottom: 7px;
+        text-align: center;
+    }
+    .masterDesc ul li{
+        font-size: 20px;
+        margin-bottom: 7px;
+    }
+    .masterDesc ul li::marker{
+        font-size: 22px;
+    }
+}
+@media (max-width:470px) {
+    .masterHeading p{
+        font-size: 25px;
+        text-align: center;
+    }
+    .masterLeftMainDec p{
+        font-size: 14px;
+        margin-bottom: 4px;
+        text-align: center;
+    }
+    .masterDesc ul li{
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+    .masterDesc ul li::marker{
+        font-size: 22px;
+    }
+}
+@media (max-width:380px) {
+    .masterHeading p{
+        font-size: 20px;
+        text-align: center;
+        line-height: 25px;
+    }
+    .masterHeading p span{
+        font-size: 20px;
+        text-align: center;
+        line-height: 10px;
+    }
+    .masterLeftMainDec p{
+        font-size: 10px;
+        margin-bottom: 0px;
+        text-align: center;
+        line-height: 20px;
+    }
+    .masterLeftMainDec p span{
+        font-size: 10px;
+        margin-bottom: 0px;
+        text-align: center;
+        line-height: 20px;
+        
+    }
+    .masterDesc ul li{
+        font-size: 10px;
+        margin-bottom: 0px;
+    }
+    .masterDesc ul li::marker{
+        font-size: 22px;
+    }
+}
+
+@media (max-width:890px) {
+    .masterLeftMain{
+        height: fit-content;
+    }
+    .masterHeading p{
+        margin: 0;
+    }
+    .masterHeading p {
+        font-size: 24px;
+    }
+    .masterDesc ul li {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 416px) {
+    .masterHeading p{
+        font-size: 15px;
+        line-height: 24px;
+    }
+    .masterDesc ul li{
+        font-size: 15px;
+    }
+}

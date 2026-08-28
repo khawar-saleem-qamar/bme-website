@@ -1,0 +1,17 @@
+.ContactUsMain{
+    display: flex;
+    justify-content: center;
+
+}
+.contactusForm{
+    width: 100%;
+    max-width: 1300px;
+    padding: 0px 0 20px 0;
+}
+
+@media (max-width: 768px) {
+  .contactusForm {
+    padding: 0 12px 20px;
+    box-sizing: border-box;
+  }
+}

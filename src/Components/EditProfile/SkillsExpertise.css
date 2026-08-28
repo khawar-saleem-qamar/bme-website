@@ -1,0 +1,87 @@
+.skills-expertise {
+  padding: 30px;
+  border-radius: 20px;
+  background-color: #00213a;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  color: white;
+}
+
+.skills-heading h3 {
+  font-family: Shrikhand;
+  font-size: 20px;
+  font-weight: 300;
+  color: #fff;
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+.skills-section {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.skills-list p {
+  font-size: 13px;
+  font-family: poppins;
+  font-weight: 600;
+  line-height: 19.5px;
+  overflow-wrap: break-word;
+}
+
+.skills-list h4 {
+  overflow-wrap: break-word;
+}
+
+.skills-list {
+  font-family: poppins;
+}
+
+.skills-list::marker {
+  color: rgba(219, 92, 0, 1);
+  font-size: 1.8rem;
+}
+
+.show-all {
+  font-size: 1.1rem;
+}
+
+.more-button {
+  color: rgba(219, 92, 0, 1);
+}
+.semi {
+  color: rgba(219, 92, 0, 1);
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+  .skills-expertise {
+    padding: 15px;
+  }
+  .skills-heading h3 {
+    font-size: 15px;
+  }
+  .skills-section {
+    font-size: 15px;
+  }
+  .skills-list p {
+    font-size: 10px;
+  }
+  .skills-list::marker {
+    font-size: 1.2rem;
+  }
+
+  .more-button {
+    font-size: 1rem;
+  }
+  .semi {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 992.5px) {
+  .skills-list p {
+    font-size: 11px;
+  }
+  .skills-list::marker {
+    font-size: 1rem;
+  }
+}

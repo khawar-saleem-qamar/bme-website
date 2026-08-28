@@ -1,0 +1,343 @@
+.myTutoringHub {
+  width: 100%;
+  min-height: calc(100vh - 120px);
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px 60px;
+  box-sizing: border-box;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.myTutoringHubInner {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.myTutoringHub h1,
+.myTutoringHub h2,
+.myTutoringHub p {
+  margin: 0;
+  font-family: Shrikhand;
+  color: white;
+  font-weight: 300;
+  text-align: center;
+}
+
+.myTutoringHub h1 {
+  font-size: 35px;
+}
+
+.myTutoringHub h2 {
+  font-size: 30px;
+}
+
+.myTutoringHub span {
+  color: var(--secondColor);
+}
+
+.myTutoringHubHeader h1 {
+  font-size: 35px;
+}
+
+.myTutoringHubHeader p {
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 20px;
+  font-style: italic;
+  margin-top: 8px;
+}
+
+.myTutoringHubNextLecture {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  padding-left: 40px;
+  box-sizing: border-box;
+  margin-top: 28px;
+}
+
+.myTutoringHubNextLecture h2 {
+  font-size: 28px;
+  text-align: left;
+}
+
+.myTutoringHubEmptyBox {
+  width: 100%;
+  max-width: 720px;
+  background-color: #041d32;
+  border: 2px solid #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 20px;
+  margin-top: 18px;
+  box-sizing: border-box;
+}
+
+.myTutoringHubEmptyBox p {
+  font-size: 15px;
+  font-style: italic;
+}
+
+.myTutoringHubStatus {
+  width: 100%;
+  margin-top: 28px;
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 16px;
+  color: white;
+  text-align: center;
+}
+
+.myTutoringHubStatusError {
+  color: #ff8e8e;
+}
+
+.myTutoringHubLectureList {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.myTutoringHubLectureItem {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.myTutoringHubLectureBox {
+  width: 100%;
+  max-width: 720px;
+  background-color: #041d32;
+  border: 2px solid #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  box-sizing: border-box;
+}
+
+.myTutoringHubLectureBox p {
+  font-size: 15px;
+  font-style: italic;
+  text-align: center;
+  line-height: 1.45;
+}
+
+.myTutoringHubLectureIcon {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.myTutoringHubLectureAction {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.myTutoringHubLectureAction button {
+  color: white;
+  background-color: #041d32;
+  border: 2px solid var(--secondColor);
+  padding: 4px 20px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-family: Shrikhand;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.myTutoringHubLectureAction button:hover {
+  opacity: 0.9;
+}
+
+.myTutoringHubCohorts .cohortCards {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.myTutoringHubPromo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 36px;
+  gap: 14px;
+}
+
+.myTutoringHubPromo h2 {
+  font-size: 28px;
+  line-height: 1.35;
+}
+
+.myTutoringHubPromo p {
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 16px;
+  font-style: italic;
+  max-width: 680px;
+  line-height: 1.45;
+}
+
+.myTutoringHubCohorts {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 40px;
+  box-sizing: border-box;
+  margin-top: 36px;
+}
+
+.myTutoringHubCohorts h2 {
+  font-size: 28px;
+  text-align: left;
+}
+
+.myTutoringHubEmptyText {
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  font-style: italic;
+  margin-top: 18px;
+  padding-right: 40px;
+  box-sizing: border-box;
+}
+
+.myTutoringHubCta {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 36px;
+}
+
+.myTutoringHubCta button {
+  color: white;
+  background-color: #041d32;
+  border: 2px solid var(--secondColor);
+  padding: 6px 28px;
+  border-radius: 10px;
+  font-size: 20px;
+  font-family: Shrikhand;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.myTutoringHubCta button:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .myTutoringHub {
+    padding: 20px 12px 30px;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  .myTutoringHub h1 {
+    font-size: 28px;
+  }
+
+  .myTutoringHub h2,
+  .myTutoringHubNextLecture h2,
+  .myTutoringHubCohorts h2,
+  .myTutoringHubPromo h2 {
+    font-size: 22px;
+  }
+
+  .myTutoringHubHeader p {
+    font-size: 15px;
+  }
+
+  .myTutoringHubNextLecture,
+  .myTutoringHubCohorts {
+    padding-left: 0;
+    align-items: center;
+  }
+
+  .myTutoringHubNextLecture h2,
+  .myTutoringHubCohorts h2 {
+    text-align: center;
+  }
+
+  .myTutoringHubEmptyText {
+    padding-right: 0;
+  }
+
+  .myTutoringHubPromo p {
+    font-size: 14px;
+  }
+
+  .myTutoringHubLectureBox {
+    flex-wrap: wrap;
+    padding: 10px 12px;
+  }
+
+  .myTutoringHubLectureAction {
+    justify-content: center;
+  }
+
+  .myTutoringHubLectureAction button {
+    font-size: 16px;
+  }
+
+  .myTutoringHubCta button {
+    font-size: 17px;
+    padding: 6px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .myTutoringHub h1 {
+    font-size: 24px;
+  }
+
+  .myTutoringHub h2,
+  .myTutoringHubNextLecture h2,
+  .myTutoringHubCohorts h2,
+  .myTutoringHubPromo h2 {
+    font-size: 19px;
+  }
+
+  .myTutoringHubHeader p {
+    font-size: 13px;
+  }
+
+  .myTutoringHubCta button {
+    width: 100%;
+    max-width: 320px;
+    font-size: 16px;
+  }
+
+  .myTutoringHubLectureBox {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .myTutoringHubLectureBox p {
+    font-size: 13px;
+  }
+
+  .myTutoringHubLectureAction {
+    justify-content: center;
+  }
+
+  .myTutoringHubLectureAction button {
+    width: 100%;
+    max-width: 280px;
+    font-size: 15px;
+  }
+}

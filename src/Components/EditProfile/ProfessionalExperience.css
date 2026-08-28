@@ -1,0 +1,97 @@
+.professional-experience {
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  background-color: #00213a;
+  color: white;
+  font-family: poppins;
+}
+
+.professional-experience-section {
+  padding: 10px;
+}
+
+.professional-experience-heading h3 {
+  font-size: 20px;
+  font-family: Shrikhand;
+  font-weight: 300;
+}
+
+.professional-experience-list {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.professional-experience-img img {
+  border-radius: 20px;
+}
+
+.professional-experience-img {
+  background-color: #d9d9d9;
+  height: 61px;
+  min-width: 61px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.professional-experience-img span {
+  font-size: 24px;
+  color: #db5c00;
+  font-weight: 700;
+  font-family: jost;
+  overflow-wrap: break-word;
+}
+.oracle_experience {
+  height: 61px;
+  width: 61px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.oracle_experience img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.professional-experience-info p {
+  margin: 0;
+  font-family: jost;
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.semi {
+  color: rgba(219, 92, 0, 1);
+}
+
+.more-button {
+  color: rgba(219, 92, 0, 1);
+}
+
+@media (max-width: 992.5px) {
+  .professional-experience-heading h3 {
+    font-size: 18px;
+  }
+  .professional-experience-img {
+    height: 50px;
+    width: 50px;
+  }
+  .professional-experience-img span {
+    font-size: 18px;
+  }
+}
+@media (max-width: 992.5px) {
+  .professional-experience-heading h3 {
+    font-size: 16px;
+  }
+  .professional-experience-img {
+    height: 40px;
+    width: 40px;
+  }
+  .professional-experience-img span {
+    font-size: 16px;
+  }
+}

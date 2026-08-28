@@ -1,0 +1,88 @@
+.institute_page_root {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.institute_flow_navbar.navbarMain.new_home_navbar_spacer {
+  margin-bottom: clamp(80px, 12vw, 120px);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 20;
+}
+
+@media (max-width: 750px) {
+  .institute_flow_navbar.navbarMain.new_home_navbar_spacer {
+    margin-bottom: clamp(68px, 18vw, 100px);
+  }
+}
+
+.institute_page_root .instituteMain {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: clamp(72px, 12vw, 108px) 16px 32px;
+  box-sizing: border-box;
+}
+
+.institutePrent {
+  width: 100%;
+  min-height: 100%;
+  position: relative;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+/* Fixed sizes — does not follow useLayoutEffect/--scale */
+.instituteNumbers {
+  display: flex;
+  position: absolute;
+  top: clamp(8px, 2vw, 16px);
+  right: 25px;
+  align-items: center;
+  gap: 6px;
+  z-index: 12;
+}
+.instituteNumbers img:nth-child(1) {
+  rotate: 180deg;
+}
+.instituteNumbers img {
+  width: 35px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.instituteNumbers img:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 4px 12px rgba(12, 192, 223, 0.4));
+}
+
+.instituteNumbers p {
+  color: white;
+  font-family: Shrikhand;
+  font-size: 40px;
+}
+.instituteNumbers p span {
+  color: var(--FootHead);
+}
+@media screen and (max-width: 800px) {
+  .instituteNumbers img{
+    width: 20px;
+  }
+  .instituteNumbers p{
+    font-size: 25px;
+  }
+  .institute_page_root {
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: visible;
+  overflow-y: visible;
+}
+
+}

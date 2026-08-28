@@ -1,0 +1,63 @@
+.skills{
+    padding-left: 16px;
+    padding-right: 16px;;
+}
+
+.skills-heading h3{
+    color:white;
+    font-family: Shrikhand;
+    font-weight: 400;
+    font-size: 16px !important;
+}
+
+.skills-list{
+    color:white;
+    font-family: jost;
+}
+
+.skill h4{
+    margin:0;
+    font-size: 12px;
+    font-weight: 600;
+   
+}
+
+.skill-name{
+  
+}
+
+.skill p{
+    margin:0;
+    font-size: 12px;
+    font-family: 400;
+}
+
+.skill::marker{
+    color: var(--secondColor);
+    font-size: 1rem;
+}
+
+
+
+.show-more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    font-family: poppins;
+    color:white;
+
+}
+
+.show-more p{
+    margin:0;
+    font-size: 12px;
+}
+
+.show-more-button {
+    color: #DB5C00;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }

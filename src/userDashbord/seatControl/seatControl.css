@@ -1,0 +1,704 @@
+/* ==========================================================================
+   Seat Control – Professional Dark Theme
+   ========================================================================== */
+
+:root {
+  --bg: #001221;
+  --text: #f0f4f8;
+  --text-soft: #c9d6e8;
+  --highlight: #006efd;
+  --card-bg: #0a1e36;
+  --border: #1e3a5a;
+  --hover: #132f52;
+  --danger: var(--secondColor);;
+}
+
+.seatControl {
+  padding: 32px 24px;
+  /* max-width: 960px; */
+  margin: 0 auto;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-family: 'Poppins', system-ui, sans-serif;
+}
+
+.seatControl__loading {
+  padding: 80px 24px;
+  text-align: center;
+  color: var(--secondColor);
+  font-size: 1.2rem;
+}
+
+/* Header ──────────────────────────────── */
+.seatControl__header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.seatControl__title {
+  font-family: 'Shrikhand', cursive;
+  font-size: 2.8rem;
+  margin: 0 0 0.2em;
+  color: var(--secondColor);
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 12px rgba(0, 212, 255, 0.18);
+}
+
+.seatControl__subtitle {
+  font-size: 1.1rem;
+  color: var(--text-soft);
+  margin: 0.4em 0 1.2em;
+}
+
+.seatControl__subtitle strong {
+  color: white;
+  font-weight: 500;
+}
+
+.seatControl__usage {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8em;
+  font-size: 1rem;
+  background: rgba(0, 212, 255, 0.08);
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 212, 255, 0.16);
+  backdrop-filter: blur(6px);
+}
+
+.seatControl__usageAtCap {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.seatControl__seatType {
+  font-size: 0.92rem;
+  opacity: 0.85;
+  font-style: italic;
+}
+
+/* Actions / Generate button ─────────────── */
+.seatControl__actions {
+  text-align: center;
+  margin: 40px 0 48px;
+}
+
+.seatControl__generateBtn {
+  padding: 14px 40px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: var(--secondColor);
+  color: #0a1e36;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 212, 255, 0.28);
+  transition: all 0.22s ease;
+  letter-spacing: 0.3px;
+}
+
+.seatControl__generateBtn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 212, 255, 0.4);
+}
+
+.seatControl__generateBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.seatControl__extensions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 18px;
+  margin: 0 0 36px;
+}
+
+.seatControl__card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.seatControl__cardTitle {
+  margin: 0 0 8px;
+  color: var(--secondColor);
+  font-size: 1.05rem;
+}
+
+.seatControl__cardText {
+  margin: 0 0 14px;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.seatControl__manualRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.seatControl__input {
+  flex: 1;
+  min-width: 220px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  outline: none;
+}
+
+.seatControl__input:focus {
+  border-color: var(--secondColor);
+}
+
+.seatControl__actionBtn {
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  background: rgba(0, 212, 255, 0.14);
+  color: var(--secondColor);
+  cursor: pointer;
+}
+
+.seatControl__actionBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.seatControl__actionBtnSecondary {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.seatControl__csvActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.seatControl__uploadLabel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  background: rgba(0, 212, 255, 0.14);
+  color: var(--secondColor);
+  cursor: pointer;
+}
+
+.seatControl__uploadLabelDisabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.seatControl__fileInput {
+  display: none;
+}
+
+/* List Title ─────────────────────────────── */
+.seatControl__listTitle {
+  font-family: 'Shrikhand', cursive;
+  font-size: 2.1rem;
+  color: var(--secondColor);
+  margin: 0 0 1.2em;
+  text-align: center;
+  letter-spacing: -0.4px;
+}
+
+.seatControl__listHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.seatControl__listHeader .seatControl__listTitle {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.seatControl__sendBtn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 212, 255, 0.35);
+  background: rgba(0, 212, 255, 0.14);
+  color: var(--secondColor);
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.seatControl__sendBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Table ──────────────────────────────────── */
+.seatControl__tableWrap {
+  overflow-x: auto;
+  border-radius: 16px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(4px);
+}
+
+.seatControl__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.seatControl__table th,
+.seatControl__table td {
+  padding: 14px 18px;
+  text-align: left;
+  color: var(--text);
+}
+
+.seatControl__table th {
+  font-weight: 600;
+  background: rgba(0, 212, 255, 0.09);
+  color: var(--secondColor);
+  text-transform: uppercase;
+  font-size: 0.82rem;
+  letter-spacing: 0.4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.seatControl__table td {
+  border-bottom: 1px solid rgba(30, 58, 90, 0.4);
+}
+
+.seatControl__table tbody tr:hover {
+  background: rgba(0, 212, 255, 0.08);
+}
+
+.seatControl__copyable {
+  cursor: pointer;
+  color: #60a5fa;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s;
+}
+
+.seatControl__copyable:hover {
+  color: var(--secondColor);
+  text-shadow: 0 0 8px rgba(0, 212, 255, 0.4);
+}
+
+.seatControl__copyBtn {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  background: rgba(0, 212, 255, 0.12);
+  color: var(--secondColor);
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.seatControl__copyBtn:hover {
+  background: rgba(0, 212, 255, 0.24);
+  border-color: var(--secondColor);
+  transform: translateY(-1px);
+}
+
+.seatControl__sentTag,
+.seatControl__pendingTag {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.seatControl__sentTag {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+.seatControl__pendingTag {
+  color: #facc15;
+  background: rgba(250, 204, 21, 0.12);
+  border: 1px solid rgba(250, 204, 21, 0.3);
+}
+
+/* Modal ──────────────────────────────────── */
+.seatControl__modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 18, 33, 0.82);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.seatControl__modal {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+  width: 90%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  color: var(--text);
+}
+
+.seatControl__modal h3 {
+  font-family: 'Shrikhand', cursive;
+  font-size: 1.9rem;
+  color: var(--secondColor);
+  margin: 0 0 0.8em;
+  text-align: center;
+}
+
+.seatControl__modal p {
+  margin: 0 0 1.4em;
+  color: var(--text-soft);
+  text-align: center;
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.seatControl__passwordInput {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.05rem;
+}
+
+.seatControl__modalActions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.seatControl__modalBtn {
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.seatControl__modalBtnCancel {
+  background: rgba(255,255,255,0.08);
+  color: var(--text-soft);
+}
+
+.seatControl__modalBtnCancel:hover {
+  background: rgba(255,255,255,0.14);
+}
+
+.seatControl__modalBtnConfirm {
+  background: var(--highlight);
+  color: white;
+  box-shadow: 0 4px 16px rgba(0, 110, 253, 0.35);
+}
+
+.seatControl__modalBtnConfirm:hover {
+  background: #005edc;
+  transform: translateY(-1px);
+}
+
+/* Chat button ────────────────────────────── */
+.seatControl__chatCell {
+  text-align: center;
+}
+
+.seatControl__chatBtn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  background: rgba(0, 212, 255, 0.08);
+  color: var(--secondColor);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.seatControl__chatBtn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.seatControl__chatBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* Tooltip */
+.seatControl__chatTooltip {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  white-space: nowrap;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #0a1e36;
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  color: #f0f4f8;
+  font-size: 0.75rem;
+  font-weight: 500;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  transform: translateX(-50%) translateY(4px);
+  z-index: 10;
+}
+
+.seatControl__chatTooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: rgba(0, 212, 255, 0.2);
+}
+
+.seatControl__chatBtn:hover .seatControl__chatTooltip {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .seatControl__chatBtn:hover:not(:disabled) {
+    background: rgba(0, 212, 255, 0.22);
+    border-color: var(--secondColor);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(0, 212, 255, 0.25);
+  }
+}
+
+/* Touch: keep label readable without requiring hover */
+@media (hover: none), (pointer: coarse) {
+  .seatControl__chatBtn:hover:not(:disabled) {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .seatControl__chatTooltip {
+    position: static;
+    transform: none;
+    opacity: 1;
+    white-space: normal;
+    margin-top: 6px;
+    pointer-events: none;
+  }
+
+  .seatControl__chatTooltip::after {
+    display: none;
+  }
+}
+
+/* Spinner for loading state */
+.seatControl__chatBtnLoader {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(0, 212, 255, 0.3);
+  border-top-color: var(--secondColor);
+  border-radius: 50%;
+  animation: seatChatSpin 0.6s linear infinite;
+}
+
+@keyframes seatChatSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* Small responsive adjustments */
+@media (max-width: 1250px) {
+  .seatControl {
+    padding: 20px 14px;
+    min-height: auto;
+  }
+
+  .seatControl__header {
+    margin-bottom: 24px;
+  }
+
+  .seatControl__title {
+    font-size: 2.1rem;
+    line-height: 1.2;
+  }
+
+  .seatControl__subtitle {
+    font-size: 0.98rem;
+    line-height: 1.5;
+  }
+
+  .seatControl__usage {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 12px;
+    padding: 10px 12px;
+    box-sizing: border-box;
+  }
+
+  .seatControl__actions {
+    margin: 24px 0 28px;
+  }
+
+  .seatControl__generateBtn {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .seatControl__extensions {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .seatControl__card {
+    padding: 14px;
+  }
+
+  .seatControl__manualRow,
+  .seatControl__csvActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .seatControl__input {
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .seatControl__actionBtn,
+  .seatControl__uploadLabel {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .seatControl__listHeader {
+    align-items: stretch;
+  }
+
+  .seatControl__listHeader .seatControl__listTitle {
+    width: 100%;
+    text-align: center;
+  }
+
+  .seatControl__sendBtn {
+    width: 100%;
+  }
+
+  .seatControl__tableWrap {
+    border-radius: 12px;
+  }
+
+  .seatControl__table {
+    min-width: 860px;
+  }
+}
+
+@media (max-width: 640px) {
+  .seatControl__title       { font-size: 1.9rem; }
+  .seatControl__listTitle   { font-size: 1.8rem; }
+  .seatControl__generateBtn { padding: 13px 32px; font-size: 1.05rem; }
+  .seatControl__listHeader .seatControl__listTitle { text-align: center; width: 100%; }
+  .seatControl__listHeader { justify-content: center; }
+  .seatControl__modal {
+    padding: 22px 16px;
+  }
+  .seatControl__modalActions {
+    flex-direction: column;
+  }
+  .seatControl__modalBtn {
+    width: 100%;
+  }
+}
+
+/* Mobile: contain table scroll inside wrap (not page) */
+@media (max-width: 768px) {
+  .seatControl {
+    padding: 16px 10px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  .seatControl__listHeader {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .seatControl__sendBtn,
+  .seatControl__generateBtn {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .seatControl__tableWrap {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  .seatControl__table {
+    min-width: 720px;
+  }
+
+  .seatControl__title {
+    font-size: 1.75rem;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 480px) {
+  .seatControl {
+    padding: 12px 8px;
+  }
+
+  .seatControl__table {
+    min-width: 640px;
+  }
+
+  .seatControl__table th,
+  .seatControl__table td {
+    padding: 10px 12px;
+    font-size: 0.85rem;
+  }
+
+  .seatControl__title {
+    font-size: 1.5rem;
+  }
+}

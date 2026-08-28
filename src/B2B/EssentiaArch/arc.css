@@ -1,0 +1,277 @@
+.essentia_arch_page_root {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.essentia_arch_page_root .privacy_policy_auth_mained_outed {
+  margin-top: auto !important;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.essentia_arch_page_root .preview_bme_expectaions {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(30.87px * var(--scale, 1));
+}
+
+.suplly_mania_set {
+  width: calc(850px * var(--scale, 1));
+  border-radius: calc(25px * var(--scale, 1));
+}
+.supplu_clown {
+  left: calc(18.522px * var(--scale, 1));
+  font-size: calc(55px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.supply_knife_sand {
+  width: calc(35px * var(--scale, 1));
+}
+.bme_Ask_canva {
+  font-size: calc(18px * var(--scale, 1));
+  font-family: shrikhand;
+  color: white;
+  line-height: calc(24.696px * var(--scale, 1));
+}
+.master_gone_roxana button {
+  font-size: calc(28px * var(--scale, 1));
+  padding-right: calc(15px * var(--scale, 1));
+  padding-left: calc(15px * var(--scale, 1));
+}
+.bme_ask_canva_text {
+  font-family: var(--popins);
+  color: white;
+  font-size: calc(22px * var(--scale, 1));
+  font-weight: 600;
+  line-height: calc(25px * var(--scale, 1));
+}
+.bme_ask_lime {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.bme_downgrade_bme button {
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(24.696px * var(--scale, 1));
+  background-color: transparent;
+  font-family: shrikhand;
+  font-size: calc(26px * var(--scale, 1));
+  padding: 0 calc(12.348px * var(--scale, 1));
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bme_downgrade_bme button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+      rgba(255, 117, 5, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.2);
+  border-color: #ff7505;
+}
+.bme_ask_lime_mained {
+  display: flex;
+  flex-direction: column;
+  gap: calc(6.174px * var(--scale, 1));
+  align-items: end;
+  width: calc(1300px * var(--scale, 1));
+  max-width: 100%;
+  margin-top: calc(10px * var(--scale, 1));
+}
+.preview_bme_title_companyyy {
+  color: white;
+  font-family: var(--popins);
+  font-size: calc(30px * var(--scale, 1));
+  line-height: calc(40px * var(--scale, 1));
+  font-weight: 600;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  /* font-style: italic; */
+}
+
+.bme_yearly_img_mained_climb {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bme_yearly_img_mained_climb:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1))
+      rgba(138, 9, 138, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(138, 9, 138, 0.2);
+  border-color: var(--secondColor);
+}
+
+@media (max-width: 800px) {
+  .essentia_arch_page_root {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .essentia_arch_page_root .preview_bme_expectaions {
+    justify-content: flex-start;
+    padding: 28px 16px 22px;
+    gap: 18px;
+  }
+
+  .preview_bme_text_mained {
+    width: 100%;
+    max-width: 640px;
+    text-align: center;
+  }
+
+  .preview_bme_text {
+    font-size: 30px;
+    line-height: 1.1;
+  }
+
+  .preview_bme_title_companyyy {
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
+  .suplly_mania_set {
+    width: 100%;
+    max-width: 640px;
+    border-radius: 16px;
+    padding: 22px 18px;
+    gap: 14px;
+  }
+
+  .supplu_clown {
+    left: 12px;
+    font-size: 34px;
+  }
+
+  .bme_yearly_img_mained {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .supply_knife_sand,
+  .bme_yearly_img {
+    width: 24px;
+    min-width: 24px;
+    max-width: 24px;
+    max-height: 50px;
+    overflow: visible;
+  }
+
+  .bme_yearly_img img {
+    width: 20px;
+    min-width: 20px;
+    max-width: 20px;
+    height: auto;
+    max-height: 50px;
+    object-fit: contain;
+  }
+
+  .bme_yearly_assistance {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .bme_yealry_master_pine {
+    font-size: 17px;
+    line-height: 1.35;
+  }
+
+  .bme_yearlu_jonathan {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .master_gone_roxana button {
+    width: 100%;
+    font-size: 19px;
+    padding: 8px 14px;
+  }
+
+  .bme_ask_lime_mained {
+    width: 100%;
+    max-width: 640px;
+    align-items: center;
+    text-align: center;
+    margin-top: 4px;
+    gap: 10px;
+  }
+
+  .bme_Ask_canva {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .bme_ask_canva_text {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .bme_downgrade_bme button {
+    font-size: 18px;
+    border-width: 3px;
+    border-radius: 14px;
+    padding: 4px 12px;
+  }
+}
+
+@media (max-width: 500px) {
+  .essentia_arch_page_root .preview_bme_expectaions {
+    padding: 18px 12px 16px;
+    gap: 14px;
+  }
+
+  .preview_bme_text {
+    font-size: 24px;
+  }
+
+  .preview_bme_title_companyyy {
+    font-size: 15px;
+  }
+
+  .suplly_mania_set {
+    padding: 16px 12px;
+    border-radius: 12px;
+  }
+
+  .supplu_clown {
+    font-size: 28px;
+  }
+
+  .bme_yearly_assistance {
+    font-size: 19px;
+  }
+
+  .bme_yealry_master_pine {
+    font-size: 15px;
+  }
+
+  .bme_yearlu_jonathan {
+    font-size: 13px;
+  }
+
+  .master_gone_roxana button {
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+
+  .bme_downgrade_bme button {
+    font-size: 15px;
+    border-width: 2px;
+    border-radius: 10px;
+  }
+}

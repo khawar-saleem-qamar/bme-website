@@ -1,0 +1,309 @@
+.boardRoomPage {
+    width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+    margin-top: 190px;
+}
+
+/* Tutor board room hides the global site navbar, so it should not reserve the
+   fixed-navbar top spacing. */
+.boardRoomPage--noNav {
+    margin-top: 0;
+}
+
+.boardRoomSiteNavbar.navbarMain.new_home_navbar_spacer {
+    margin-bottom: clamp(6px, 1.2vw, 12px);
+    flex-shrink: 0;
+}
+
+@media (max-width: 750px) {
+    .boardRoomSiteNavbar.navbarMain.new_home_navbar_spacer {
+        margin-bottom: clamp(4px, 2vw, 10px);
+    }
+
+    .boardRoomPage:not(.boardRoomPage--noNav) {
+        margin-top: 110px;
+    }
+}
+
+.boardRoomMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    min-height: 0;
+    height: auto;
+    overflow: hidden;
+}
+.boardRoom{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 100%;
+    height: 100%;
+}
+.boardRoom h1, .boardRoom h2, .boardRoom p{
+    margin: 0;
+    font-family: Shrikhand;
+    color: white;
+    font-weight: 300;
+}
+.boardRoom span{
+    color: var(--secondColor);
+}
+.boardRoomTitle{
+    width: fit-content;
+    background-color: #041d32;
+    border: 2px solid #0a2c49;
+    display: flex;
+    border-radius: 10px;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 25px;
+}
+.boardRoomTitle h2{
+    font-size: 25px;
+}
+.boardRoomDashboard{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    align-items: center;
+}
+.boardRoomDashboardSideBar{
+    border: 3px solid #0a2c49;
+    width: 25%;
+    max-width: 350px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:5px 10px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    min-height: 0;
+    height: fit-content;
+    overflow: hidden;
+    transition: width 0.28s ease, min-width 0.28s ease, max-width 0.28s ease, padding 0.28s ease;
+}
+.boardRoomDashboardSideBar.collapsed{
+    width: fit-content;
+    min-width: fit-content;
+    max-width: fit-content;
+    padding: 5px 8px;
+}
+
+.boardRoomDashboardSideBar.collapsed .boardRoomSidebarButton{
+    justify-content: center;
+}
+.boardRoomSidebarButton{
+    width: 100%;
+    display: flex;
+    justify-content: end;
+}
+.boardRoomSidebarButton button{
+    border: 2px solid #006efd;
+    background-color: #041d32;
+    padding: 6px 10px;
+    display: flex;
+    align-items: center;
+    font-weight: 800;
+    font-size: 20px;
+    border-radius: 7px;
+}
+.booardRoomSidebarTabs{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    margin-top: 10px;
+    overflow-y: auto;
+    padding-right: 4px;
+    min-height: 0;
+    transition: width 0.28s ease;
+}
+.boardRoomDashboardSideBar.collapsed .booardRoomSidebarTabs{
+    width: fit-content;
+    margin-inline: auto;
+    padding-right: 0;
+}
+.booardRoomSidebarTabs button{
+    font-family: Shrikhand;
+    color: white;
+    font-size: 25px;
+    background-color: #041d32;
+    width: 100%;
+    padding: 13px 0;
+    border-radius: 15px;
+    border: 2px solid #006efd;
+    white-space: nowrap;
+    transition: width 0.28s ease, padding 0.28s ease;
+}
+.boardRoomDashboardSideBar.collapsed .booardRoomSidebarTabs button{
+    width: fit-content;
+    min-width: 62px;
+    padding: 13px 8px;
+}
+.booardRoomSidebarTabs button.activeTab{
+    border-color: var(--secondColor);
+}
+.boardRoomOpenedSection{
+    width: 100%;
+    border-radius: 10px;
+    min-height: 0;
+    height: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    box-sizing: border-box;
+    padding: 12px;
+    overflow: auto;
+}
+
+.boardRoomOpenedSection h3{
+    margin: 0;
+    color: white;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 36px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+  .boardRoomDashboard {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .boardRoomDashboardSideBar {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    height: auto;
+  }
+
+  .booardRoomSidebarTabs {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    overflow-x: auto;
+  }
+
+  .booardRoomSidebarTabs button {
+    width: auto;
+    flex: 1 1 auto;
+    font-size: 14px;
+    padding: 10px 12px;
+    white-space: normal;
+  }
+
+  .boardRoomOpenedSection {
+    padding: 8px;
+  }
+
+  .boardRoomOpenedSection h3 {
+    font-size: 24px;
+  }
+
+  .boardRoomTitle {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 12px;
+  }
+
+  /* Phone: allow scroll + dynamic viewport — desktop shell unchanged above */
+  .boardRoomPage {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .boardRoomMain {
+    overflow: visible;
+    height: auto;
+    min-height: 0;
+  }
+
+  .boardRoom {
+    height: auto;
+    min-height: 0;
+  }
+
+  .boardRoomDashboard {
+    overflow: visible;
+    height: auto;
+    min-height: 0;
+  }
+
+  .boardRoomOpenedSection {
+    overflow: visible;
+    height: auto;
+    min-height: 0;
+  }
+}
+
+/* Desktop-preferred notice — mobile only */
+.boardRoomMobileNotice {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .boardRoomMobileNotice {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 144, 255, 0.45);
+    background: rgba(4, 29, 50, 0.95);
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  .boardRoomMobileNotice p {
+    margin: 0;
+    flex: 1 1 auto;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.9);
+  }
+
+  .boardRoomMobileNotice strong {
+    color: var(--secondColor);
+    font-weight: 600;
+  }
+
+  .boardRoomMobileNotice button {
+    flex: 0 0 auto;
+    border: none;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 6px;
+    touch-action: manipulation;
+  }
+}

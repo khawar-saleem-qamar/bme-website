@@ -1,0 +1,356 @@
+.courseDetailSliderB {
+  width: 100%;
+  padding: 0 5px;
+  height: 100%;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-top: 5px;
+  height: 600px;
+  position: sticky; /* Make the quiz sticky */
+  top: 10px; /* Distance from the top when sticky */
+  align-self: flex-start; /* Align to the start of the flex container */
+  margin-bottom: 20px;
+}
+.courseDetailDesignBCol {
+  max-width: 1300px;
+  width: 100%;
+}
+
+.courseDetailSliderBOpenedImg {
+  width: 98%;
+  height: 75%;
+  border: 1px solid #ffffff;
+  box-shadow: 0px 0px 4px 2px #0090ff;
+  position: relative; /* Important for absolute children */
+  overflow: hidden;
+}
+
+.courseDetailsSliderBSlider {
+  width: 100%;
+  display: flex;
+  overflow-x: scroll;
+  height: 100%;
+  align-items: center;
+  gap: 30px;
+}
+
+.courseDetailsSliderBSlider::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+.courseDetailsSliderBImgBox {
+  min-width: 110px;
+  height: 70%;
+  border: 3px solid #ffffff;
+  box-shadow: 0px 0px 4px 2px #0090ff;
+  cursor: pointer;
+  position: relative; /* NEW: Required for absolute imgs to stack inside thumbnails */
+  overflow: hidden; /* NEW: Prevent any overflow during loading/transitions */
+}
+
+/* Desktop stop-slide control — layout lives in CSS so mobile can override cleanly */
+.courseDetailSliderB .scroll-toggle-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 20;
+  padding: 10px 16px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  min-width: 120px;
+  touch-action: manipulation;
+}
+
+.courseDetailsSliderBImgBox .blur-up-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  box-shadow: none;
+  background-color: #001a2e;
+}
+
+.courseDetailSliderBOpenedImg .blur-up-image {
+  cursor: pointer;
+}
+.courseDetailsSliderBMainComp {
+  width: 100%;
+  height: 25%;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.CourseSliderBArrowsMain {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  z-index: 10;
+  position: absolute;
+  overflow: hidden;
+  height: 20px;
+}
+
+.courseSliderBArrows button {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+  background-color: #001221;
+}
+
+.courseSliderBArrows button img {
+  width: 5px;
+}
+.courseDetailsBLeftImages {
+  margin: 15px 0;
+  height: auto;
+  width: 100%;
+  display: flex;
+  /* flex-direction: column; */
+}
+.imgPairFirst {
+  display: flex;
+  justify-content: space-around;
+}
+
+@media (max-width: 1062px) {
+  .courseDetailsSliderBMainComp {
+    width: 100%;
+    height: 22%;
+  }
+  .courseDetailsSliderBSlider {
+    gap: 10px;
+  }
+  .courseDetailsBLeftImages img {
+    width: 30%;
+  }
+  .deviceLibraryDetailedImages {
+    gap: 20px;
+  }
+  .courseDetailsSliderBImgBox {
+    min-width: 90px;
+    height: 60%;
+  }
+}
+
+@media (max-width: 920px) {
+  .courseDetailsDesignB {
+    flex-direction: column;
+  }
+  .courseDetailsDesignBLeft {
+    width: 98%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .courseDetailsBLeftImages {
+    height: auto;
+  }
+  .courseDetailsDesignBRight {
+    width: 98%;
+  }
+  .courseDetailsSliderBImgBox {
+    margin-top: 15px;
+    width: 100%;
+    height: 100px;
+  }
+}
+
+@media (max-width: 768px) {
+  .courseDetailSliderB {
+    height: auto;
+    max-height: none;
+    position: relative;
+    top: auto;
+    margin-left: 0;
+    margin-bottom: 12px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: visible;
+  }
+
+  .courseDetailSliderB .scroll-toggle-btn {
+    position: absolute;
+    top: max(8px, env(safe-area-inset-top, 0px));
+    right: max(8px, env(safe-area-inset-right, 0px));
+    z-index: 25;
+    min-width: 100px;
+    max-width: calc(100% - 16px);
+    padding: 8px 10px;
+    font-size: 12px;
+    line-height: 1.2;
+    touch-action: manipulation;
+    box-sizing: border-box;
+  }
+
+  .courseDetailSliderBOpenedImg {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    max-height: none;
+    overflow: hidden;
+    position: relative;
+    /* Leave room so Stop Sliding does not cover the top of the image */
+    padding-top: 2px;
+  }
+
+  .courseDetailSliderBOpenedImg .low-quality-image {
+    position: relative !important;
+    width: 100%;
+    height: auto !important;
+    max-height: none;
+    object-fit: contain !important;
+    background: transparent;
+    display: block;
+  }
+
+  .courseDetailSliderBOpenedImg .high-quality-image {
+    position: absolute !important;
+    inset: 0;
+    width: 100%;
+    height: 100% !important;
+    object-fit: contain !important;
+    background: transparent;
+  }
+
+  .courseDetailSliderBOpenedImg .high-quality-image.loaded {
+    position: relative !important;
+    inset: auto;
+    height: auto !important;
+    display: block;
+  }
+
+  .courseDetailSliderBOpenedImg:has(.high-quality-image.loaded) .low-quality-image {
+    display: none !important;
+  }
+
+  .courseDetailSliderBOpenedImg .blur-up-image--intro-slide-main {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    min-height: 160px;
+    display: block;
+    cursor: pointer;
+  }
+
+  .courseDetailSliderBOpenedImg .blur-up-image--intro-slide-main .blur-up-image__img {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: min(52vh, 420px);
+    object-fit: contain !important;
+  }
+
+  .courseDetailSliderBOpenedImg .blur-up-image--intro-slide-main.is-loaded {
+    min-height: 0;
+  }
+
+  .courseDetailsSliderBMainComp {
+    height: auto;
+    min-height: 96px;
+    padding: 8px 0;
+  }
+
+  .courseDetailsSliderBSlider {
+    gap: 10px;
+    padding: 0 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .courseDetailsSliderBImgBox {
+    flex: 0 0 auto;
+    min-width: 72px !important;
+    width: 72px !important;
+    height: 72px !important;
+    margin-top: 0;
+  }
+
+  .courseDetailsBLeftImages {
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .courseDetailsBLeftImages img,
+  .imgPairFirst img {
+    width: calc(50% - 8px);
+    max-width: 100%;
+    height: auto;
+  }
+
+  .imgPairFirst {
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 550px) {
+  .tab-button {
+    font-size: 15px;
+    padding: 10px 30px;
+  }
+  .courseDetailsDesignBLeftHeading p {
+    font-size: 22px;
+    padding-left: 10px;
+  }
+  .courseDetailsDesignBLeftDesc p {
+    font-size: 14px;
+    margin-top: 10px;
+    padding:0 15px;
+  }
+  .paginationClickMe {
+    padding: 10px 30px;
+    font-size: 16px;
+  }
+  .courseDetailsSliderBImgBox {
+    min-width: 64px !important;
+    width: 64px !important;
+    height: 64px !important;
+  }
+  .courseDetailSliderB{
+    margin-left: 0;
+  }
+}
+@media (max-width: 425px) {
+  .courseDetailsSliderBImgBox {
+    min-width: 56px !important;
+    width: 56px !important;
+    height: 56px !important;
+  }
+
+  .courseDetailsBLeftImages img,
+  .imgPairFirst img {
+    width: 100%;
+  }
+}
+
+
+.low-quality-image,
+.high-quality-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+}
+
+.high-quality-image {
+  opacity: 1;
+}
+
+.high-quality-image.loaded {
+  opacity: 1;
+}

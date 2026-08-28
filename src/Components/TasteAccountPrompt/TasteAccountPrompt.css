@@ -1,0 +1,254 @@
+.taste-prompt {
+  position: fixed;
+  inset: 0;
+  z-index: 10050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 70px;
+}
+
+.taste-prompt__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 16, 28, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.taste-prompt--hard .taste-prompt__backdrop {
+  pointer-events: none;
+}
+
+.taste-prompt__panel {
+  position: relative;
+  width: min(420px, 100%);
+  background: #031a2c;
+  border: 1.5px solid #ff7a00;
+  border-radius: 16px;
+  padding: 28px 24px 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  color: #fff;
+  font-family: "Poppins", system-ui, sans-serif;
+  animation: taste-prompt-in 0.28s ease;
+}
+
+.taste-prompt__panel.is-hard {
+  border-color: #ff7a00;
+  box-shadow:
+    0 0 0 1px rgba(255, 122, 0, 0.25),
+    0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.taste-prompt__panel h3 {
+  margin: 0 0 10px;
+  font-family: Shrikhand;
+  font-style: normal;
+  font-size: 1.55rem;
+  font-weight: 300;
+  line-height: 28px;
+}
+
+.taste-prompt__panel p {
+  margin: 0 0 22px;
+  font-size: 1.2rem;
+  font-family: Poppins;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.taste-prompt__panel strong {
+  color: #ff7a00;
+  font-weight: 500;
+  font-size: 1rem;
+  font-style: normal;
+  line-height: 30px;
+}
+
+.taste-prompt__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.taste-prompt__primary,
+.taste-prompt__secondary {
+  appearance: none;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  width: 330px;
+}
+
+
+.taste-prompt__primary {
+  background: #134064;
+  border: 3px solid #ff7a00;
+  color: white;
+  font-family: Shrikhand;
+  font-weight: 300;
+  font-size: 30px;
+}
+.taste-prompt__primary2{
+  font-size: 24px;
+}
+
+.taste-prompt__secondary {
+  background: transparent;
+  border: none;
+  color: #1b3b5b;
+}
+
+#taste-prompt-titleImg img {
+  width: 50px !important;
+  height: auto !important;
+  max-width: 50px;
+  object-fit: contain;
+  transform: none !important;
+  -webkit-transform: none !important;
+  -webkit-backface-visibility: visible;
+}
+#taste-prompt-titleImg{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin-bottom: 15px;
+}
+#taste-prompt-titleImg h2{
+  font-family: Shrikhand;
+  font-weight: 300;
+  font-size: 18px;
+}
+#taste-prompt-titleImg h2 span{
+  color: var(--secondColor);
+}
+#taste-prompt-title span{
+  color: var(--secondColor);
+}
+.taste-prompt-title2{
+  line-height: 10px !important;
+  margin-bottom: 40px !important;
+}
+.promptTitlte2{
+  font-size: 14px !important;
+}
+
+@keyframes taste-prompt-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 1030px) {
+  .taste-prompt__primary,
+  .taste-prompt__secondary {
+    appearance: none;
+    border-radius: 999px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    width: 230px;
+  }
+
+  .taste-prompt__primary {
+    background: #134064;
+    border: 3px solid #ff7a00;
+    color: white;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 20px;
+  }
+
+  .taste-prompt__panel h3 {
+    margin: 0 0 10px;
+    font-family: Shrikhand;
+    font-style: normal;
+    font-size: 1.25rem;
+    font-weight: 300;
+    line-height: 20px;
+    margin-top: 20px;
+  }
+
+  .taste-prompt__panel p {
+    margin: 0 0 22px;
+    font-size: 0.9rem;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.92);
+  }
+}
+
+@media (max-width: 768px) {
+  .taste-prompt__panel {
+    animation: taste-prompt-in-mobile 0.28s ease;
+  }
+
+  #taste-prompt-titleImg img {
+    width: 56px !important;
+    max-width: 56px;
+  }
+}
+
+@keyframes taste-prompt-in-mobile {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Mobile: horizontal padding 70px + 230px buttons overflow ≤414 */
+@media (max-width: 480px) {
+  .taste-prompt {
+    padding: 12px 16px;
+    align-items: flex-start;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .taste-prompt__panel {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 16px 18px;
+    max-height: min(92vh, 92dvh);
+    overflow-y: auto;
+    box-sizing: border-box;
+    margin: auto 0;
+  }
+
+  .taste-prompt__primary,
+  .taste-prompt__secondary {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .taste-prompt__primary {
+    font-size: 18px;
+  }
+
+  .taste-prompt__primary2 {
+    font-size: 16px;
+  }
+
+  .taste-prompt__actions {
+    gap: 16px;
+    width: 100%;
+  }
+}
+

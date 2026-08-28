@@ -1,0 +1,548 @@
+.courseDetailsDesignBMain {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.courseDetailsDesignB {
+  width: 98%;
+  max-width: 1330px;
+  display: flex;
+  justify-content: space-between;
+  gap: 4%;                    /* Better spacing between columns */
+  overflow-y: visible;        /* Allow page to scroll normally, not internally */
+  padding: 20px 0;            /* Optional: some breathing room */
+  box-sizing: border-box;
+}
+
+.courseDetailsDesignB h2 {
+  font-family: Poppins;
+  color: white;
+}
+
+.courseDetailsDesignB .PaginationButton {
+  display: none;
+}
+
+.nextpageCourseDetailDesingB {
+  width: 100%;
+}
+
+.courseDetailsDesignB.rowReverse {
+  flex-direction: row-reverse;
+}
+
+.courseDetailsDesignBLeft {
+  width: 48%;
+  max-width: 100%;
+  overflow: visible;          /* No individual scrolling - scrolls with page */
+  height: auto;              /* Allow natural height */
+}
+
+.courseDetailsDesignBLeftHeading p {
+  font-family: Shrikhand;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 29.01px;
+  letter-spacing: 0.1em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--heading);
+  margin: 0;
+  margin-top: 20px;
+}
+
+.courseDetailsDesignBLeftDesc h4 {
+  font-family: Poppins;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 29.01px;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--heading);
+  margin: 0;
+  margin-top: 20px;
+}
+
+.courseDetailsDesignBLeftDesc p, 
+.courseDetailsDesignBLeftDesc table {
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 21.56px;
+  text-align: justified;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin: 0;
+  margin-top: 10px;
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.courseDetailsDesignBLeftDesc table td {
+  border-color: white !important;
+}
+
+.courseDetailsDesignBLeftDesc table {
+  width: 100% !important;
+}
+
+.courseDetailsDesignBRight {
+  width: 48%;
+  position: sticky;           /* Stays fixed while scrolling */
+  top: 150px;                  /* Distance from top when sticky */
+  align-self: start;     /* Important for sticky in flex */
+  margin-bottom: 40px;        /* Space at bottom when content is short */
+  height: fit-content;        /* Prevents unnecessary stretching */
+  max-height: calc(100vh - 40px); /* Prevent going off screen */
+  justify-content: start !important;
+  align-items: start !important;
+  /* Optional: visual enhancements for the sticky section */
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  overflow: visible; /* Allow Pop Quiz choice tooltips to show */
+}
+
+.courseDetailsDesignBLeftDesc ol li, 
+.courseDetailsDesignBLeftDesc ul li {
+  color: white;
+  font-family: Poppins;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.courseDetailsBLeftImages {
+  height: 100px;
+}
+
+.courseDetailsBLeftImages img {
+  width: 40%;
+  object-fit: fill;
+}
+
+/* Media Queries */
+@media (max-width: 1200px) {
+  .courseDetailsDesignBLeft {
+    width: 49%;
+  }
+  .courseDetailsDesignBRight {
+    width: 49%;
+  }
+}
+
+@media (max-width: 920px) {
+  .courseDetailsDesignB {
+    flex-direction: column;     /* Stack vertically on mobile */
+    padding: 20px;
+    overflow-y: visible;        /* No internal scroll on mobile */
+  }
+
+  .courseDetailsDesignB.rowReverse {
+    flex-direction: column;     /* Override row-reverse on mobile */
+  }
+
+  .courseDetailsDesignBLeft,
+  .courseDetailsDesignBRight {
+    width: 100%;
+  }
+
+  .courseDetailsDesignBLeft {
+    overflow: visible;          /* No scrolling on mobile */
+  }
+
+  .courseDetailsDesignBRight {
+    position: static;           /* Disable sticky on mobile */
+    top: auto;
+    max-height: none;          /* Remove max-height on mobile */
+    margin-bottom: 20px;
+    padding: 0;
+  }
+}
+
+@media (max-width: 1024px) {
+  .courseDetailsDesignB {
+    width: 95%;
+    gap: 2%;
+    padding: 12px 0;
+  }
+
+  .courseDetailsDesignBLeftHeading p {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .courseDetailsDesignBLeftDesc h4 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .courseDetailsDesignBLeftDesc p,
+  .courseDetailsDesignBLeftDesc table {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .courseDetailsDesignBRight {
+    top: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .courseDetailsDesignBMain,
+  .courseDetailsDesignB,
+  .courseDetailsDesignBLeft,
+  .courseDetailsDesignBRight {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  .courseDetailsDesignB {
+    width: 100%;
+    padding: 8px 10px;
+    gap: 16px;
+    flex-direction: column;
+  }
+
+  .courseDetailsDesignBLeftHeading p {
+    font-size: 19px;
+    letter-spacing: 0.04em;
+    padding-left: 4px;
+    word-break: break-word;
+  }
+
+  .courseDetailsDesignBLeftDesc h4 {
+    font-size: 18px;
+    letter-spacing: 0.04em;
+  }
+
+  .courseDetailsDesignBLeftDesc p,
+  .courseDetailsDesignBLeftDesc table {
+    font-size: 14px;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+
+  .courseDetailsDesignBLeftDesc table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .courseDetailsBLeftImages {
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .courseDetailsBLeftImages img {
+    width: calc(50% - 8px);
+    max-width: 100%;
+    height: auto;
+  }
+
+  .VoicePlayer,
+  .VoiceDropdown {
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .VoiceDropdown {
+    min-width: 0;
+    width: min(280px, calc(100vw - 24px));
+  }
+
+  .VoicePlayer {
+    left: 0;
+    right: 0;
+    width: 100%;
+    gap: 10px;
+    padding: 12px;
+    flex-wrap: wrap;
+  }
+
+  .controls {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .slider {
+    width: min(120px, 40vw);
+  }
+}
+
+@media (max-width: 480px) {
+  .courseDetailsDesignB {
+    width: 100%;
+    padding: 6px 8px;
+  }
+
+  .courseDetailsDesignBLeftHeading p,
+  .courseDetailsDesignBLeftDesc h4 {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+
+  .courseDetailsDesignBLeftDesc p,
+  .courseDetailsDesignBLeftDesc table {
+    font-size: 13px;
+    padding: 0 4px;
+  }
+
+  .courseDetailsBLeftImages img {
+    width: 100%;
+  }
+
+  .stop-button {
+    width: 100%;
+  }
+}
+
+/* Rest of your existing styles (VoicePlayer, etc.) remain unchanged */
+.VoicePlayer {
+  position: sticky;
+  bottom: 0;
+  background: #001221;
+  width: 100%;
+  color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+  border: 3px solid #0090FF;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  font-family: Poppins;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* ... (all your remaining styles for VoicePlayer, dropdown, buttons, etc. stay exactly the same) ... */
+
+.TextSpechOption {
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  border: none;
+  background-color: var(--heading);
+  color: var(--secondColor);
+  font-size: 20px;
+  position: absolute;
+}
+
+.VoiceDropdown {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  right: 0;
+  background: #001221;
+  border: 2px solid #0090FF;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  z-index: 1001;
+  min-width: 250px;
+  max-height: 250px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.dropdown-title {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.2px;
+}
+
+.voice-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background: #1f1f1f;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.voice-option:hover {
+  background: #333333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 144, 255, 0.2);
+}
+
+.voice-option.selected {
+  background: linear-gradient(45deg, #007bff, #0090FF);
+  color: #ffffff;
+}
+
+.voice-option:active {
+  transform: translateY(0);
+}
+
+.no-voices {
+  margin: 0;
+  font-size: 14px;
+  color: #cccccc;
+  font-weight: 500;
+}
+
+.TextSpechOption{
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  border: none;
+  background-color: var(--heading);
+  color: var(--secondColor);
+  font-size: 20px;
+  position: absolute;
+}
+
+.VoicePlayer {
+  position: fixed !important;
+  bottom: 0;
+  background: #001221;
+  width: 100%;
+  color: #ffffff;
+  padding: 15px 20px;
+  border-radius: 12px 12px 0 0;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.3);
+  border: 3px solid #0090FF;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  font-family: Poppins;
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 30px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.now-playing {
+  flex: 1;
+}
+
+.now-playing p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.stop-button {
+  background: #DB5C00;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stop-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 77, 77, 0.3);
+}
+
+.stop-button:active {
+  transform: translateY(0);
+}
+
+.voice-select {
+  padding: 10px;
+  border-radius: 6px;
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid #444444;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.voice-select:focus {
+  outline: none;
+  border-color: #007bff;
+  background: #3a3a3a;
+}
+
+.sliders {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.slider-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #cccccc;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.slider {
+  width: 120px;
+  -webkit-appearance: none;
+  height: 6px;
+  background: #444444;
+  border-radius: 3px;
+  outline: none;
+  transition: background 0.2s ease;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 16px;
+  height: 16px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: #007bff;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.slider:hover {
+  background: #555555;
+}
+

@@ -1,0 +1,382 @@
+/* Student Chat – same layout & design as Support Chat (InstituteToAdminChat) */
+
+.studentChatSection.seatControl {
+  width: 100%;
+  max-width: 100%;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 85vh;
+  overflow: hidden;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.studentChatSection .seatControl__header {
+  flex-shrink: 0;
+  margin-bottom: 20px;
+}
+
+/* Card wrapper – same as instituteToAdminChat__card */
+.studentChatSection__card {
+  background: var(--card-bg, #0a1e36);
+  border: 1px solid var(--border, #1e3a5a);
+  border-radius: 16px;
+  overflow: hidden;
+  overflow-x: hidden;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Body – split view inside card */
+.studentChatSection__body {
+  display: flex;
+  gap: 0;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+
+/* Sidebar (conversation list) */
+.studentChatSection__sidebar {
+  flex: 0 0 320px;
+  min-height: 0;
+  overflow: hidden;
+  overflow-x: hidden;
+  border-right: 1px solid var(--border, #1e3a5a);
+  transition: flex 0.25s ease, min-width 0.25s ease;
+}
+
+/* When user clicks "Hide threads" – hide sidebar so chat can use full width */
+.studentChatSection__sidebar.studentChatSection__sidebar--hidden {
+  display: none;
+}
+
+.studentChatSection__sidebar .friend-list-container {
+  width: 100%;
+  max-height: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 0;
+  overflow-x: hidden;
+}
+
+.studentChatSection__sidebar .friend-search {
+  background: rgba(0, 212, 255, 0.08);
+  border-radius: 0;
+  border-bottom: 1px solid var(--border, #1e3a5a);
+}
+
+.studentChatSection__sidebar .friends {
+  height: auto;
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+.studentChatSection__sidebar .friends::-webkit-scrollbar {
+  width: 8px;
+}
+
+.studentChatSection__sidebar .friends::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+}
+
+.studentChatSection__sidebar .friends::-webkit-scrollbar-thumb {
+  background: var(--border, #1e3a5a);
+  border-radius: 4px;
+}
+
+/* Chat area */
+.studentChatSection__chat {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+
+.studentChatSection__chat .main-chat-container {
+  max-height: none;
+  height: 100%;
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+}
+
+.studentChatSection__chat .chat-screen,
+.studentChatSection__chat .messages-container {
+  overflow-x: hidden;
+}
+
+/* Toolbar: Back + Threads toggle */
+.studentChatSection__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 8px 16px 8px;
+  border-bottom: 1px solid var(--border, #1e3a5a);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.studentChatSection__backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid rgba(0, 212, 255, 0.25);
+  border-radius: 10px;
+  background: rgba(0, 212, 255, 0.08);
+  color: var(--secondColor, #00d4ff);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.studentChatSection__backBtn:hover {
+  background: rgba(0, 212, 255, 0.16);
+  border-color: var(--secondColor, #00d4ff);
+  transform: translateX(-2px);
+}
+
+.studentChatSection__threadsToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid var(--border, #1e3a5a);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-soft, #c9d6e8);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.studentChatSection__threadsToggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--secondColor, #00d4ff);
+  color: var(--secondColor, #00d4ff);
+}
+
+@media (min-width: 769px) {
+  .studentChatSection__threadsToggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .studentChatSection__threadsToggle {
+    display: none;
+  }
+}
+
+/* Empty state – inside card style */
+.studentChatSection__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.studentChatSection__empty p {
+  color: var(--text-soft, rgba(255, 255, 255, 0.7));
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* ─── Input / Send form: same as Support Chat ─── */
+.studentChatSection__card .send-message {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-top: 1px solid var(--border, #1e3a5a);
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+  background: transparent;
+  flex-shrink: 0;
+}
+
+.studentChatSection__card .message-input {
+  flex: 1;
+  padding: 0;
+  border-radius: 12px;
+  height: auto;
+  width: auto;
+  min-height: 48px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border, #1e3a5a);
+}
+
+.studentChatSection__card .message-input input {
+  padding: 14px 18px;
+  font-size: 0.95rem;
+  color: var(--text, #f0f4f8);
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.studentChatSection__card .message-input input::placeholder {
+  color: var(--text-soft, rgba(255, 255, 255, 0.5));
+  font-size: 0.95rem;
+}
+
+.studentChatSection__card .message-input:focus-within {
+  border-color: var(--secondColor, #00d4ff);
+}
+
+.studentChatSection__card .send-button {
+  padding: 14px 24px;
+  height: auto;
+  width: auto;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  border: none;
+  border-radius: 12px;
+  color: #001220;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.studentChatSection__card .send-button:hover {
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.studentChatSection__card .send-button img {
+  filter: none;
+}
+
+@media (max-width: 1250px) {
+  .studentChatSection.seatControl {
+    padding: 8px;
+    min-height: 0;
+  }
+
+  .studentChatSection .seatControl__header {
+    margin-bottom: 6px;
+  }
+
+  .studentChatSection .seatControl__title {
+    font-size: 1.35rem;
+    line-height: 1.2;
+    margin-bottom: 2px;
+  }
+
+  .studentChatSection .seatControl__subtitle {
+    font-size: 0.78rem;
+    margin: 0;
+    line-height: 1.25;
+  }
+
+  .studentChatSection__toolbar {
+    padding: 6px 10px;
+    gap: 8px;
+  }
+
+  .studentChatSection__card .send-message {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .studentChatSection__backBtn,
+  .studentChatSection__threadsToggle {
+    padding: 6px 10px;
+    font-size: 0.82rem;
+  }
+
+  .studentChatSection__card .message-input input {
+    padding: 10px 12px;
+    font-size: 0.88rem;
+  }
+
+  .studentChatSection__card .send-button {
+    padding: 10px 14px;
+    font-size: 0.88rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .studentChatSection__sidebar {
+    flex: 0 0 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .studentChatSection__body {
+    flex-direction: column;
+    min-height: 0;
+  }
+
+  /* On mobile when chat is open, always hide sidebar so chat is full width */
+  .studentChatSection__body--chat-active .studentChatSection__sidebar {
+    display: none !important;
+  }
+
+  .studentChatSection__sidebar {
+    flex: 1 1 auto;
+    width: 100%;
+    min-height: 0;
+    border-right: none;
+    border-bottom: 1px solid var(--border, #1e3a5a);
+  }
+
+  .studentChatSection__sidebar--hidden {
+    display: none;
+  }
+
+  .studentChatSection__chat {
+    display: none;
+    width: 100%;
+  }
+
+  .studentChatSection__chat--active {
+    display: flex;
+  }
+
+  /* MainChat already receives a custom top back button from this section toolbar. */
+  .studentChatSection__chat .chat-back-button {
+    display: none !important;
+  }
+
+  .studentChatSection__sidebar .friend-list-container {
+    height: 100%;
+    max-height: none;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .studentChatSection.seatControl {
+    padding: 16px;
+  }
+
+  .studentChatSection__toolbar {
+    flex-wrap: wrap;
+  }
+}

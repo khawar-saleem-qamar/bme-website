@@ -1,0 +1,240 @@
+.problemMain {
+    margin-top: 60px;
+    color: white;
+}
+
+.problemMain h1 {
+    font-size: 33px;
+    font-family: Shrikhand;
+    font-weight: 400;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.problemMain h1 span {
+    color: var(--secondColor);
+}
+
+.problemCardsParent {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.problemCardsMain {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1000px;
+    height: fit-content;
+    align-items: center;
+    gap: 20px;
+}
+
+.problemCard:nth-child(1) {
+    width: 38%;
+    border: 3px solid #016efd;
+    opacity: calc(0.5);
+    padding: 10px 0;
+
+}
+
+.problemCard:nth-child(1) img {
+    display: none;
+}
+
+.problemCard {
+    width: 62%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid var(--secondColor);
+    border-radius: 10px;
+    padding: 10px 30px;
+    height: fit-content;
+    gap: 10px;
+    background-color: #05233c;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.problemCard img {
+    position: absolute;
+    top: -40px;
+    right: 0px;
+    width: 50px;
+    transform: rotate(-20deg);
+}
+
+.problemCardInner {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.problemCardInner h2,
+.problemCardInner p {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.problemCard button {
+    width: fit-content;
+    padding: 5px 8px;
+    font-size: 15px;
+    border-radius: 20px;
+    background-color: transparent;
+    border: 4px solid var(--secondColor);
+    color: white;
+    font-family: Shrikhand;
+}
+
+.problemCard:nth-child(1) button {
+    border: 3px solid #016efd;
+}
+
+.problemCardInner h2 {
+    font-family: Shrikhand;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.problemCardInner p {
+    font-family: Poppins;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.problemBricks {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    margin-top: 26px;
+    flex-wrap: wrap;
+}
+
+.problemBrick {
+    width: 23%;
+    background-color: #05233c;
+    border-radius: 18px;
+    padding: 40px 16px;
+    box-sizing: border-box;
+    text-align: center;
+    border: 5px solid #032238;
+    box-sizing: border-box;
+}
+
+.problemBrick h2 {
+    margin: 0 0 8px;
+    font-family: Shrikhand;
+    font-size: 30px;
+    font-weight: 400;
+    font-style: italic;
+    color: #b8c6d4;
+}
+
+.problemBrickPercentSymbol {
+    color: #2e79d1;
+    margin-left: 2px;
+}
+
+.problemBrick p {
+    margin: 0;
+    font-family: Poppins;
+    font-size: 13px;
+    font-style: italic;
+    font-weight: 600;
+    color: #9fb0c2;
+    line-height: 1.35;
+}
+
+.problemBrickLine {
+    display: block;
+}
+
+.problemBrick--bmessentia h2 {
+    color: #ffffff;
+}
+
+.problemBrick--bmessentia .problemBrickPercentSymbol {
+    color: var(--secondColor);
+}
+
+.problemBrick--bmessentia p {
+    color: #ffffff;
+}
+
+@media (max-width: 1100px) {
+    .problemCardsMain {
+        max-width: 900px;
+    }
+
+    .problemBricks {
+        gap: 14px;
+    }
+
+    .problemBrick {
+        width: 210px;
+    }
+}
+
+@media (max-width: 900px) {
+    .problemCardsMain {
+        flex-direction: column;
+        align-items: stretch;
+        max-width: 720px;
+        padding: 0 15px;
+    }
+
+    .problemCard,
+    .problemCard:nth-child(1) {
+        width: 100%;
+    }
+
+    .problemBricks {
+        justify-content: center;
+    }
+
+    .problemBrick {
+        width: 240px;
+    }
+}
+
+@media (max-width: 600px) {
+    .problemMain h1 {
+        font-size: 26px;
+    }
+
+    .problemCard {
+        padding: 12px 18px;
+    }
+
+    .problemCard button {
+        font-size: 14px;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .problemCardInner h2 {
+        font-size: 14px;
+    }
+
+    .problemCardInner p {
+        font-size: 12px;
+    }
+
+    .problemBrick {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .problemMain {
+        margin-top: 10px;
+    }
+}

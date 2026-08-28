@@ -1,0 +1,92 @@
+.connectHomeRight {
+  width: 56%;
+  height: auto;
+}
+
+.connectHomeRightImg {
+  width: 100%;
+  height: 600px;
+  display: flex;
+}
+
+.connectHomeRightImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.connectProfileImg {
+  height: 62%;
+}
+.connectExperinceImg {
+  height: 50%;
+}
+
+.connectExperinceImg:nth-child(1) {
+  margin-bottom: 6px;
+}
+.connectSkillImg {
+  height: 30%;
+  margin-top: 6px;
+}
+.connectHomeRightImgCerticate {
+  width: 100%;
+}
+.connectCertificate {
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 10px;
+}
+
+@media (max-width: 1200px) {
+  .connectHomeRight {
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    height: auto;
+  }
+  .connectSkillImg {
+    height: auto;
+  }
+  .customArrow {
+    width: 28px !important;
+    height: 28px !important;
+  }
+  .customArrowRight {
+    width: 28px !important;
+    height: 28px !important;
+    margin: 0 16px !important;
+  }
+  .custom-dot {
+    width: 20px !important;
+    height: 10px !important;
+  }
+  .connectHomeRightImg {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 426px) {
+  .connectProfileImg {
+    height: auto;
+  }
+  .connectExperinceImg {
+    height: auto;
+  }
+  .connectCertificateMain {
+    padding: 10px 0 0 0;
+  }
+}
+@media (max-width: 600px) {
+  .connectHomeRightImg {
+    width: 100%;
+    height: 509px;
+  }
+  .connectSkillImg {
+    height: 190px;
+    width: 100%;
+  }
+}

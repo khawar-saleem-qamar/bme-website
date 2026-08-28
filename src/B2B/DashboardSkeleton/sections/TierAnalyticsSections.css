@@ -1,0 +1,97 @@
+/* Tier 1 / Tier 2 analytics sections — appended below existing Analytics visibility content */
+
+.tierAnalytics {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px dashed rgba(0, 212, 255, 0.25);
+}
+
+.tierAnalytics__statsRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  margin: 16px 0 20px;
+}
+
+.tierAnalytics__exportRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.tierAnalytics__clickableRow {
+  cursor: pointer;
+}
+
+.tierAnalytics__clickableRow:hover {
+  background: rgba(0, 212, 255, 0.06);
+}
+
+/* Engagement / drop-off heat map */
+.tierAnalytics__heatmapRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.tierAnalytics__heatCell {
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tierAnalytics__heatCellPct {
+  font-family: Shrikhand, cursive;
+  font-size: 1.1rem;
+}
+
+.tierAnalytics__heatCellTitle {
+  font-size: 0.75rem;
+  color: var(--text-soft, #c9d6e8);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tierAnalytics__heatCell--high {
+  background: rgba(46, 204, 113, 0.16);
+  border-color: rgba(46, 204, 113, 0.4);
+}
+.tierAnalytics__heatCell--high .tierAnalytics__heatCellPct {
+  color: #2ecc71;
+}
+
+.tierAnalytics__heatCell--mid {
+  background: rgba(241, 196, 15, 0.14);
+  border-color: rgba(241, 196, 15, 0.4);
+}
+.tierAnalytics__heatCell--mid .tierAnalytics__heatCellPct {
+  color: #f1c40f;
+}
+
+.tierAnalytics__heatCell--low {
+  background: rgba(231, 76, 60, 0.16);
+  border-color: rgba(231, 76, 60, 0.4);
+}
+.tierAnalytics__heatCell--low .tierAnalytics__heatCellPct {
+  color: #e74c3c;
+}
+
+@media (max-width: 640px) {
+  .tierAnalytics__statsRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .tierAnalytics__exportRow {
+    flex-direction: column;
+  }
+
+  .tierAnalytics__exportRow .instDash__pageBtn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,125 @@
+.control-learning {
+  width: 100%;
+  margin-top: 80px;
+  color: #ffffff;
+}
+
+.control-learning__inner {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+}
+
+.control-learning__inner h2 {
+  font-family: Poppins;
+  font-size: 20px;
+  font-weight: 700;
+  font-style: italic;
+  margin: 0;
+}
+
+.control-learning__cta {
+  background: #05233c;
+  border: 3px solid #1b6dff;
+  color: #ffffff;
+  font-family: Shrikhand;
+  font-size: 26px;
+  font-weight: 400;
+  /* font-style: italic; */
+  padding: 8px 36px 10px;
+  border-radius: 32px;
+}
+
+.control-learning__sub {
+  font-family: Poppins;
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+  margin: 0;
+}
+
+.control-learning__sub span {
+  color: var(--secondColor);
+  padding: 0 6px;
+  font-size: 30px;
+}
+
+.control-learning__list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: start;
+}
+
+.control-learning__list li {
+  font-family: Poppins;
+  font-size: 16px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.control-learning__check {
+  color: #1fd978;
+  margin-right: 8px;
+  font-weight: 700;
+}
+.learning__checkWhite{
+  color: white;
+}
+
+@media (max-width: 720px) {
+  .control-learning {
+    margin-top: 50px;
+  }
+
+  .control-learning__inner {
+    padding: 0 20px;
+  }
+
+  .control-learning__inner h2 {
+    font-size: 16px;
+  }
+
+  .control-learning__cta {
+    font-size: 20px;
+    padding: 6px 28px 8px;
+  }
+
+  .control-learning__sub {
+    font-size: 16px;
+  }
+
+  .control-learning__sub span {
+    font-size: 20px;
+  }
+
+  .control-learning__list li {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .control-learning__cta {
+    font-size: 17px;
+    padding: 6px 22px 8px;
+  }
+
+  .control-learning__sub {
+    font-size: 14px;
+  }
+
+  .control-learning__sub span {
+    font-size: 18px;
+  }
+
+  .control-learning__list li {
+    font-size: 13px;
+  }
+}

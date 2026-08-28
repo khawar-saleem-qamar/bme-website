@@ -1,0 +1,690 @@
+.ways_to_earn_points {
+  font-family: Shrikhand;
+  font-size: 30px;
+  color: #5ce1e6;
+  font-weight: 500;
+  margin-top: 50px;
+}
+.ways_to_earn_points span {
+  color: #ff7505;
+}
+.earn_daily_actions_points {
+  font-family: Shrikhand;
+  font-size: 22px;
+  color: #5ce1e6;
+  font-weight: 500;
+}
+.earn_daily_actions_points span {
+  color: #ff7505;
+}
+.daily_login_bme_points {
+  color: white;
+  font-family: Poppins;
+  font-size: 12px;
+  font-weight: 500;
+}
+.daily_login_bme_points span {
+  font-size: 11px;
+  font-weight: 400;
+}
+.Plus_ten_essentia {
+  color: #5ce1e6;
+  font-family: Poppins;
+  font-size: 15px;
+  font-weight: 500;
+}
+.daily_login_bme_pointed {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ep_progress_container {
+  width: 100%;
+  height: 8px;
+  background: #1b415f;
+  border-radius: 10px;
+  margin-top: 4px;
+  overflow: hidden;
+  /* background-color: red; */
+}
+
+.ep_progress_fill {
+  height: 100%;
+  background: var(--secondColor);
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+.daily_login_bme_pointer {
+  width: 100%;
+  background-color: #0d2c47;
+  display: flex;
+  padding: 10px;
+  border-radius: 5px;
+  border: 2px solid #23415e;
+  gap: 10px;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: 70px;
+  height: auto; /* Allow to grow if content is larger */
+}
+.daily_login_bme_col {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  flex: 1;
+  min-height: 50px;
+}
+.daily_login_hook {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.daily_login_hook img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.daily_login_aice {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Adjusted for 7 items */
+  padding: 10px 25px;
+  background-color: #0d2c47;
+  border: 2px solid #23415e;
+  border-radius: 30px;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 527px; /* Fixed height */
+  height: 527px; /* Fixed height */
+  overflow: auto;
+  padding-bottom: 15px; /* Extra padding for scroll */
+  scroll-behavior: smooth; /* Smooth scrolling */
+  -webkit-overflow-scrolling: touch; /* Better on iOS */
+}
+.daily_login_aice > * {
+  flex-shrink: 0; /* Prevent items from shrinking */
+}
+.daily_login_aice::-webkit-scrollbar {
+  width: 10px;
+  height: 5px;
+}
+.daily_login_aice::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #000d19;
+  border: 1px solid #006fff;
+  box-shadow: 0px 0px 4px 4px #00b7ffb5;
+}
+.daily_login_aice::-webkit-scrollbar-track {
+  background-color: #001220;
+  /* border-radius: 50px; */
+  /* margin: 30px 0; */
+}
+
+.earn_daily_towards {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+.earn_daily_towards_point {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 40px;
+}
+.earn_daily_egyt {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+/* Ensure progress container stays at bottom */
+.daily_login_bme_col .ep_progress_container {
+  margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .earn_daily_towards_point {
+    flex-direction: column;
+  }
+
+  .earn_daily_towards {
+    margin-bottom: 20px;
+  }
+
+  .daily_login_aice {
+    min-height: auto;
+    height: auto;
+    max-height: 400px;
+  }
+}
+.ways_to_earn_points_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  /* background-color: red; */
+  padding: 0 40px;
+  box-sizing: border-box;
+  gap: 40px;
+  max-width: 1700px;
+}
+.ways_to_earn_points_clown {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: #061f3c;
+} /* Shimmer Effect Styles with Super Unique Class Names */
+.bme_shimmer_title_zxq789 {
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_title_zxq789::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  animation: bme_shimmer_animation_xyz987 1.5s infinite;
+}
+
+.bme_shimmer_section_abc456 {
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_section_abc456::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
+  animation: bme_shimmer_animation_xyz987 2s infinite;
+}
+
+.bme_shimmer_item_def123 {
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_circle_ghi789 {
+  background: #1b415f;
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_circle_ghi789::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  animation: bme_shimmer_animation_xyz987 1.5s infinite;
+}
+
+.bme_shimmer_text_jkl012 {
+  width: 80%;
+  height: 14px;
+  background: #1b415f;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_text_jkl012::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  animation: bme_shimmer_animation_xyz987 1.5s infinite;
+}
+
+.bme_shimmer_points_mno345 {
+  width: 60px;
+  height: 20px;
+  background: #1b415f;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_points_mno345::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  animation: bme_shimmer_animation_xyz987 1.5s infinite;
+}
+
+.bme_shimmer_progress_pqr678 {
+  width: 50%;
+  background: #1b415f;
+  position: relative;
+  overflow: hidden;
+}
+
+.bme_shimmer_progress_pqr678::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.1),
+    transparent
+  );
+  animation: bme_shimmer_animation_xyz987 1.5s infinite;
+}
+
+@keyframes bme_shimmer_animation_xyz987 {
+  100% {
+    left: 100%;
+  }
+}
+
+.login-message,
+.no-data-message {
+  text-align: center;
+  color: white;
+  font-family: Poppins;
+  font-size: 16px;
+  padding: 40px;
+  background-color: #0d2c47;
+  border: 2px solid #23415e;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+/* For desktop (1200px and below) */
+@media screen and (max-width: 1200px) {
+  .earn_daily_towards_point {
+    gap: 30px;
+  }
+  
+  .earn_daily_egyt {
+    gap: 30px;
+  }
+  
+  .ways_to_earn_points_container {
+    gap: 30px;
+  }
+  
+  .daily_login_aice {
+    min-height: 450px;
+    height: 450px;
+    padding: 8px 20px;
+    gap: 15px;
+  }
+  
+  .daily_login_bme_pointer {
+    padding: 8px;
+    gap: 8px;
+    min-height: 65px;
+  }
+}
+
+/* For tablets (900px and below) */
+@media screen and (max-width: 900px) {
+  .ways_to_earn_points {
+    font-size: 26px;
+    margin-top: 30px;
+  }
+  
+  .earn_daily_actions_points {
+    font-size: 20px;
+  }
+  
+  .earn_daily_towards_point {
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .earn_daily_egyt {
+    gap: 25px;
+  }
+  
+  .ways_to_earn_points_container {
+    gap: 25px;
+    padding: 0 25px;
+  }
+  
+  .daily_login_aice {
+    min-height: 400px;
+    height: 400px;
+    padding: 8px 18px;
+    gap: 12px;
+    border-radius: 25px;
+  }
+  
+  .daily_login_bme_pointer {
+    padding: 7px;
+    gap: 7px;
+    min-height: 60px;
+    border-width: 1.5px;
+  }
+  
+  .daily_login_bme_points {
+    font-size: 11px;
+  }
+  
+  .daily_login_bme_points span {
+    font-size: 10px;
+  }
+  
+  .Plus_ten_essentia {
+    font-size: 14px;
+  }
+  
+  .daily_login_hook {
+    min-width: 28px;
+    height: 28px;
+  }
+  
+  .ep_progress_container {
+    height: 7px;
+    margin-top: 3px;
+  }
+}
+
+/* For mobile devices (600px and below) */
+@media screen and (max-width: 600px) {
+  .ways_to_earn_points {
+    font-size: 22px;
+    margin-top: 20px;
+    text-align: center;
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .ways_to_earn_points p {
+    order: 3;
+    width: 100%;
+    text-align: center;
+    margin: 0;
+    margin-top: 20px;
+  }
+  
+  .earn_daily_actions_points {
+    font-size: 18px;
+    text-align: center;
+  }
+  
+  .earn_daily_towards_point {
+    gap: 20px;
+  }
+  
+  .earn_daily_egyt {
+    gap: 20px;
+  }
+  
+  .ways_to_earn_points_container {
+    gap: 20px;
+    padding: 0 15px;
+  }
+  
+  .daily_login_aice {
+    min-height: 350px;
+    height: 350px;
+    padding: 6px 15px;
+    gap: 10px;
+    border-radius: 20px;
+    border-width: 1.5px;
+  }
+  
+  .daily_login_bme_pointer {
+    padding: 6px;
+    gap: 6px;
+    min-height: 55px;
+    border-width: 1px;
+  }
+  
+  .daily_login_bme_points {
+    font-size: 10px;
+  }
+  
+  .daily_login_bme_points span {
+    font-size: 9px;
+  }
+  
+  .Plus_ten_essentia {
+    font-size: 13px;
+  }
+  
+  .daily_login_hook {
+    min-width: 25px;
+    height: 25px;
+  }
+  
+  .ep_progress_container {
+    height: 6px;
+    margin-top: 2px;
+  }
+  
+  .login-message,
+  .no-data-message {
+    font-size: 14px;
+    padding: 20px;
+    margin: 10px;
+  }
+}
+
+/* For small mobile devices (480px and below) */
+@media screen and (max-width: 480px) {
+  .ways_to_earn_points {
+    font-size: 20px;
+    margin-top: 15px;
+  }
+  
+  .earn_daily_actions_points {
+    font-size: 16px;
+  }
+  
+  .earn_daily_towards_point {
+    gap: 15px;
+  }
+  
+  .earn_daily_egyt {
+    gap: 15px;
+  }
+  
+  .ways_to_earn_points_container {
+    gap: 15px;
+    padding: 0 10px;
+  }
+  
+  .daily_login_aice {
+    min-height: 320px;
+    height: 320px;
+    padding: 5px 12px;
+    gap: 8px;
+    border-radius: 15px;
+  }
+  
+  .daily_login_bme_pointer {
+    padding: 5px;
+    gap: 5px;
+    min-height: 50px;
+  }
+  
+  .daily_login_bme_points {
+    font-size: 9px;
+  }
+  
+  .daily_login_bme_points span {
+    font-size: 8px;
+  }
+  
+  .Plus_ten_essentia {
+    font-size: 12px;
+  }
+  
+  .daily_login_hook {
+    min-width: 22px;
+    height: 22px;
+  }
+  
+  .ep_progress_container {
+    height: 5px;
+  }
+  
+  .daily_login_aice::-webkit-scrollbar {
+    width: 6px;
+  }
+}
+
+/* For very small mobile devices (360px and below) */
+@media screen and (max-width: 360px) {
+  .ways_to_earn_points {
+    font-size: 18px;
+  }
+  
+  .earn_daily_actions_points {
+    font-size: 15px;
+  }
+  
+  .earn_daily_towards_point {
+    gap: 12px;
+  }
+  
+  .earn_daily_egyt {
+    gap: 12px;
+  }
+  
+  .ways_to_earn_points_container {
+    gap: 12px;
+    padding: 0 8px;
+  }
+  
+  .daily_login_aice {
+    min-height: 300px;
+    height: 300px;
+    padding: 4px 10px;
+    gap: 6px;
+  }
+  
+  .daily_login_bme_pointer {
+    padding: 4px;
+    gap: 4px;
+    min-height: 45px;
+  }
+  
+  .daily_login_bme_points {
+    font-size: 8px;
+    line-height: 1.2;
+  }
+  
+  .daily_login_bme_points span {
+    font-size: 7px;
+  }
+  
+  .Plus_ten_essentia {
+    font-size: 11px;
+  }
+  
+  .daily_login_hook {
+    min-width: 20px;
+    height: 20px;
+  }
+  
+  .ep_progress_container {
+    height: 4px;
+  }
+}
+
+/* Landscape mode for mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .ways_to_earn_points_container {
+    padding: 0 15px;
+  }
+  
+  .daily_login_aice {
+    min-height: 250px;
+    height: 250px;
+  }
+  
+  .earn_daily_towards_point {
+    gap: 15px;
+  }
+  
+  .earn_daily_egyt {
+    gap: 15px;
+  }
+}
+
+/* High-resolution screens */
+@media screen and (min-resolution: 192dpi) {
+  .daily_login_bme_pointer,
+  .daily_login_aice {
+    border-width: 1px;
+  }
+}
+
+.ways_to_earn_points{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+.epBackButton button{
+  padding: 7px 20px;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: shrikhand;
+  background-color: var(--secondColor);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.epBackButton button svg{
+  margin-bottom: 3px;
+}

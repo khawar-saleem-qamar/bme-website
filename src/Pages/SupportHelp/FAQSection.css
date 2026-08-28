@@ -1,0 +1,339 @@
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.faqs{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.faqnav1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    list-style: none;
+    gap:20;
+    overflow: hidden;
+    width:'100%';
+}
+
+.heading{
+    font-size: 48px;
+    text-align: center;
+    font-family: Shrikhand;
+    font-style: italic;
+    font-weight: 400;
+    font-style:italic;
+    color: #fff;
+}
+
+.faqdot{
+    color: rgba(219, 92, 0, 1);
+}
+
+.faq1{
+   
+    width: 60%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.faq1heading h3{
+    font-family: Shrikhand;
+    font-size: 2.5rem;
+    font-weight:400;
+    margin-bottom: 20px;
+    color:#0CC0DF
+}
+
+.faq1content{
+    display: flex;
+    flex-direction: column;
+    font-family: '';
+
+}
+
+.faq2{
+   
+    width: 60%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.faq2heading h3{
+    font-family: Shrikhand;
+    font-size: 2.5rem;
+    font-weight:400;
+    margin-bottom: 20px;
+    color:#0CC0DF
+}
+
+.faq2content{
+    display: flex;
+    flex-direction: column;
+    
+}
+.faq3{
+   
+    width: 60%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.faq3heading h3{
+    font-family: Shrikhand;
+    font-size: 2.5rem;
+    font-weight:400;
+    color:#0CC0DF
+}
+
+.faq3content{
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.chat{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* width: 1235px; */
+    gap: 20px;
+    padding-top:10px;
+    color: white;
+    border-radius: 10px;
+    /* margin: 20px; */
+    width: 100%;
+}
+
+
+.chatheading{
+    font-family: Shrikhand;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color:#0CC0DF;
+
+    margin:0;
+}
+
+.chatcontent{
+  display: flex;
+  align-items: center;
+    gap:20px
+}
+
+
+@media (max-width:1430px){
+    .chat{
+        width: 96% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+    .chatcontent{
+        width: 94%;
+      display: flex;
+      align-items: center;
+        gap:20px
+    }
+    .faqChat2ImgMain{
+width: 40%;
+margin-left: auto;
+margin-right: auto;
+    }
+    .community-help{
+        width: 60% ;
+
+    }
+}
+@media (max-width:1200px){
+    .faqchat2Img{
+        width: 100%;
+    } 
+    .chat{
+        width: 94% !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+}
+@media (max-width:1024px){
+    .chatheading{
+        font-size: 2rem;
+    }
+    .faq1heading h3 {
+        font-size: 2rem;
+    }
+    .faq2heading h3 {
+        font-size: 2rem;
+    }
+    .faq3heading h3 {
+        font-size: 2rem;
+    }
+    .faq1content  h3 {
+        font-size: 1rem;
+    }
+    .faq2content  h3 {
+        font-size: 1rem;
+    }
+    .faq3content  h3 {
+        font-size: 1rem;
+    }
+}
+
+
+@media (max-width:992px){
+     .chatcontent{
+        width: 100%;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+        gap:0px
+    }
+    .faqChat2ImgMain{
+        width: 70%;
+  
+            }
+            .community-help{
+                width: 94% ;
+        
+            }
+ 
+}
+
+@media (max-width:768px){
+    .chatheading{
+        font-size: 1.7rem;
+    }
+    .faq1heading h3 {
+        font-size: 1.7rem;
+    }
+    .faq2heading h3 {
+        font-size: 1.7rem;
+
+    }
+    .faq3heading h3 {
+        font-size: 1.7rem;
+
+    }
+    .faq1content  h3 {
+        font-size: 0.9rem;
+    }
+    .accTitleHead{
+        margin-left: 8px !important;
+
+    }
+    .faq2content  h3 {
+        font-size: 0.9rem;
+    }
+    .faq3content  h3 {
+        font-size: 0.9rem;
+    }
+    .faq1 {
+        width: 90%;
+        padding: 20px;
+    }
+    .faq2 {
+        width: 90%;
+        padding: 20px;
+    }
+    .faq3 {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+@media (max-width:600px){
+    .faq1 {
+        width: 90%;
+        padding: 0px;
+    }
+    .faq2 {
+        width: 90%;
+        padding: 0px;
+    }
+    .faq3 {
+        width: 90%;
+        padding: 0px;
+    }
+}
+@media (max-width:500px){
+    .chatheading{
+        font-size: 1.5rem;
+    }
+    .faq1heading h3 {
+        font-size: 1.5rem;
+    }
+    .faq2heading h3 {
+        font-size: 1.5rem;
+
+    }
+    .faq3heading h3 {
+        font-size: 1.5rem;
+
+    }
+    .faq1content  h3 {
+        font-size: 0.9rem;
+    }
+    .accTitleHead{
+        margin-left: 4px !important;
+
+    }
+    .faq2content  h3 {
+        font-size: 0.9rem;
+    }
+    .faq3content  h3 {
+        font-size: 0.9rem;
+    }
+    .faq1 {
+        width: 92%;
+    }
+    .faq2 {
+        width: 92%;
+    }
+    .faq3 {
+        width: 92%;
+    }
+    .faqs{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 98%;
+    }
+}
+
+@media (max-width: 360px) {
+  .faqs {
+    width: 100%;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+
+  .faq1,
+  .faq2,
+  .faq3 {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .chatheading,
+  .faq1heading h3,
+  .faq2heading h3,
+  .faq3heading h3 {
+    font-size: 1.25rem;
+  }
+}

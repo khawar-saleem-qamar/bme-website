@@ -1,0 +1,40 @@
+/* Wrapper so custom track aligns with scroll container */
+.custom-scroll-outer {
+  position: relative;
+}
+
+/* Hide native scrollbar completely; keep overflow-y so content still scrolls (wheel, touch) */
+.custom-scroll-native-hidden {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.custom-scroll-native-hidden::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Invisible rail (hit area for track-click + thumb positioning); only the thumb is visible */
+.custom-scroll-track {
+  position: absolute;
+  right: 4px;
+  width: 6px;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  z-index: 2;
+}
+
+.custom-scroll-thumb {
+  position: absolute;
+  left: 0;
+  width: 6px;
+  border-radius: 10px;
+  cursor: grab;
+  transition: background-color 0.15s;
+  z-index: 1;
+}
+.custom-scroll-thumb:active {
+  cursor: grabbing;
+}

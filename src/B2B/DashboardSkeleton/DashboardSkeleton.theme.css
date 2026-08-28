@@ -1,0 +1,491 @@
+/**
+ * Theme overrides for dashboard/advanced and dashboard/enterprise only.
+ * All selectors scoped under .dashboardSkeleton[data-license] .dashboardSkeleton__contentLive.
+ * Border colors and box-shadows follow the route param (advanced vs enterprise).
+ * Original section CSS is unchanged; only this file applies on these routes.
+ */
+
+/* Shared: use theme accent for borders and box-shadows in content */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive {
+  --secondColor: var(--skeleton-primary);
+}
+
+/* Sidebar footer license label color by active license theme */
+.dashboardSkeleton[data-license="advanced"] .skeletonName p:first-of-type,
+.dashboardSkeleton[data-license="enterprise"] .skeletonName p:first-of-type {
+  color: var(--skeleton-primary) !important;
+}
+
+/* ---- Row: all boxes side by side with gap ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardTrendingNow,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardTrendingNow {
+  display: flex !important;
+  gap: 12px;
+  align-items: stretch;
+  flex-wrap: nowrap;
+}
+
+/* ---- Trending: width 25%, slider only (hide left text) – only for legacy user dashboard ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboard:not(.institutionalDashboard) .userDashboardTrending,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboard:not(.institutionalDashboard) .userDashboardTrending {
+  width: 25% !important;
+  flex: 0 0 25% !important;
+  min-width: 0;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboard:not(.institutionalDashboard) .userDashboardTrending .userDashboardTrendingCont,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboard:not(.institutionalDashboard) .userDashboardTrending .userDashboardTrendingCont {
+  display: none !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboard:not(.institutionalDashboard) .userDashboardTrending .userDashboardTrendingSlider,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboard:not(.institutionalDashboard) .userDashboardTrending .userDashboardTrendingSlider {
+  width: 100% !important;
+}
+
+/* ---- Institutional Dashboard: row 1 – four equal boxes; row 3 – three equal boxes ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four .userDashboardTrending,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four .userDashboardTrending {
+  width: calc(25% - 9px) !important;
+  flex: 1 1 calc(25% - 9px) !important;
+  min-width: 0;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three {
+  flex-wrap: wrap !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three .userDashboardTrending,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three .userDashboardTrending {
+  width: calc(33.333% - 8px) !important;
+  flex: 1 1 calc(33.333% - 8px) !important;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four,
+  .dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four,
+  .dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three,
+  .dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three {
+    flex-wrap: wrap !important;
+  }
+
+  .dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four .userDashboardTrending,
+  .dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four .userDashboardTrending,
+  .dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three .userDashboardTrending,
+  .dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three .userDashboardTrending {
+    width: 100% !important;
+    flex: 1 1 calc(50% - 6px) !important;
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four .userDashboardTrending,
+  .dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--four .userDashboardTrending,
+  .dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three .userDashboardTrending,
+  .dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .institutionalDashboard .userDashboardTrendingNow--three .userDashboardTrending {
+
+    flex: 1 1 100% !important;
+  }
+}
+
+/* ---- Updates + license column: remaining width, 3 boxes side by side ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboaordupdated,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboaordupdated {
+  flex: 1 !important;
+  min-width: 0 !important;
+  width: auto !important;
+  display: flex !important;
+  gap: 12px !important;
+  justify-content: space-between;
+}
+
+/* ---- Fourth box: license (ADVANCED. / ENTERPRISE. + copyright) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardLicenseBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardLicenseBox {
+  flex: 1;
+  min-width: 0;
+  height: 175px;
+  background-color: #001221;
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary);
+  border: 1px solid var(--skeleton-primary);
+  border-radius: 10px;
+  padding: 13px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardLicenseBoxTitle,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardLicenseBoxTitle {
+  font-family: Shrikhand, cursive;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--skeleton-primary);
+  margin: 0 0 10px 0;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardLicenseBoxCopy,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardLicenseBoxCopy {
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 11px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboaordupdated .userDashboardLicenseBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboaordupdated .userDashboardLicenseBox {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboaordupdated .userDashbaordUpdatesBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboaordupdated .userDashbaordUpdatesBox {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ---- User Dashboard (main) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardTrending,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardTrending {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBox {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsCont,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsCont {
+  box-shadow: 4px 4px 4px 0px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsContMain .userDashboardSavedDevicesBoxCardsCont2,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsContMain .userDashboardSavedDevicesBoxCardsCont2 {
+  box-shadow: -3px 3px 4px 1px var(--skeleton-primary) !important;
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsContMain .cardColor-1,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsContMain .cardColor-1 {
+  box-shadow: -3px 3px 4px 1px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsContMain .cardColor-2,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsContMain .cardColor-2 {
+  box-shadow: -3px 3px 4px 1px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsCont img,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashboardSavedDevicesBoxCardsCont img {
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .trendingNewsImage,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .trendingNewsImage {
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .shimmer-updates-box,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .shimmer-updates-box,
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .shimmer-active-section,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .shimmer-active-section {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .shimmer-active-card,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .shimmer-active-card {
+  box-shadow: -3px 3px 4px 1px var(--skeleton-primary) !important;
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .activeCourseButtonCont,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .activeCourseButtonCont {
+  border-color: var(--skeleton-primary) !important;
+  box-shadow: 0px 2px 4px 0px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .omeniaaaa,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .omeniaaaa {
+  box-shadow: 0 0 15px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .quizDialog,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .quizDialog {
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+}
+
+/* ---- Progress tracking (dashboard subsection) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .progressTrackingBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .progressTrackingBox {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .progressTrackingBoxHeadingRight select,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .progressTrackingBoxHeadingRight select {
+  border-color: var(--skeleton-primary) !important;
+}
+
+/* ---- Active courses (dashboard subsection) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .activeCourseSliderCardRightText button,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .activeCourseSliderCardRightText button {
+  border-color: var(--skeleton-primary) !important;
+  box-shadow: 0px 2px 4px 0px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .jurassice_world img,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .jurassice_world img,
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .activeCourseSliderCardImg img,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .activeCourseSliderCardImg img {
+  border-color: var(--skeleton-primary) !important;
+}
+
+/* ---- Help & Support ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .helpAndSupportBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .helpAndSupportBox {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .helpAndSupportChatBox::-webkit-scrollbar-thumb,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .helpAndSupportChatBox::-webkit-scrollbar-thumb,
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .helpAndSupportEmailBox::-webkit-scrollbar-thumb,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .helpAndSupportEmailBox::-webkit-scrollbar-thumb {
+  border-color: var(--skeleton-primary) !important;
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .emailComposeButton,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .emailComposeButton {
+  box-shadow: 0px 4px 15px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .emailComposeButton:hover,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .emailComposeButton:hover {
+  box-shadow: 0px 6px 20px var(--skeleton-primary) !important;
+}
+
+/* ---- Notifications ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .notificationsLeft,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .notificationsLeft {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .notificationRightOpenedBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .notificationRightOpenedBox {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+/* ---- Privacy Policy ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .privacyPolicyMain,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .privacyPolicyMain {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+/* ---- Certificate ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .certificateCard,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .certificateCard {
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .certificatePreview,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .certificatePreview,
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .pdfViewer,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .pdfViewer {
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .dialogBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .dialogBox {
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+}
+
+/* ---- Resources / Images section ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .resourcesDashboard,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .resourcesDashboard {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .resourcesDashboard img,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .resourcesDashboard img {
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+  border-color: var(--skeleton-primary) !important;
+}
+
+/* ---- Feedback ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .feedBackBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .feedBackBox {
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .feedBackAdditionalInput textarea,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .feedBackAdditionalInput textarea {
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .feedBackSubmit button,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .feedBackSubmit button {
+  border-color: var(--skeleton-primary) !important;
+}
+
+/* ---- Generic inputs/buttons in content (fallback) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive input[type="text"],
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive input[type="text"],
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive input[type="email"],
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive input[type="email"],
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive textarea,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive textarea {
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive select,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive select {
+  border-color: var(--skeleton-primary) !important;
+}
+
+/* Slider active dot (dashboard) */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .slick-active .custom-dotdashboard li,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .slick-active .custom-dotdashboard li {
+  background-color: var(--skeleton-primary) !important;
+}
+
+/* ---- Updates box (dashboard) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .userDashbaordUpdatesBox,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .userDashbaordUpdatesBox {
+  box-shadow: 0px 0px 4px 2px var(--skeleton-primary) !important;
+  border: 1px solid var(--skeleton-primary) !important;
+}
+
+/* ---- Custom dialog (used in dashboard content) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .customDialog,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .customDialog,
+.dashboardSkeleton[data-license="advanced"] .customDialog,
+.dashboardSkeleton[data-license="enterprise"] .customDialog {
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+  border: 2px solid var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .customDialog::-webkit-scrollbar-thumb,
+.dashboardSkeleton[data-license="enterprise"] .customDialog::-webkit-scrollbar-thumb {
+  border-color: var(--skeleton-primary) !important;
+  box-shadow: 0px 0px 4px 4px var(--skeleton-primary) !important;
+}
+
+/* ---- Search modal (dashboard skeleton) ---- */
+.dashboardSkeleton[data-license="advanced"] .modalContent,
+.dashboardSkeleton[data-license="enterprise"] .modalContent {
+  box-shadow: 0 10px 40px var(--skeleton-primary), 0 0 10px var(--skeleton-primary) !important;
+  border-color: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .modalHeader,
+.dashboardSkeleton[data-license="enterprise"] .modalHeader {
+  border-bottom-color: var(--skeleton-primary) !important;
+}
+
+/* ---- Institutional not approved: disabled effect (display-only, no click) ---- */
+/* Entire content area: overview-only when pending/expired/rejected (all sections) */
+/* Course Configuration is exempt — professors must always be able to select courses */
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] {
+  pointer-events: none !important;
+  cursor: not-allowed !important;
+  opacity: 0.92;
+}
+
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .courseConfig,
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .courseConfig * {
+  pointer-events: auto !important;
+  cursor: auto;
+  opacity: 1;
+}
+
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .courseConfig .courseConfig__card--clickable,
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .courseConfig button {
+  cursor: pointer !important;
+}
+
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .userDashboardTrendingNow,
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .userDashboardTrending,
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .userDashboardTrending .userDashboardTrendingCont,
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .preogreeBarDash,
+.dashboardSkeleton .dashboardSkeleton__contentLive[data-institutional-locked="true"] .activeCouresesDash {
+  pointer-events: none !important;
+  opacity: 0.82;
+  cursor: not-allowed;
+}
+
+/* Disabled cursor on search row and right sidebar when not approved */
+.dashboardSkeleton[data-institutional-locked="true"] .dashboardSkeleton__searchRow,
+.dashboardSkeleton[data-institutional-locked="true"] .dashboardSkeleton__searchRow .dashboardSkeleton__searchBarPlaceholder {
+  cursor: not-allowed;
+}
+
+.dashboardSkeleton[data-institutional-locked="true"] .dashboardSkeleton__rightSidebar,
+.dashboardSkeleton[data-institutional-locked="true"] .dashboardSkeleton__rightSidebar .dashboardSkeleton__rightSectionBtn,
+.dashboardSkeleton[data-institutional-locked="true"] .dashboardSkeleton__rightSidebar .dashboardSkeleton__rightDeviceBox,
+.dashboardSkeleton[data-institutional-locked="true"] .dashboardSkeleton__rightSidebar .dashboardSkeleton__rightDeviceBtnWrap button {
+  cursor: not-allowed;
+}
+
+/* ---- Seat control (advanced & enterprise) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .seatControl__generateBtn,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .seatControl__generateBtn {
+  background: var(--skeleton-primary) !important;
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .seatControl__tableWrap,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .seatControl__tableWrap {
+  border-color: var(--skeleton-primary);
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .seatControl__copyable:hover,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .seatControl__copyable:hover {
+  color: var(--skeleton-primary);
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .seatControl__modalBtnConfirm,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .seatControl__modalBtnConfirm {
+  background: var(--skeleton-primary);
+}
+
+/* ---- Analytics visibility (advanced & enterprise) ---- */
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .analyticsVisibility__cardValue,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .analyticsVisibility__cardValue {
+  color: var(--skeleton-primary);
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .analyticsVisibility__card,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .analyticsVisibility__card,
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .analyticsVisibility__block,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .analyticsVisibility__block {
+  border-color: var(--skeleton-primary);
+}
+
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .analyticsVisibility__blockTitle,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .analyticsVisibility__blockTitle,
+.dashboardSkeleton[data-license="advanced"] .dashboardSkeleton__contentLive .analyticsVisibility__rank,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .analyticsVisibility__rank {
+  color: var(--skeleton-primary);
+}
+
+/* ---- Export (enterprise) ---- */
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .exportControls__option input,
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .exportControls__pdfBtn {
+  border-color: var(--skeleton-primary);
+  color: var(--skeleton-primary);
+}
+
+.dashboardSkeleton[data-license="enterprise"] .dashboardSkeleton__contentLive .exportControls__pdfBtn:hover:not(:disabled) {
+  background: rgba(0, 110, 253, 0.2) !important;
+  border-color: var(--skeleton-primary) !important;
+}

@@ -1,0 +1,317 @@
+.tutoringHubMain {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.tutoringHub {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.tutoringHub h1,
+.tutoringHub h2,
+.tutoringHub p {
+    margin: 0;
+    font-family: Shrikhand;
+    color: white;
+    font-weight: 300;
+    text-align: center;
+}
+
+.tutoringHub h1 {
+    font-size: 35px;
+}
+
+.tutoringHub h2 {
+    font-size: 30px;
+}
+
+.tutoringHub span {
+    color: var(--secondColor);
+}
+
+.tutoringHub button {
+    color: white;
+    background-color: #041d32;
+    border: 2px solid var(--secondColor);
+    padding: 3px 20px;
+    border-radius: 30px;
+    font-size: 20px;
+    font-family: Shrikhand;
+    font-weight: 300;
+}
+
+.tutoringHubHeader h1 {
+    font-size: 35px;
+}
+
+.tutoringHubHeader p {
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.tutorHubNextLecture {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+    padding-left: 40px;
+    box-sizing: border-box;
+    margin-top: 20px;
+}
+
+.tutorHubNextLecture h2 {
+    font-size: 28px;
+}
+
+.tutorHubSpecialistInfo {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.tutorHubTeachInfo {
+    width: 100%;
+    max-width: fit-content;
+    background-color: #041d32;
+    border: 2px solid #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 30px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.tutorHubTeachInfo img {
+    width: 35px;
+}
+
+.tutorHubJoinButton {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    margin-right: 27%;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+
+.cohortScheduleButton {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+}
+
+.tutorHubButtons {
+    width: fit-content;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.tutorHubButtons img {
+    width: 25px;
+    rotate: -20deg;
+}
+
+.tutorHubEssentiabutton {
+    display: flex;
+    align-items: center;
+}
+
+.tutorHubButtons p {
+    font-size: 8px;
+    font-family: Poppins;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.tutorHubButtons1 button {
+    border: 2px solid #016efd;
+    padding: 3px 35px;
+    font-size: 23px;
+}
+
+.tutorHubButtons2 {
+    align-items: end;
+}
+
+.tutorHubEssentiabutton button {
+    border: 4px solid #8a098a;
+    font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+    .tutoringHubMain {
+        margin-top: 25px;
+        margin-bottom: 20px;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .tutoringHub h1 {
+        font-size: 32px;
+    }
+
+    .tutoringHub h2 {
+        font-size: 26px;
+    }
+
+    .tutoringHubHeader p {
+        font-size: 18px;
+    }
+
+    .tutorHubNextLecture {
+        padding-left: 0;
+        justify-content: center;
+        margin-top: 16px;
+    }
+
+    .tutorHubTeachInfo {
+        max-width: 100%;
+        flex-wrap: wrap;
+        padding: 8px 16px;
+    }
+
+    .tutorHubJoinButton {
+        justify-content: center;
+        margin-right: 0;
+        margin-top: 14px;
+        margin-bottom: 24px;
+    }
+
+    .cohortScheduleButton {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 6px;
+    }
+
+    .tutorHubButtons {
+        width: 100%;
+        max-width: 560px;
+        margin-top: 8px;
+    }
+
+    .tutorHubButtons2 {
+        align-items: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .tutoringHubMain {
+        padding: 0 12px;
+        overflow-x: clip;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tutoringHub h1 {
+        font-size: 28px;
+    }
+
+    .tutoringHub h2,
+    .tutorHubNextLecture h2 {
+        font-size: 22px;
+    }
+
+    .tutoringHubHeader p {
+        font-size: 15px;
+    }
+
+    .tutoringHub button {
+        font-size: 17px;
+        padding: 6px 16px;
+    }
+
+    .tutorHubTeachInfo {
+        gap: 8px;
+        padding: 10px 12px;
+        text-align: center;
+    }
+
+    .tutorHubTeachInfo p {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .tutorHubButtons1 button {
+        font-size: 20px;
+        padding: 5px 26px;
+    }
+
+    .tutorHubEssentiabutton {
+        justify-content: center;
+    }
+
+    .tutorHubEssentiabutton button {
+        font-size: 13px;
+        border-width: 3px;
+        padding: 6px 12px;
+    }
+
+    .tutorHubButtons p {
+        font-size: 11px;
+        text-align: center;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .tutoringHubMain {
+        padding: 0 10px;
+    }
+
+    .tutoringHub h1 {
+        font-size: 24px;
+    }
+
+    .tutoringHub h2,
+    .tutorHubNextLecture h2 {
+        font-size: 19px;
+    }
+
+    .tutoringHubHeader p {
+        font-size: 13px;
+    }
+
+    .tutorHubTeachInfo {
+        padding: 10px;
+    }
+
+    .tutorHubTeachInfo img {
+        width: 28px;
+    }
+
+    .tutoringHub button {
+        width: 100%;
+        max-width: 320px;
+        font-size: 16px;
+    }
+
+    .tutorHubButtons {
+        margin-top: 4px;
+    }
+
+    .tutorHubButtons1 button {
+        font-size: 18px;
+    }
+
+    .tutorHubEssentiabutton {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+}

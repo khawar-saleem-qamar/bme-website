@@ -1,0 +1,35 @@
+.experience{
+    padding-left: 16px;
+    padding-right: 16px;;
+}
+
+.experience-heading h3{
+    margin:0;
+    color:white;
+    font-family: Shrikhand;
+    font-weight: 400;
+    font-size:16px
+}
+
+.show-more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: poppins;
+    color:white;
+}
+
+.show-more p{
+    margin:0;
+}
+
+.show-more-button {
+    padding: 8px 16px;
+    color: #DB5C00;
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }

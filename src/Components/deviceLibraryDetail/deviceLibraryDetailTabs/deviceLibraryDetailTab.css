@@ -1,0 +1,106 @@
+.deviceDetailTabsMain {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 88px;
+    margin-bottom: 4rem;
+}
+
+.deviceDetailTabs {
+    width: 100%;
+    max-width: 1220px;
+    display: flex;
+    background-color: var(--tabBarBg);
+    box-shadow: 0px 0px 4px 4px rgba(0, 144, 255, 1);
+    border-radius: 10px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+}
+
+
+.deviceDetailTabsText {
+    width: 277px;
+    height: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid white;
+}
+
+.deviceDetailTabsText button {
+    margin: 0;
+    width: 92%;
+    height: 38px;
+    /* background-color: var(--inputText); */
+    border: none;
+    font-family: Shrikhand;
+    font-size: 16px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 21.01px;
+    letter-spacing: 0.06em;
+    text-align: centerr;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    background-color: transparent;
+}
+.deviceDetailTabsText button:hover{
+    border: 2px solid var(--button-color);
+    border-radius: 10px;
+}
+@media (max-width: 768px) {
+  .deviceDetailTabsMain {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 24px;
+    margin-bottom: 1.5rem;
+    padding: 0 10px;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  .deviceDetailTabs {
+    height: auto;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .deviceDetailTabsText {
+    width: 50%;
+    height: auto;
+    min-width: 0;
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    box-sizing: border-box;
+  }
+
+  .deviceDetailTabsText button {
+    width: 96%;
+    font-size: 13px;
+    height: 40px;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .deviceDetailTabsMain {
+    padding: 0 8px;
+    margin-top: 16px;
+  }
+
+  .deviceDetailTabsText {
+    width: 50%;
+  }
+
+  .deviceDetailTabsText button {
+    font-size: 12px;
+    letter-spacing: 0;
+    height: 38px;
+  }
+}

@@ -1,0 +1,288 @@
+.coursesLeft {
+  width: 750px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  height: 40rem;
+  position: relative;
+  padding: 1rem;
+}
+
+.coursesCards {
+  width: 140px;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  transition: all 1s ease;
+}
+
+.coursesCards:nth-child(even) {
+  margin-top: 50px;
+}
+
+.courseCardCont {
+  width: 100%;
+  height: 160px;
+  background-color: rgba(0, 26, 46, 1);
+  padding: 8px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  box-shadow: 2px 2px 4px 0px rgba(68, 96, 255, 1);
+  cursor: pointer;
+}
+
+.coursesCards button {
+  width: 105px;
+  height: 16px;
+  color: rgba(224, 174, 255, 1);
+  font-weight: 400;
+  font-style: italic;
+  font-family: var(--shrikhand);
+  font-size: 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(157, 0, 255, 1);
+  box-shadow: 0px 2px 4px 0px #9d00ff;
+  background-color: transparent;
+  margin-top: 2px;
+}
+
+.courseCardImg {
+  width: 100%;
+  height: 2.7rem;
+  display: flex;
+  justify-content: center;
+}
+
+.courseCardImg img {
+  height: 85%;
+}
+
+.courseCardHeading p {
+  font-size: 14px;
+  font-family: var(--shrikhand);
+  font-style: italic;
+  font-weight: 700;
+  color: white;
+  padding-top: 2px;
+  margin: 0;
+  line-height: 15px;
+}
+
+.courseCardHeading {
+  padding: 0 1rem;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.courseCardDesc p {
+  font-size: 9px;
+  padding: 0;
+  margin: 0;
+  font-family: var(--popins);
+  font-weight: 500;
+  color: white;
+  margin-top: 4px;
+  word-wrap: break-word;
+}
+
+.rowsContainer {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  width: 100%;
+  position: relative;
+  left: 0;
+}
+
+.locked-course {
+  opacity: 0.6;
+  cursor: not-allowed;
+  position: relative;
+}
+
+.lock-overlayHome {
+   position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    border-radius:10px;
+    /* padding: 10px; */
+    width: 100%;
+    height: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.lock-overlayHome:hover{
+  height: 99%;
+  top: 50%;
+}
+
+.customDialogOverlayHome {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.customDialogHome {
+  background: rgba(0, 26, 46, 1);
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.congratsCrossIcon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.congratsDilogHeading h2 {
+  font-family: var(--shrikhand);
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 10px 0;
+}
+
+.congratsDilogText p {
+  font-family: var(--popins);
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+  margin: 5px 0;
+}
+
+.quizGalleryMcqsNextButton {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  background-color: rgba(157, 0, 255, 1);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-family: var(--shrikhand);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.quizGalleryMcqsNextButton:hover {
+  background-color: rgba(120, 0, 200, 1);
+}
+
+.quizGalleryMcqsQuitButton {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  background-color: transparent;
+  color: rgba(224, 174, 255, 1);
+  border: 1px solid rgba(157, 0, 255, 1);
+  cursor: pointer;
+  font-family: var(--shrikhand);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.quizGalleryMcqsQuitButton:hover {
+  background-color: rgba(157, 0, 255, 0.1);
+}
+
+.dilogBoxCongratsButtons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.customDialogHome {
+  position: relative;
+}
+
+@media (max-width: 1350px) {
+  .coursesLeft {
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 1300px) {
+  .coursesLeft {
+    width: 55%;
+  }
+}
+
+@media (max-width: 890px) {
+  .coursesLeft {
+    width: 100%;
+    margin-top: 0;
+    padding: 30px;
+    height: 459px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 430px) {
+  .coursesCards {
+    width: 45%;
+    margin: 0;
+    margin: 10px 0;
+  }
+
+  .coursesCards:nth-child(even) {
+    margin-top: 0px;
+  }
+
+  .coursesLeft {
+    height: 380px;
+  }
+
+  .courseCardHeading p {
+    word-break: break-all;
+  }
+
+  .customDialog {
+    padding: 15px;
+    max-width: 300px;
+  }
+
+  .congratsDilogHeading h2 {
+    font-size: 20px;
+  }
+
+  .congratsDilogText p {
+    font-size: 12px;
+  }
+
+  .quizGalleryMcqsNextButton, .quizGalleryMcqsQuitButton {
+    padding: 8px 15px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,278 @@
+.courses-container {
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  background-color: #00213A;
+  color: white;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.courses-heading h3 {
+  font-size: 20px;
+  font-family: Shrikhand;
+  font-weight: 300;
+}
+
+.courses-section-edit-profile {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  font-family: Poppins;
+  margin-bottom: 20px;
+  justify-items: center;
+  width: 100%;
+}
+
+.course-card-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.semi {
+  color: rgba(219, 92, 0, 1);
+}
+
+.more-button {
+  color: rgba(219, 92, 0, 1);
+}
+
+.course-card {
+  width: 314px;
+  height: 296px;
+  background-color: #001A2E;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.card-image {
+  display: flex;
+  justify-content: center;
+}
+
+.card-image img {
+  height: 102px;
+  width: 134px;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Poppins;
+  font-size: 12px;
+  margin: 0;
+}
+
+.info h3 {
+  font-size: 20px;
+  font-weight: 700;
+  font-family: Poppins;
+  margin: 0;
+}
+
+.info p {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: Poppins;
+  margin: 0;
+}
+
+.percentage {
+  margin: 0;
+  padding: 10px;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+}
+
+.quizes,
+.course {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 64px;
+  height: 86px;
+  font-size: 1rem;
+  align-items: center;
+  font-weight: 500;
+  color: rgba(219, 92, 0, 1);
+  font-family: Poppins;
+  font-style: normal;
+}
+
+.double-arrows {
+  margin: 0 30px;
+}
+
+/* Responsive Design */
+@media (min-width: 300px) and (max-width: 520px) {
+  .courses-section-edit-profile {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: center;
+    justify-items: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .double-arrows {
+    display: none;
+  }
+
+  .course-card {
+    width: 250px;
+  }
+
+  .courses-container {
+    padding: 20px;
+  }
+
+  .card-image img {
+    height: 60px;
+    width: 80px;
+  }
+
+  .info h3 {
+    font-size: 14px;
+  }
+
+  .info p {
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 520px) and (max-width: 700px) {
+  .courses-container {
+    padding: 20px;
+  }
+
+  .courses-heading h3 {
+    font-size: 1.2rem;
+  }
+
+  .courses-section-edit-profile {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .course-card {
+    width: 100%;
+    max-width: 250px;
+    padding: 5px;
+  }
+
+  .card-image img {
+    height: 60px;
+    width: 100px;
+  }
+
+  .info h3 {
+    font-size: 10px;
+  }
+
+  .info p {
+    font-size: 8px;
+  }
+
+  .quizes,
+  .course {
+    width: 60px;
+    height: 60px;
+    font-size: 10px;
+  }
+
+  .percentage {
+    display: none;
+  }
+
+  .double-arrows {
+    display: none;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1060px) {
+  .courses-container {
+    padding: 20px;
+  }
+
+  .courses-heading h3 {
+    font-size: 1.2rem;
+  }
+
+  .courses-section-edit-profile {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+  }
+
+  .course-card {
+    width: 100%;
+    max-width: 250px;
+    padding: 5px;
+  }
+
+  .card-image img {
+    height: 80px;
+    width: 100px;
+  }
+
+  .info h3 {
+    font-size: 13px;
+  }
+
+  .info p {
+    font-size: 10px;
+  }
+
+  .quizes,
+  .course {
+    width: 60px;
+    height: 60px;
+    font-size: 10px;
+  }
+
+  .percentage {
+    display: flex;
+    width: 100px;
+    gap: 5px;
+    padding: 0;
+    margin-top: 2px;
+  }
+
+  .double-arrows {
+    margin: 0 5px;
+  }
+}
+
+@media (max-width: 992.5px) {
+  .courses-heading h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .courses-heading h3 {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  .courses-container {
+    padding: 12px;
+    box-sizing: border-box;
+  }
+
+  .course-card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}

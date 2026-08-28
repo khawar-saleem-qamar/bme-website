@@ -1,0 +1,751 @@
+/* FINAL EPIC GAMING PROGRESS BAR - 2025 EDITION */
+
+/* EPIC MINIMIZED STATE - 50x50px floating orb */
+.ep-bar-wrapper {
+  position: fixed;
+  height: fit-content !important;
+  top: 40px;
+  right: 80px;
+  width: 380px;
+  background: #061f3c;
+  backdrop-filter: blur(20px);
+  border-radius: 24px;
+  border: 3px solid var(--secondColor);
+  padding: 1rem;
+  z-index: 9999;
+  color: white;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: "SF Pro Display", sans-serif;
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ep-bar-wrapper.minimized {
+  width: 50px !important;
+  height: 50px !important;
+  padding: 0 !important;
+  border-radius: 16px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer !important;
+  overflow: hidden;  touch-action: none;
+}
+
+/* Hide everything when minimized */
+.ep-bar-wrapper.minimized > *:not(.minimized-ep-label) {
+  opacity: 0;
+  /* pointer-events: none; */
+  /* height: 0; */
+  /* overflow: hidden; */
+}
+
+/* The "EP" label that shows only when minimized */
+.minimized-ep-label {
+  position: absolute;
+  font-family: Shrikhand;
+  font-size: 20px;
+  font-weight: 900;
+  background: var(--secondColor);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  pointer-events: none;
+  user-select: none;
+  width: 1.8rem;
+  
+}
+
+.ep-bar-wrapper:active {
+  cursor: grabbing;
+}
+
+.tier_badge_clip {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .ep-bar-wrapper {
+    width: 340px;
+    right: 15px;
+    top: 15px;
+    padding: 1.4rem;
+  }
+
+  .ep-bar-wrapper.minimized {
+    image-rendering: auto;
+  }
+
+  .minimized-ep-label {
+    background: none;
+    -webkit-background-clip: unset;
+    background-clip: unset;
+    color: var(--secondColor);
+    -webkit-text-fill-color: var(--secondColor);
+    filter: none;
+    transform: none;
+    font-size: 18px;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .ep-bar-wrapper {
+    padding: 0.8rem;
+    border-width: 2px;
+    border-radius: 18px;
+  }
+
+  .ep-value {
+    font-size: 1.25rem;
+  }
+
+  .next-tier-text {
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  .current-ep-info {
+    margin-top: 0.5rem;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .current-ep-info span {
+    font-size: 22px;
+  }
+
+  .platinumBadge {
+    width: 5.1rem;
+    height: 5.1rem;
+  }
+
+  .platinumText {
+    font-size: 1.15rem;
+    margin-right: 1.8rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .minimize-btn {
+    right: 8px !important;
+    top: 6px !important;
+    width: 30px;
+    height: 30px;
+    font-size: 24px;
+  }
+
+  .ep-bar-wrapper:not(.minimized) {
+    min-width: 0 !important;
+    box-sizing: border-box;
+    padding: 0.75rem !important;
+  }
+
+  .ep-progress-dropdown-container-xyz987 {
+    max-width: calc(100vw - 20px);
+    right: auto;
+    touch-action: manipulation;
+    -webkit-overflow-scrolling: touch;
+    max-height: min(260px, calc(100vh - 24px));
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .ep-progress-dropdown-xyz987 {
+    margin-left: 0 !important;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .ep-progress-dropdown-item-xyz987 {
+    font-size: 15px;
+    padding: 12px 16px;
+    border-radius: 18px;
+    min-height: 44px;
+    box-sizing: border-box;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .ep-progress-dropdown-item-text-xyz987 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .ep-header {
+    gap: 2px;
+  }
+
+  .ep-value {
+    font-size: 1.05rem;
+  }
+
+  .next-tier-text {
+    font-size: 12px;
+  }
+
+  .current-ep-info {
+    font-size: 12px;
+  }
+
+  .current-ep-info span {
+    font-size: 18px;
+  }
+
+  .platinumBadge {
+    width: 4.2rem;
+    height: 4.2rem;
+  }
+}
+
+.ep-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  opacity: 1;
+  height: auto;
+  position: relative;
+  gap: 5px;
+  font-family: shrikhand;
+  padding: 0;
+}
+
+
+.next-tier-text {
+  display: flex;
+  justify-content: center;
+  font-family: shrikhand;
+  margin: 0;
+  padding: 0;
+}
+
+.next-tier-text span {
+  color: var(--secondColor);
+  margin-left: 4px;
+}
+
+.current-ep-info {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  color: var(--secondColor);
+  font-family: shrikhand;
+  align-items: center;
+  font-size: 16px;
+}
+
+.current-ep-info span {
+  font-weight: bolder;
+  margin: 0 5px;
+  text-align: center;
+  margin-top: -13px;
+  font-size: 30px;
+}
+
+.minimize-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 32px;
+  font-weight: 300;
+  position: absolute !important;
+  right: 16px !important;
+  top: 12px !important;
+  cursor: pointer;
+  z-index: 10;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.minimize-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.1);
+}
+
+/* Hide minimize button when minimized (click box instead) */
+.ep-bar-wrapper.minimized .minimize-btn {
+  display: none;
+}
+
+
+.platinumBadge{
+  width: 7rem;
+  height: 7rem;
+}
+.platinumBadge img{
+  width: 100%;
+  /* filter: saturate(20); */
+  /* filter: saturate(); */
+}
+
+.platinumText{
+  color: #6fccef;
+  margin-left: 1rem;
+  margin-right: 3rem;
+  font-size: 1.5rem;
+}
+
+.current-ep-info span{
+  color: var(--secondColor);
+  height: fit-content;
+  margin: 0;
+  padding: 0;
+}
+.current-ep-info {
+  font-size: 16px;
+}
+.platinumtarget{
+  position: absolute;
+  bottom: 10%;
+  right: 25%;
+  width: fit-content;
+  font-size: 1.2rem;
+}
+
+.ep-bar-wrapperNew{
+  background-image: url(../../assets/badges/bg.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  filter:invert(-500%);
+}
+
+
+.shimmer-overlay {
+  /* position: absolute; */
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 100%
+  );
+  animation: shimmer 1.5s infinite;
+  z-index: 100;
+  border-radius: inherit;
+}
+
+.shimmer-placeholder {
+  background: linear-gradient(90deg, #1a3a5f 0%, #2a4a7f 50%, #1a3a5f 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+}
+
+.badge-shimmer {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.text-shimmer {
+  width: 120px;
+  height: 24px;
+  margin: 0 auto;
+}
+
+.progress-shimmer {
+  background: linear-gradient(90deg, #1a3a5f 0%, #2a4a7f 50%, #1a3a5f 100%) !important;
+  background-size: 200% 100% !important;
+  animation: shimmer 1.5s infinite !important;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Loading state for minimized */
+.minimized-loading {
+  /* position: absolute; */
+  font-family: Shrikhand;
+  font-size: 24px;
+  font-weight: 900;
+  background: var(--secondColor);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  pointer-events: none;
+  user-select: none;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+
+/* Hide minimize button when loading */
+.ep-bar-wrapper.shimmer-loading .minimize-btn {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Disable dragging while loading */
+.ep-bar-wrapper.shimmer-loading {
+  cursor: wait !important;
+}
+
+.ep-bar-wrapper.shimmer-loading:active {
+  cursor: wait !important;
+}
+
+/* Loading state for next tier text */
+.next-tier-text:empty::before {
+  content: "Loading...";
+  color: #aaa;
+}
+
+.opacity-0 {
+  opacity: 0 !important;
+}
+
+/* Adjust existing styles for loading state */
+.ep-bar-wrapper.minimized.shimmer-loading .minimized-ep-label {
+  opacity: 0.5;
+}
+
+
+
+/* ==================== FLOATING POINTS ANIMATION (ADDED ONLY) ==================== */
+.floating-points-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10000;
+  overflow: hidden;
+}
+
+.floating-points-item {
+  position: absolute;
+  font-family: "Shrikhand", cursive;
+  font-size: 2rem;
+  font-weight: 900;
+  color: var(--secondColor);
+  /* text-shadow:
+    0 0 15px var(--secondColor),
+    0 0 30px var(--secondColor),
+    0 0 60px var(--secondColor),
+    0 0 90px rgba(255, 255, 255, 0.5); */
+  pointer-events: none;
+  user-select: none;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.floating-points-item::before,
+.floating-points-item::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 30px;
+  background: var(--secondColor);
+  border-radius: 4px;
+  opacity: 0;
+  box-shadow: 0 0 25px var(--secondColor);
+}
+
+.floating-points-item::before {
+  left: -30px;
+  top: 15px;
+  transform: rotate(40deg);
+  animation: lightningLeft 0.8s ease-out forwards;
+}
+
+.floating-points-item::after {
+  right: -28px;
+  top: 20px;
+  transform: rotate(-50deg);
+  animation: lightningRight 0.9s ease-out forwards;
+}
+
+@keyframes lightningLeft {
+  0%   { opacity: 0; transform: translateY(0) rotate(40deg) scale(0); }
+  30%  { opacity: 1; transform: translateY(-20px) rotate(45deg) scale(1.4); }
+  100% { opacity: 0; transform: translateY(-80px) rotate(50deg) scale(0); }
+}
+
+@keyframes lightningRight {
+  0%   { opacity: 0; transform: translateY(0) rotate(-50deg) scale(0); }
+  40%  { opacity: 1; transform: translateY(-25px) rotate(-55deg) scale(1.5); }
+  100% { opacity: 0; transform: translateY(-90px) rotate(-60deg) scale(0); }
+}
+
+@keyframes floatUpPoints {
+  0%   { opacity: 0; transform: translateY(30px) scale(0.7); }
+  20%  { opacity: 1; transform: translateY(-15px) scale(1.2); }
+  70%  { opacity: 1; transform: translateY(-120px) scale(1); }
+  100% { opacity: 0; transform: translateY(-180px) scale(0.9); }
+}
+
+
+.ep-progress-dropdown-container-xyz987 {
+  position: fixed;
+  z-index: 10000;
+  touch-action: manipulation;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.ep-progress-dropdown-xyz987 {
+  background:transparent;
+  animation: ep-dropdown-appear-xyz987 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-left: -35px;
+}
+
+@keyframes ep-dropdown-appear-xyz987 {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.ep-progress-dropdown-item-xyz987 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 40px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  position: relative;
+  background: transparent;
+  border: none;
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #061f3c;
+  font-family: Shrikhand;
+  border-radius: 50px;
+  border: 2px solid #8a098a;
+}
+
+/* .ep-progress-dropdown-item-xyz987:hover {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.15) 0%, rgba(56, 189, 248, 0.05) 100%);
+  color: #38bdf8;
+}
+
+.ep-progress-dropdown-item-xyz987:active {
+  background: linear-gradient(90deg, rgba(56, 189, 248, 0.25) 0%, rgba(56, 189, 248, 0.15) 100%);
+  transform: translateY(1px);
+} */
+
+.ep-progress-dropdown-item-icon-xyz987 {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #38bdf8;
+  font-size: 18px;
+}
+
+.ep-progress-dropdown-item-text-xyz987 {
+  flex: 1;
+}
+
+/* Laptop / desktop: keep EP menu labels on a single line */
+@media (min-width: 641px) {
+  .ep-progress-dropdown-item-xyz987 {
+    white-space: nowrap;
+    justify-content: center;
+    padding: 8px 28px;
+    width: auto;
+    min-width: 100%;
+  }
+
+  .ep-progress-dropdown-item-text-xyz987 {
+    flex: 0 1 auto;
+    white-space: nowrap;
+    text-align: center;
+  }
+}
+
+.ep-progress-dropdown-divider-xyz987 {
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.1) 20%, 
+    rgba(255, 255, 255, 0.1) 80%, 
+    transparent 100%
+  );
+  margin: 8px 0;
+}
+
+.ep-progress-dropdown-item-xyz987.ep-progress-dropdown-danger-xyz987:hover {
+  background: linear-gradient(90deg, rgba(239, 68, 68, 0.15) 0%, rgba(239, 68, 68, 0.05) 100%);
+  color: #ef4444;
+}
+
+.ep-progress-dropdown-item-xyz987.ep-progress-dropdown-danger-xyz987 .ep-progress-dropdown-item-icon-xyz987 {
+  color: #ef4444;
+}
+
+/* Arrow indicator */
+.ep-progress-dropdown-arrow-xyz987 {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(135deg, #0a1f3c 0%, #06172e 100%);
+  border-left: 2px solid rgba(255, 255, 255, 0.15);
+  border-top: 2px solid rgba(255, 255, 255, 0.15);
+  transform: rotate(45deg);
+  top: -8px;
+  left: 50%;
+  margin-left: -8px;
+  z-index: -1;
+}
+
+/* Animation for closing */
+.ep-progress-dropdown-closing-xyz987 {
+  animation: ep-dropdown-disappear-xyz987 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes ep-dropdown-disappear-xyz987 {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+}
+
+.ep-value span{
+  margin-left: 0.4rem;
+  color: var(--secondColor);
+}
+.ep-value{
+  font-size: 1.6rem;
+}
+
+.dotmark{
+  color: white !important;
+  margin: 0;
+  margin-top: -1rem !important;
+  padding: 0 0.5rem !important;
+}
+.current-ep-info{
+  margin-top: 1rem;
+}
+/* ========================================
+   FIX: CustomProgressBar Visibility Inside EP Progress Bar
+   ======================================== */
+
+/* Override inline height constraints when expanded to allow content to fit */
+.ep-bar-wrapper:not(.minimized) {
+  height: auto !important;
+  max-height: none !important;
+  min-height: 140px !important;
+  overflow: visible !important;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure CustomProgressBar wrapper displays properly */
+.ep-bar-wrapper .liquid-progress-wrapper {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  position: relative;
+  z-index: 5;
+  margin: 8px 0 !important;
+}
+
+/* Ensure liquid bar and fill are visible */
+.ep-bar-wrapper .liquid-bar {
+  display: block !important;
+  visibility: visible !important;
+}
+
+.ep-bar-wrapper .liquid {
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Hide the old/empty progress container (not being used) */
+.ep-progress-container {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+
+.ep-progress-fill,
+.ep-progress-gloss {
+  display: none !important;
+}
+
+/* Ensure CustomProgressBar content isn't hidden when not minimized */
+.ep-bar-wrapper:not(.minimized) .liquid-progress-wrapper {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+/* 340px fixed width overflows ≤360 viewports */
+@media (max-width: 380px) {
+  .ep-bar-wrapper:not(.minimized) {
+    width: calc(100vw - 20px) !important;
+    max-width: calc(100vw - 20px) !important;
+    min-width: 0 !important;
+    right: 10px;
+    left: 10px;
+    padding: 0.7rem !important;
+    box-sizing: border-box;
+  }
+
+  .ep-progress-dropdown-item-xyz987 {
+    font-size: 14px;
+    padding: 11px 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .floating-points-container {
+    width: 100vw;
+    max-width: 100vw;
+    overflow: hidden;
+  }
+}

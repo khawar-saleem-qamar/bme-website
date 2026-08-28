@@ -1,0 +1,243 @@
+.bmespecialistMain {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+.bmespecialist {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.bmespecialist h1,
+.bmespecialist h2,
+.bmespecialist p {
+    margin: 0;
+}
+
+.specialistTitle {
+    font-family: Shrikhand;
+    color: white;
+    font-weight: 300;
+    font-size: 35px;
+    margin-top: 40px !important;
+}
+
+.specialistTitle span {
+    color: var(--secondColor);
+}
+
+.specialistDesc {
+    color: white;
+    font-size: 18px;
+    font-family: Poppins;
+    font-weight: 600;
+    text-align: center;
+}
+
+.specialistFilters {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter {
+    background-color: #041d32;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 22px;
+    padding: 5px 20px;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.filter:hover {
+    border-color: rgba(255, 117, 5, 0.6);
+}
+
+.filter--active {
+    border-color: var(--secondColor);
+    background-color: #0a2c49;
+}
+
+.specialistStatus {
+    width: 100%;
+    margin: 32px 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+    opacity: 0.85;
+}
+
+.specialistStatus--error {
+    color: #ff6b6b;
+    opacity: 1;
+}
+
+.specialistSearchMain {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.specialistSearchBar {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    background-color: #041d32;
+    padding: 10px 20px;
+    border-radius: 20px 30px;
+    box-sizing: border-box;
+}
+
+.specialistSearchBar input {
+    background-color: transparent;
+    border: none;
+    width: 90%;
+    text-align: center;
+    font-family: Poppins;
+    font-style: italic;
+    color: white;
+    font-size: 15px;
+}
+
+.specialistSearchBar input::placeholder {
+    color: white;
+}
+
+.specialistSearchBar button {
+    background-color: transparent;
+    border: none;
+}
+
+.specialistSearchBar button img {
+    width: 40px;
+}
+
+.specialistCards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* ============ Responsive ============ */
+
+@media (max-width: 1024px) {
+    .bmespecialist {
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .specialistTitle {
+        text-align: center;
+    }
+
+    .specialistDesc {
+        max-width: 95%;
+        font-size: 16px;
+    }
+
+    .specialistCards {
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .bmespecialistMain {
+        margin-top: 30px;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+        padding: 0 4px;
+        box-sizing: border-box;
+    }
+
+    .bmespecialist {
+        padding: 0 14px;
+    }
+
+    .specialistTitle {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .specialistDesc {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .specialistFilters {
+        width: 100%;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        gap: 12px;
+        margin: 16px 0;
+        padding-bottom: 6px;
+        justify-content: flex-start;
+        scrollbar-width: thin;
+    }
+
+    .filter {
+        white-space: nowrap;
+        font-size: 18px;
+        padding: 6px 16px;
+    }
+
+    .specialistSearchMain {
+        margin-top: 12px;
+    }
+
+    .specialistSearchBar {
+        max-width: 100%;
+        padding: 10px 14px;
+        border-radius: 14px;
+    }
+
+    .specialistSearchBar input {
+        width: 100%;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .specialistSearchBar button img {
+        width: 30px;
+    }
+
+    .specialistCards {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .bmespecialist {
+        padding: 0 10px;
+    }
+
+    .specialistTitle {
+        font-size: 25px;
+    }
+
+    .specialistDesc {
+        font-size: 14px;
+    }
+}

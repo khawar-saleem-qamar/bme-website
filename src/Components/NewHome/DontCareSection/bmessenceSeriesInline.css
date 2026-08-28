@@ -1,0 +1,579 @@
+.home-bmessence-inline {
+  width: 100%;
+  margin-top: 36px;
+  position: relative;
+  padding-bottom: 60px;
+}
+
+.home-bmessence-inline .the_bm_essentials_text {
+  font-size: 40px;
+  text-shadow: 0 4.9392px 7.4088px rgba(0, 0, 0, 0.45);
+  font-family: shrikhand;
+  line-height: 45px;
+  color: white;
+}
+
+.home-bmessence-inline .the_bm_essentials_text_trianed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 10px;
+}
+
+.home-bmessence-inline .bmessential_para {
+  font-family: var(--popins);
+  color: white;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 600;
+  font-style: italic;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0 15px;
+}
+
+.home-bmessence-inline .bmessense_para_bmessence {
+  width: 1110px;
+  max-width: 100%;
+  padding: 0;
+}
+
+.home-bmessence-inline .bmessense_para_zodic {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.home-bmessence-inline .bmessense_para_bmessence_og {
+  font-size: 17px !important;
+  font-weight: 500;
+  text-align: center;
+}
+
+.home-bmessence-inline .biomedical_text_train {
+  font-size: 18px;
+  line-height: 20px;
+}
+
+.home-bmessence-inline .home-bmessence-inline__vault-title {
+  font-family: shrikhand;
+  font-size: 35px;
+  line-height: 1.05;
+  color: white;
+  text-align: center;
+  text-shadow: 0 4.9392px 7.4088px rgba(0, 0, 0, 0.45);
+}
+
+.home-bmessence-inline .assecnt_bmessentia_color {
+  color: #ff7505;
+}
+
+.home-bmessence-inline .bmessential_buttons_text_mainedd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 40px;
+  gap: 30px;
+  margin-bottom: 20px;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.home-bmessence-inline .bmessential_buttons_text {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  max-width: 100%;
+  padding-bottom: 8px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overscroll-behavior-x: contain;
+  overscroll-behavior-y: auto;
+  touch-action: pan-x pan-y;
+}
+
+.home-bmessence-inline .bmessential_buttons_text::-webkit-scrollbar {
+  display: none;
+}
+
+.home-bmessence-inline .bmessential_buttons_text button {
+  background-color: #041d32;
+  color: white;
+  padding: 5px 20px;
+  border-radius: 30px;
+  border: 2px solid white;
+  font-family: shrikhand;
+  font-size: 14px;
+  line-height: 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.home-bmessence-inline .bmessential_filter_active {
+  border-color: #a855f7 !important;
+  color: #a855f7 !important;
+  box-shadow: 0 0 15px rgba(168, 85, 247, 0.3);
+}
+
+.home-bmessence-inline .bmessential_colus_set_mainned {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.home-bmessence-inline .bmessence-series-cards-grid {
+  gap: 24px;
+  align-items: stretch;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.home-bmessence-inline .bmessential_colus_set {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: fit-content;
+  gap: 10px;
+  cursor: default;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.home-bmessence-inline .bmessence-series-card {
+  width: 260px;
+  min-height: 400px;
+  background: #062746;
+  border: 3px solid;
+  border-radius: 18px;
+  padding: 14px 14px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  text-align: center;
+  position: relative;
+  box-sizing: border-box;
+  cursor: default;
+}
+
+.home-bmessence-inline .bmessence-series-card--stripe-blue {
+  border-color: #2f86ff;
+}
+
+.home-bmessence-inline .bmessence-series-card--stripe-purple {
+  border-color: #8a098a;
+}
+
+.home-bmessence-inline .bmessence-series-card-title {
+  align-self: center;
+  background: #072c4d;
+  border: 2px solid #2f86ff;
+  border-radius: 20px;
+  padding: 6px 16px;
+  font-family: shrikhand;
+  font-style: italic;
+  font-size: 13px;
+  line-height: 17px;
+  color: white;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  box-shadow: inset 0 0 10px rgba(20, 92, 150, 0.45);
+  max-width: 100%;
+  white-space: normal;
+  text-align: center;
+}
+
+.home-bmessence-inline
+  .bmessence-series-card-title.bmessence-series-card-line-clamp-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  word-break: break-word;
+  box-sizing: border-box;
+  line-height: 18px;
+  max-height: 45px;
+  text-overflow: ellipsis;
+}
+
+.home-bmessence-inline .bmessential_Why_does_box {
+  width: 100%;
+  height: 220px;
+  background-color: #05233c;
+  border: 2px solid #0e3d5f;
+  border-radius: 16px;
+  transition: border-color 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-bmessence-inline .bmessential_thumb_placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #05233c;
+  pointer-events: none;
+}
+
+.home-bmessence-inline .bmessential_Why_does_box img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.home-bmessence-inline .bmessence-series-card-desc {
+  font-family: var(--popins);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 12.5px;
+  line-height: 16px;
+  color: white;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.35);
+  min-height: 40px;
+  text-align: center;
+}
+
+.home-bmessence-inline .bmessence-series-card-desc-accent {
+  color: var(--secondColor);
+}
+
+.home-bmessence-inline .bmessence-series-card-subdesc {
+  font-family: var(--popins);
+  font-size: 11px;
+  line-height: 14px;
+  color: #e6f1ff;
+  font-weight: 600;
+  min-height: 95px;
+}
+
+.home-bmessence-inline .bmessence-series-card-line-clamp-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+  min-height: 0;
+}
+
+.home-bmessence-inline .bmessence-series-card-line-clamp-subdesc {
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+  min-height: 0;
+}
+
+.home-bmessence-inline .bmessence-series-card-desc-rich {
+  text-align: left;
+}
+
+.home-bmessence-inline .bmessence-series-card-desc-rich p {
+  margin: 0;
+  color: inherit;
+  text-align: center;
+}
+
+.home-bmessence-inline .bmessential_no_data_message {
+  color: white;
+  font-family: var(--popins);
+  font-size: 16px;
+  font-style: italic;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
+}
+
+.home-bmessence-inline .bmessential_colus_set.locked-course {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.home-bmessence-inline .bmessential_colus_set.locked-course .lock-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.home-bmessence-inline .bmessence-series-card.locked-course .lock-overlay {
+  border-radius: 22px;
+}
+
+.home-bmessence-inline .bmessence-series-card.bmessential-saved-from-dashboard {
+  border-color: #ff7505;
+}
+
+.home-bmessence-inline
+  .bmessence-series-card.bmessential-saved-from-dashboard
+  .bmessence-series-card-title {
+  border-color: #ff7505;
+}
+
+.home-bmessence-inline .bmessential_shimmer {
+  background: linear-gradient(90deg, #05233c 0%, #0a3a5c 20%, #05233c 40%, #05233c 100%);
+  background-size: 200% 100%;
+  animation: home-bmessence-shimmer 1.5s ease-in-out infinite;
+  border-radius: 10px;
+}
+
+.home-bmessence-inline .bmessential_shimmer_button {
+  width: 140px;
+  height: 36px;
+}
+
+.home-bmessence-inline .bmessence-series-card-title.bmessential_shimmer {
+  height: 32px;
+  border-radius: 999px;
+}
+
+.home-bmessence-inline .bmessence-series-card-desc.bmessential_shimmer {
+  height: 36px;
+  border-radius: 10px;
+}
+
+.home-bmessence-inline .bmessence-series-card-subdesc.bmessential_shimmer {
+  height: 84px;
+  border-radius: 12px;
+}
+
+.home-bmessence-inline .bmessence-series-card-title.bmessential_shimmer,
+.home-bmessence-inline .bmessence-series-card-media.bmessential_shimmer {
+  background: linear-gradient(90deg, #05233c 0%, #0a3a5c 20%, #05233c 40%, #05233c 100%);
+  background-size: 200% 100%;
+  animation: home-bmessence-shimmer 1.5s ease-in-out infinite;
+  border-color: transparent;
+}
+
+.home-bmessence-inline .home-bmessence-inline__cta-row {
+  width: 100%;
+  max-width: 1300px;
+  margin: 8px auto 0;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+.home-bmessence-inline .home-bmessence-inline__cta-row .bmessense_para_zodic {
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.home-bmessence-inline .bmessence-series-unlock-wrap {
+  flex: 0 0 auto;
+}
+
+.home-bmessence-inline .bmessence-series-unlock-btn {
+  border: 3px solid #8a098a;
+  background: #05233c;
+  color: #fff;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-family: shrikhand;
+  font-size: 18px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.home-bmessence-inline .bmessence-series-unlock-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(138, 9, 138, 0.3), 0 0 15px rgba(138, 9, 138, 0.2);
+}
+
+.home-bmessence-inline__dialog-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.home-bmessence-inline__dialog {
+  width: 460px;
+  max-width: 100%;
+  background: #05233c;
+  border: 2px solid #a855f7;
+  border-radius: 16px;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.home-bmessence-inline__dialog h3 {
+  margin: 0 0 10px;
+  font-family: shrikhand;
+  font-weight: 500;
+}
+
+.home-bmessence-inline__dialog p {
+  margin: 0;
+  font-family: var(--popins);
+  font-size: 14px;
+  font-style: italic;
+}
+
+.home-bmessence-inline__dialog-actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.home-bmessence-inline__dialog-actions button {
+  border: 2px solid #a855f7;
+  background: #041d32;
+  color: #fff;
+  border-radius: 999px;
+  padding: 6px 18px;
+  font-family: shrikhand;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+@keyframes home-bmessence-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (max-width: 1200px) {
+  .home-bmessence-inline .bmessense_para_bmessence {
+    width: 100%;
+    padding: 0 8px;
+  }
+
+  .home-bmessence-inline .home-bmessence-inline__cta-row {
+    max-width: 100%;
+    gap: 16px;
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 980px) {
+  .home-bmessence-inline .bmessential_buttons_text_mainedd {
+    margin-top: 28px;
+    margin-bottom: 14px;
+    padding: 0 14px;
+    gap: 18px;
+  }
+
+  .home-bmessence-inline .bmessence-series-cards-grid {
+    gap: 16px;
+  }
+
+  .home-bmessence-inline .bmessence-series-card {
+    width: min(100%, 320px);
+    min-height: 370px;
+    padding: 12px 12px 14px;
+  }
+
+  .home-bmessence-inline .home-bmessence-inline__vault-title {
+    font-size: 30px;
+    line-height: 1.08;
+  }
+
+  .home-bmessence-inline .bmessense_para_bmessence_og {
+    font-size: 15px !important;
+    line-height: 1.35;
+  }
+
+  .home-bmessence-inline .biomedical_text_train {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .home-bmessence-inline .home-bmessence-inline__cta-row {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 2px;
+  }
+
+  .home-bmessence-inline .bmessence-series-unlock-btn {
+    font-size: 15px;
+    padding: 8px 14px;
+  }
+}
+
+@media (max-width: 720px) {
+  .home-bmessence-inline .the_bm_essentials_text {
+    font-size: 28px;
+    line-height: 32px;
+    width: 100% !important;
+  }
+
+  .home-bmessence-inline .home-bmessence-inline__vault-title {
+    font-size: 20px;
+    line-height: 1.1;
+  }
+
+  .home-bmessence-inline .home-bmessence-inline__cta-row {
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 12px;
+  }
+
+  .home-bmessence-inline .home-bmessence-inline__cta-row .bmessense_para_zodic {
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-bmessence-inline .bmessence-series-unlock-btn {
+    font-size: 15px;
+    padding: 8px 14px;
+  }
+
+  .home-bmessence-inline .bmessense_para_bmessence_og {
+    font-size: 14px;
+  }
+  .home-bmessence-inline .bmessense_para_bmessence {
+    font-size: 14px;
+  }
+
+  .home-bmessence-inline .biomedical_text_train {
+    font-size: 16px;
+    line-height: 18px;
+  }
+
+  .home-bmessence-inline .bmessence-series-card {
+    width: 100%;
+    max-width: 340px;
+  }
+}

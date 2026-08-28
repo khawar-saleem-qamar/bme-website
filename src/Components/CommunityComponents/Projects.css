@@ -1,0 +1,89 @@
+.project-card-community{
+    display: flex;
+    padding: 16px;  
+    border-radius: 10px;
+    color: white;
+    max-width: 400px;
+    background-color: red;
+}
+
+.card-content{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.projects-heading-community h3{
+    margin:0;
+    color:white;
+    font-family: Shrikhand;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.projects-community{
+    padding:18px;
+}
+
+.projects-section-community{
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+ .project-container-community h3{
+    margin:0;
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.project-container-community p{
+    margin:0;
+    font-size: 1.0rem;
+}
+
+.project-container-community{
+    padding:12px;
+    font-family: poppins;
+    color:white;
+    display: flex;
+    gap:10px;
+    flex-direction: column;
+    width: 100%;
+}
+
+.project-image-community{
+    display: flex;
+    justify-content: center;
+}
+.project-image-community img{
+    width: 147px;
+    height: 136px;
+}
+
+.project-description-community{
+    margin-top: 20px;
+    font-weight: 300;
+    font-size: 12px !important;
+}
+.project-description-community p{
+    font-size: 12px;
+}
+
+.project-name-community{
+    font-family: jost;
+    font-style: bold;
+    font-size:12px !important;
+    line-height: 0 !important;
+    
+}
+
+.project-duration-community{
+    font-size: 12px !important;
+    
+}
+
+

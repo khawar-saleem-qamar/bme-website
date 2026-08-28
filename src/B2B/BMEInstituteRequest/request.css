@@ -1,0 +1,267 @@
+.bme_institute_request {
+  font-family: shrikhand;
+  color: white;
+  font-size: calc(40px * var(--scale, 1));
+  line-height: calc(45px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+.bme_institute_request span {
+  color: #ff7505;
+}
+.bme_institute_request_thanks {
+  display: flex;
+  align-items: center;
+  color: white;
+  font-family: var(--popins);
+  font-style: italic;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  line-height: calc(15px * var(--scale, 1));
+  font-size: calc(24px * var(--scale, 1));
+  text-align: center;
+  font-weight: 600;
+}
+.bme_institute_request_thanks p {
+  font-family: shrikhand;
+  margin-left: calc(5px * var(--scale, 1));
+  padding: 0;
+  margin: 0;
+}
+.bme_institute_request_thanks span {
+  color: #ff7505;
+}
+.bme_institute_request_mained {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(10px * var(--scale, 1));
+}
+.request_mained_climed_text {
+  font-weight: 600;
+  text-align: center;
+}
+.bme_Request_time_br {
+  text-align: center;
+  font-size: calc(35px * var(--scale, 1));
+  font-family: shrikhand;
+  color: white;
+  line-height: calc(50px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_Request_time_br span {
+  color: #ff7505;
+}
+.bme_request_tripple {
+  text-align: center;
+  color: white;
+  font-family: var(--popins);
+  font-style: italic;
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(26px * var(--scale, 1));
+  font-weight: 600;
+}
+.bme_Request_time_br_mained {
+  display: flex;
+  flex-direction: column;
+  gap: calc(15px * var(--scale, 1));
+}
+.bme_Request_time_br_mained_flex {
+  display: flex;
+  align-items: center;
+  gap: calc(30px * var(--scale, 1));
+}
+.bme_request_line_height_white {
+  width: calc(5px * var(--scale, 1));
+  height: calc(300px * var(--scale, 1));
+  background-color: white;
+  margin-top: calc(70px * var(--scale, 1));
+}
+.bme_institute_request_colour {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(25px * var(--scale, 1));
+  margin-top: calc(20px * var(--scale, 1));
+}
+.bme_institute_request_page_root {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bme_institute_request_mained_height {
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.institute_tolly_cars button {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.institute_tolly_cars button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+      rgba(255, 117, 5, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.2);
+  border-color: var(--secondColor);
+}
+
+@media (max-width: 800px) {
+  .bme_institute_request_page_root {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .bme_institute_request_page_root,
+  .bme_institute_request_page_root * {
+    box-sizing: border-box;
+  }
+
+  .bme_institute_request_mained_height {
+    justify-content: flex-start;
+    padding: 24px 16px 20px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .bme_institute_request_mained {
+    width: 100%;
+    max-width: 100%;
+    gap: 10px;
+  }
+
+  .bme_institute_request {
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .bme_institute_request_thanks {
+    font-size: 17px;
+    line-height: 1.4;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .bme_institute_request_colour {
+    width: 100%;
+    max-width: 100%;
+    gap: 18px;
+    margin-top: 12px;
+  }
+
+  .request_mained_climed_text {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .bme_Request_time_br_mained_flex {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .bme_request_line_height_white {
+    width: 86%;
+    max-width: 480px;
+    height: 3px;
+    margin-top: 0;
+  }
+
+  .bme_Request_time_br_mained {
+    width: 100%;
+    max-width: 100%;
+    gap: 10px;
+  }
+
+  .bme_Request_time_br {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .bme_request_tripple {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .institute_tolly_cars {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    max-width: 320px;
+    padding: 2px;
+    border-width: 2px;
+    border-radius: 14px;
+  }
+
+  .bme_institute_request_page_root .institute_tolly_cars button {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    font-size: 14px;
+    line-height: 1.25;
+    padding: 8px 10px;
+    border-width: 2px;
+    border-radius: 10px;
+    white-space: normal;
+  }
+
+  .bme_institute_request_thanks,
+  .request_mained_climed_text,
+  .bme_Request_time_br,
+  .bme_request_tripple {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 500px) {
+  .bme_institute_request_mained_height {
+    padding: 16px 12px 14px;
+  }
+
+  .bme_institute_request {
+    font-size: 24px;
+  }
+
+  .bme_institute_request_thanks {
+    font-size: 14px;
+  }
+
+  .request_mained_climed_text {
+    font-size: 14px;
+  }
+
+  .bme_Request_time_br {
+    font-size: 22px;
+  }
+
+  .bme_request_tripple {
+    font-size: 14px;
+  }
+
+  .bme_institute_request_page_root .institute_tolly_cars {
+    max-width: 280px;
+  }
+
+  .bme_institute_request_page_root .institute_tolly_cars button {
+    font-size: 13px;
+    padding: 7px 8px;
+  }
+}

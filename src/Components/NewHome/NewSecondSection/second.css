@@ -1,0 +1,184 @@
+.new-second {
+  position: relative;
+  color: #ffffff;
+  font-family: var(--popins);
+  padding: 60px 0 150px 0;
+  /* background-color: red; */
+}
+.new-second__inner {
+  max-width: 1250px;
+  margin: 0 auto;
+  text-align: center;
+}
+.new-second__title {
+  font-family: shrikhand;
+  font-size: 35px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 8px;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+.new-second__subtitle {
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 auto 28px;
+  max-width: 850px;
+}
+
+.new-second__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.new-second__card {
+  background: #05233c;
+  border: 3px solid #1b6dff;
+  border-radius: 14px;
+  padding: 10px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  min-height: 310px;
+  text-align: center;
+}
+
+.new-second__card--middle {
+  transform: translateY(50px);
+}
+
+.new-second__card--right {
+  transform: translateY(100px);
+}
+.new-second__icon_mained {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0 5px 0;
+}
+
+.new-second__icon {
+  width: 110px;
+  height: fit-content;
+}
+
+.new-second__icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.new_second_brain {
+  width: 60px;
+}
+.new_second_bag {
+  width: 70px;
+}
+.new-second__pill {
+  display: inline-block;
+  border: 2px solid #ff7505;
+  color: #ffffff;
+  font-family: shrikhand;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 5px 18px 6px;
+  border-radius: 25px;
+  margin-bottom: 12px;
+  background: #05233c;
+  box-shadow: 0 2px 0 rgba(5, 35, 60, 0.6);
+}
+
+.new-second__card-text {
+  font-size: 16px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
+  margin: 0 0 16px;
+}
+
+.new-second__card-em {
+  font-size: 15px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.new-second__list {
+  text-align: left;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
+  margin: 8px 0 0;
+  padding-left: 16px;
+}
+
+.new-second__list li {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.new-second .accent {
+  color: #ff7505;
+}
+
+@media (max-width: 1100px) {
+  .new-second__cards {
+    grid-template-columns: 1fr;
+  }
+
+  .new-second__card--middle,
+  .new-second__card--right {
+    transform: translateY(0);
+  }
+
+  .new-second {
+    padding: 40px 20px 80px;
+  }
+
+  .new-second__subtitle {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 720px) {
+  .new-second {
+    padding: 30px 20px 40px;
+  }
+
+  .new-second__cards {
+    gap: 20px;
+  }
+
+  .new-second__title {
+    font-size: 24px;
+  }
+
+  .new-second__subtitle {
+    font-size: 15px;
+  }
+
+  .new-second__card-text {
+    font-size: 14px;
+  }
+
+  .new-second__pill {
+    font-size: 16px;
+    padding: 4px 14px 5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .new-second__title {
+    font-size: 20px;
+  }
+
+  .new-second__card {
+    min-height: auto;
+    padding: 8px;
+  }
+
+  .new-second__card-title {
+    font-size: 18px;
+  }
+}

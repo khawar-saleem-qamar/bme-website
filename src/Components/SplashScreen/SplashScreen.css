@@ -1,0 +1,96 @@
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--background);
+  background-color: var(--page-bg-fallback, #00213a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Must sit above the account-check loader, otherwise the splash animation
+     is hidden behind it on every refresh. */
+  z-index: 2147483001;
+  overflow: hidden !important;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.splash-logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.splash-logo {
+  width: 180px;
+  height: auto;
+  aspect-ratio: 1300 / 1464;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 20px rgba(255, 255, 255, 0.2));
+  image-rendering: auto;
+}
+
+.splash-text {
+  display: flex;
+  align-items: center;
+  font-family: "Shrikhand", serif;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 1;
+  display: none;
+}
+
+.splash-text-bme {
+  color: var(--secondColor);
+  text-shadow: 0 0 20px rgba(219, 92, 0, 0.5);
+  transform: translateX(-50px);
+}
+
+.splash-text-ssentia {
+  color: white;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  transform: translateX(50px);
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .splash-logo {
+    width: 112px;
+    height: auto;
+  }
+
+  .splash-text {
+    font-size: 36px;
+    gap: 5px;
+  }
+
+  .splash-content {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .splash-logo {
+    width: 100px;
+    height: auto;
+  }
+
+  .splash-text {
+    font-size: 28px;
+    letter-spacing: 1px;
+  }
+
+  .splash-content {
+    gap: 15px;
+  }
+}

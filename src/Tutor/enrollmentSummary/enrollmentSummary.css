@@ -1,0 +1,559 @@
+.enrollmentSummaryMain {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+    margin-bottom: 40px;
+    align-items: center;
+    min-height: 90vh;
+    padding: 0 20px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+.enrollmentSumamry {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.enrollmentSumamry h1,
+.enrollmentSumamry h2,
+.enrollmentSumamry p {
+    margin: 0;
+    color: white;
+    font-family: Shrikhand;
+    font-weight: 300;
+    text-align: center;
+}
+
+.enrollmentSumamry span {
+    color: var(--secondColor);
+}
+
+.enrollmentSummaryTitle h1 {
+    font-size: 35px;
+}
+
+.enrollmentSummaryDesc p {
+    font-family: Poppins;
+    font-size: 20px;
+    font-weight: 700;
+    font-style: italic;
+}
+
+.enrollmentSubjectRow {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.enrollmentSubjectRow + .enrollmentSubjectRow {
+    margin-top: 20px;
+}
+
+.enrollmentSubjectRow .enrollmentSummaryDate {
+    margin-top: 0;
+}
+
+.enrollmentSubjectRow:first-of-type .enrollmentSummaryDate {
+    margin-top: 50px;
+}
+
+.enrollmentSummaryDate {
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.enrollmentSummaryTime {
+    font-family: Shrikhand !important;
+    font-style: normal !important;
+    font-weight: 300 !important;
+}
+
+.enrollmentSummaryBonusMain {
+    width: 100%;
+    background-color: #041d32;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.enrollmentSummaryDate p {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 17px;
+    font-style: italic;
+}
+
+.enrollmentSummaryInfo2 {
+    gap: 5px;
+    position: relative;
+    padding-right: 40px !important;
+}
+
+.enrollmentSummaryInfo2 p,
+.enrollmentSummaryInfo2 h2 {
+    text-align: start;
+}
+
+.enrollmentSummaryInfo2 h2 {
+    font-size: 20px;
+}
+
+.enrollmentSummaryInfo2 h1 {
+    color: #4ca626;
+    font-size: 37px;
+    line-height: 0.9;
+}
+
+.enrollmentSummaryInfo2 p {
+    font-size: 14px !important;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: italic;
+}
+
+.enrollmentSummaryBonusIcon {
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.enrollmentSummaryBonusIcon img {
+    width: 60px !important;
+}
+
+.enrollmentSummaryBonusIcon p {
+    font-family: Shrikhand;
+    font-weight: 300 !important;
+    font-style: normal;
+    font-size: 16px !important;
+    color: #4ca626;
+}
+
+.enrollmentSummaryInfo {
+    width: 100%;
+    display: flex;
+    background-color: #041d32;
+    border: 2px solid #134064;
+    padding: 15px 20px;
+    box-sizing: border-box;
+    align-items: start;
+}
+
+.enrollmentSummaryInfo img {
+    width: 40px;
+    height: 45px;
+}
+
+.enrollmentSummaryInfoRight {
+    width: 100%;
+}
+
+.enrollmentSummaryInfoRight p {
+    font-size: 25px;
+}
+
+.enrollmentSummaryPrice,
+.enrollmentSummaryPricingTitle,
+.enrollmentSummaryBaseLine {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.enrollmentSummaryPricingTitle p {
+    font-size: 20px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.enrollmentSummaryPrice p {
+    font-size: 27px;
+    margin-top: 7px;
+    text-align: center;
+}
+
+.enrollmentSummaryBaseLine p {
+    font-family: Poppins;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 12px;
+    text-align: center;
+    width: 100%;
+}
+
+.enrollmentSummaryButtons {
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    width: 100%;
+    margin-top: 60px;
+}
+
+.enrollmentSummaryButtons button {
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    background-color: #041d32;
+    padding: 5px 30px;
+    height: fit-content;
+    border-radius: 40px;
+    border: 2px solid var(--secondColor);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.enrollmentSummaryBase {
+    display: flex;
+    height: fit-content;
+    justify-content: space-between;
+    width: 100%;
+    align-items: end;
+}
+
+.enrollmentSummaryTotalMain {
+    height: fit-content;
+    width: 60%;
+    align-items: start;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============ Tablet (1024px) ============ */
+
+@media (max-width: 1024px) {
+    .enrollmentSummaryMain {
+        min-height: auto;
+        margin: 40px 0;
+        padding: 0 30px;
+    }
+
+    .enrollmentSummaryTitle h1 {
+        font-size: 30px;
+    }
+
+    .enrollmentSummaryDesc p {
+        font-size: 17px;
+    }
+
+    .enrollmentSummaryDate {
+        margin-top: 35px;
+        gap: 10px;
+    }
+
+    .enrollmentSummaryDate p {
+        font-size: 15px;
+    }
+
+    .enrollmentSummaryInfoRight p {
+        font-size: 20px;
+        text-align: left;
+    }
+
+    .enrollmentSummaryInfo2 h2 {
+        font-size: 18px;
+    }
+
+    .enrollmentSummaryBonusIcon {
+        right: -25px;
+    }
+
+    .enrollmentSummaryBonusIcon img {
+        width: 50px !important;
+    }
+
+    .enrollmentSummaryBonusIcon p {
+        font-size: 14px !important;
+    }
+
+    .enrollmentSummaryBase {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .enrollmentSummaryTotalMain {
+        width: 100%;
+        align-items: center;
+    }
+
+    .enrollmentSummaryPricingTitle p {
+        margin-top: 35px;
+        font-size: 22px;
+    }
+
+    .enrollmentSummaryPrice p {
+        font-size: 25px;
+    }
+
+    .enrollmentSummaryButtons {
+        margin-top: 30px;
+        gap: 20px;
+    }
+
+    .enrollmentSummaryButtons button {
+        font-size: 18px;
+        padding: 8px 25px;
+    }
+}
+
+/* ============ Small Tablet / Large Phone (768px) ============ */
+
+@media (max-width: 768px) {
+    .enrollmentSummaryMain {
+        margin: 30px 0;
+        padding: 0 16px;
+        min-height: auto;
+        overflow-x: clip;
+        max-width: 100%;
+    }
+
+    .enrollmentSummaryTitle h1 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .enrollmentSummaryDesc p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .enrollmentSummaryDate {
+        margin-top: 25px;
+        flex-direction: column;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .enrollmentSummaryDate p {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .enrollmentSummaryInfo {
+        padding: 12px 14px;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .enrollmentSummaryInfo img {
+        width: 30px;
+        height: 34px;
+    }
+
+    .enrollmentSummaryInfoRight p {
+        font-size: 15px;
+        line-height: 1.4;
+        text-align: left;
+    }
+
+    .enrollmentSummaryInfo2 h1 {
+        font-size: 30px;
+    }
+
+    .enrollmentSummaryInfo2 h2 {
+        font-size: 16px;
+    }
+
+    .enrollmentSummaryInfo2 p {
+        font-size: 12px !important;
+    }
+
+    .enrollmentSummaryBonusIcon {
+        right: -20px;
+    }
+
+    .enrollmentSummaryBonusIcon img {
+        width: 40px !important;
+    }
+
+    .enrollmentSummaryBonusIcon p {
+        font-size: 12px !important;
+    }
+
+    .enrollmentSummaryBase {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .enrollmentSummaryTotalMain {
+        width: 100%;
+        align-items: center;
+    }
+
+    .enrollmentSummaryPricingTitle p {
+        font-size: 20px;
+        margin-top: 25px;
+    }
+
+    .enrollmentSummaryPrice p {
+        font-size: 22px;
+    }
+
+    .enrollmentSummaryBaseLine p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .enrollmentSummaryButtons {
+        margin-top: 25px;
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .enrollmentSummaryButtons button {
+        font-size: 16px;
+        padding: 7px 20px;
+    }
+}
+
+/* ============ Mobile (480px) ============ */
+
+@media (max-width: 480px) {
+    .enrollmentSummaryMain {
+        margin: 20px 0;
+        padding: 0 12px;
+    }
+
+    .enrollmentSummaryTitle h1 {
+        font-size: 21px;
+    }
+
+    .enrollmentSummaryDesc p {
+        font-size: 13px;
+    }
+
+    .enrollmentSummaryDate {
+        margin-top: 20px;
+    }
+
+    .enrollmentSummaryDate p {
+        font-size: 13px;
+    }
+
+    .enrollmentSummaryInfo {
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    .enrollmentSummaryInfo img {
+        width: 28px;
+        height: 32px;
+    }
+
+    .enrollmentSummaryInfoRight p {
+        font-size: 13px;
+        text-align: left;
+    }
+
+    .enrollmentSummaryInfo2 h1 {
+        font-size: 26px;
+    }
+
+    .enrollmentSummaryInfo2 h2 {
+        font-size: 14px;
+    }
+
+    .enrollmentSummaryInfo2 p {
+        font-size: 11px !important;
+        line-height: 1.4;
+    }
+
+    .enrollmentSummaryBonusIcon {
+        right: -15px;
+    }
+
+    .enrollmentSummaryBonusIcon img {
+        width: 32px !important;
+    }
+
+    .enrollmentSummaryBonusIcon p {
+        font-size: 10px !important;
+    }
+
+    .enrollmentSummaryPricingTitle p {
+        font-size: 18px;
+        margin-top: 20px;
+    }
+
+    .enrollmentSummaryPrice p {
+        font-size: 20px;
+    }
+
+    .enrollmentSummaryBaseLine p {
+        font-size: 10px;
+    }
+
+    .enrollmentSummaryButtons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .enrollmentSummaryButtons button {
+        width: 100%;
+        max-width: 280px;
+        font-size: 15px;
+        padding: 8px 14px;
+    }
+}
+
+/* ============ Small Mobile (360px) ============ */
+
+@media (max-width: 360px) {
+    .enrollmentSummaryMain {
+        padding: 0 10px;
+    }
+
+    .enrollmentSummaryTitle h1 {
+        font-size: 18px;
+    }
+
+    .enrollmentSummaryDesc p {
+        font-size: 12px;
+    }
+
+    .enrollmentSummaryDate p {
+        font-size: 12px;
+    }
+
+    .enrollmentSummaryInfoRight p {
+        font-size: 12px;
+    }
+
+    .enrollmentSummaryInfo2 h2 {
+        font-size: 13px;
+    }
+
+    .enrollmentSummaryInfo2 p {
+        font-size: 10px !important;
+    }
+
+    .enrollmentSummaryBonusIcon img {
+        width: 28px !important;
+    }
+
+    .enrollmentSummaryBonusIcon p {
+        font-size: 9px !important;
+    }
+
+    .enrollmentSummaryButtons button {
+        font-size: 14px;
+    }
+}

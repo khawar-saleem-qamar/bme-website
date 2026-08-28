@@ -1,0 +1,248 @@
+.deviceLibraryDetailedMain {
+    width: 96%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+}
+.courseDetailsDesignA{
+    width: 98%;
+    margin-left: auto;
+    margin-right: auto;
+}
+.deviceLibraryDetailed {
+    width: 100%;
+    max-width: 1370px;
+   
+}
+
+.deviceLibraryDetailedHeading p {
+    font-family: Shrikhand;
+    font-size: 30px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 35px;
+    letter-spacing: 0.08em;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--heading);
+}
+
+.deviceLibraryDetailedHeading p span {
+    color: var(--secondColor);
+}
+
+.deviceLibraryDetailedDesc {
+    width: 100%;
+}
+
+.deviceLibraryDetailedDesc p {
+font-family: Poppins;
+font-size: 21px;
+font-weight: 500;
+line-height: 36.96px;
+text-align: justified;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+    color: white;
+    margin: 0;
+}
+
+.deviceLibraryDetailedImg {
+    display: flex;
+    justify-content: space-between;
+    margin: 45px 0;
+}
+
+.deviceLibraryDetailedUl {
+    width: fit-content;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+}
+
+.deviceLibraryDetailedUl ul li {
+    margin-bottom: 20px;
+    font-family: Poppins;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.51px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+}
+
+.deviceLibraryDetailedUl ul li::marker{
+    color: var(--secondColor);
+    font-size: 30px;
+}
+
+.deviceLibraryDetailedImages {
+    height: 225px;
+    gap: 40px;
+    display: flex;
+
+}
+
+.deviceLibraryDetailedImages img{
+    object-fit: contain;
+}
+
+.courseDetailsCenterImages{
+    height: 330px;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px 0;
+}
+.courseDetailsCenterImages img{
+    height: 100%;
+    object-fit: fill;
+    width: 48%;
+}
+
+
+@media (max-width:1024px){
+    .deviceLibraryDetailedHeading p {
+        font-size: 26px;
+    }
+    .deviceLibraryDetailedDesc p {
+        font-size: 20px;
+    }
+    .deviceLibraryDetailedUl ul li {
+        margin-bottom: 10px;
+        font-size: 20px;
+    }
+    .deviceLibraryDetailedUl ul li::marker {
+        font-size: 26px;
+    }
+ 
+}
+@media (max-width:992px){
+  
+    .deviceLibraryDetailedImg {
+        flex-direction: column;
+        margin: 30px 0;
+    }
+    .deviceLibraryDetailedImages {
+        height: 180px;
+        gap: 0px !important;
+        display: flex;
+        justify-content: center;
+        
+    }
+    .deviceLibraryDetailedImages img{
+        width:255px;
+    }
+    
+}
+
+@media (max-width:768px){
+    .deviceLibraryDetailedMain,
+    .courseDetailsDesignA,
+    .deviceLibraryDetailed {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: clip;
+        padding: 0 10px;
+    }
+
+    .deviceLibraryDetailedHeading p {
+        font-size: 22px;
+        line-height: 1.25;
+        letter-spacing: 0.04em;
+        word-break: break-word;
+    }
+    .deviceLibraryDetailedDesc p {
+        font-size:16px;
+        line-height: 1.55;
+        margin-top: 15px;
+        text-align: left;
+    }
+    .deviceLibraryDetailedUl {
+        width: 100%;
+        padding-left: 4px;
+        box-sizing: border-box;
+    }
+    .deviceLibraryDetailedUl ul {
+        padding-left: 1.2em;
+        margin: 0;
+    }
+    .deviceLibraryDetailedUl ul li {
+        margin-bottom: 10px;
+        font-size: 15px;
+        line-height: 1.45;
+        word-break: break-word;
+    }
+    .deviceLibraryDetailedUl ul li::marker {
+        font-size: 20px;
+    }
+    .deviceLibraryDetailedImg {
+        flex-direction: column;
+        gap: 16px;
+        margin: 24px 0;
+        width: 100%;
+    }
+    .courseDetailsCenterImages {
+        height: auto;
+        margin: 20px 0;
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+    }
+    .courseDetailsCenterImages img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+    .deviceLibraryDetailedImages {
+        height: auto;
+        width: 100%;
+        max-width: 100%;
+        gap: 12px !important;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        box-sizing: border-box;
+    }
+    .deviceLibraryDetailedImages img{
+        width: calc(50% - 8px);
+        max-width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+}
+@media (max-width:590px){
+    .deviceLibraryDetailedHeading p {
+        font-size: 20px;
+    }
+    .deviceLibraryDetailedDesc p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    .deviceLibraryDetailedUl ul li {
+        font-size: 14px;
+    }
+}
+@media (max-width:480px){
+    .deviceLibraryDetailedMain,
+    .courseDetailsDesignA,
+    .deviceLibraryDetailed {
+        padding: 0 8px;
+    }
+    .deviceLibraryDetailedImages {
+        gap: 10px !important;
+    }
+    .deviceLibraryDetailedImages img{
+        width: 100%;
+    }
+    .deviceLibraryDetailedHeading p {
+        font-size: 18px;
+        letter-spacing: 0.02em;
+    }
+}

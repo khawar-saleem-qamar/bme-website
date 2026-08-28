@@ -1,0 +1,5 @@
+node_modules/
+*.local
+*firebase-adminsdk*.json
+# Keep .env out of git via repo-root .gitignore; allow Firebase package to include it
+# so dotenv can load STRIPE_* at runtime (functions.config is unreliable on FF v7).

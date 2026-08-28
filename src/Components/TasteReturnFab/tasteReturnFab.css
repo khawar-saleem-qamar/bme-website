@@ -1,0 +1,33 @@
+.taste-return-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 22px;
+  z-index: 9000;
+  appearance: none;
+  border: 2px solid #ff7a00;
+  background: #031a2c;
+  color: #fff;
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.taste-return-fab:hover {
+  background: #05233c;
+}
+
+@media (max-width: 768px) {
+  .taste-return-fab {
+    left: 12px;
+    right: auto;
+    bottom: 18px;
+    z-index: 12000;
+    font-size: 0.78rem;
+    padding: 9px 12px;
+    max-width: calc(100vw - 96px);
+  }
+}

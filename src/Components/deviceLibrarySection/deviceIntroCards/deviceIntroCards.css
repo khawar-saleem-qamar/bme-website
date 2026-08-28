@@ -1,0 +1,364 @@
+.deviceIntroCardsMain {
+    width: 96%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+.deviceImgSliderChnaged .courseDetailsSliderMain{
+    height: auto;
+}
+.deviceImgSliderChnaged #slider{
+    height: 30vw;
+    max-height: 400px;
+}
+.courseDetailsSliderMain .slide img{
+}
+.deviceIntroCards {
+    width: 100%;
+    max-width: 1266px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 2rem;
+}
+
+.deviceIntroPointsCards {
+    width: 22%;
+    height: 250px;
+    border: 3px solid white;
+    border-radius: 22px;
+    background-color: var(--cardsBg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0px 0px 4px 6px rgba(68, 96, 255, 1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-bottom: 62px;
+    cursor: pointer;
+    position: relative;
+}
+
+.checkMark{
+    position: absolute;
+    right: 15px;
+    top: 15px;
+}
+/* .deviceIntroPointsCards:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 4px 15px rgba(68, 96, 255, 1);
+} */
+/* .specialCard {
+    margin-top: 42px;
+} */
+
+
+.deviceIntroCardNumb {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    height: 55px;
+    margin: 0;
+    align-items: center;
+    margin-top: 14px;
+}
+
+.deviceIntroCardNumb p {
+    font-family: Julee;
+    font-size: 60px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--secondColor);
+    margin: 0;
+    
+}
+.deviceIntroCardIcon{
+    margin-top: 21px;
+    width: 117px;
+    height: 80px;
+}
+.deviceIntroCardIcon img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.deviceIntroCardDesc{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    height: fit-content;
+    margin: 0;
+    margin-top: 8px;
+}
+.deviceIntroCardDesc p {
+    font-family: Shrikhand;
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: 4px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin: 0;
+}
+
+
+
+@media (max-width:1200px){
+    .deviceIntroCardNumb p {
+        font-size: 50px;
+    }
+    .deviceIntroCardIcon {
+        margin-top: 20px;
+        width: 70px;
+        height: 74px;
+    }
+    .deviceIntroCardDesc p {
+        font-size: 22px;
+    }
+}
+
+@media (max-width:1024px){
+    .deviceIntroCards {
+        width: 100%;
+        max-width: 1266px;
+        flex-wrap: wrap ;
+        justify-content: space-around;
+        margin-top: 1rem;
+        gap: 20px;
+    }
+    .deviceIntroPointsCards {
+        width: 274px;
+        height: 250px;
+        margin-bottom: 22px;
+    }
+}
+@media (max-width:910px){
+    .deviceIntroCards {
+        justify-content: center;
+        gap: 18px;
+    }
+    .deviceIntroPointsCards {
+        width: calc((100% - 18px) / 2);
+        max-width: 320px;
+        min-width: 250px;
+        margin-bottom: 18px;
+    }
+}
+@media (max-width: 768px) {
+  .deviceIntroCardsMain {
+    width: 100%;
+    margin-top: 1.25rem;
+    padding: 0 8px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    clear: both;
+  }
+
+  /* Clear spacing around slider — bigger image, no section collision */
+  .deviceImgSliderChnaged {
+    width: 100%;
+    max-width: 100%;
+    margin: 20px 0 28px;
+    padding: 0 4px;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+    clear: both;
+    overflow: visible;
+  }
+
+  .deviceImgSliderChnaged .courseDetailsSliderMain {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 4px;
+  }
+
+  .deviceImgSliderChnaged .courseDetailsSliderA {
+    gap: 6px;
+    align-items: center;
+  }
+
+  .deviceImgSliderChnaged .courseDetailsSliderAComp {
+    max-width: calc(100% - 64px);
+  }
+
+  .deviceImgSliderChnaged .courseSliderArrow {
+    width: 28px;
+    min-width: 28px;
+  }
+
+  .deviceImgSliderChnaged .courseSliderArrow img,
+  .deviceImgSliderChnaged .courseSliderArrow .skipopen {
+    width: 16px !important;
+    max-width: 16px;
+    max-height: 28px !important;
+  }
+
+  .deviceImgSliderChnaged #slider {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto;
+    width: 100% !important;
+    overflow: visible;
+  }
+
+  .deviceImgSliderChnaged .slide,
+  .deviceImgSliderChnaged .slide.active {
+    position: relative;
+    height: auto;
+  }
+
+  .deviceImgSliderChnaged .slide .image-container {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .deviceImgSliderChnaged .slide .low-quality-image {
+    object-fit: fill !important;
+    width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+    background: transparent;
+  }
+
+  .deviceImgSliderChnaged .slide .high-quality-image {
+    position: absolute !important;
+    inset: 0;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: fill !important;
+    background: transparent;
+  }
+
+  .deviceImgSliderChnaged .slide .high-quality-image.loaded {
+    position: relative !important;
+    inset: auto;
+    height: auto !important;
+  }
+
+  .deviceImgSliderChnaged
+    .slide
+    .image-container:has(.high-quality-image.loaded)
+    .low-quality-image,
+  .deviceImgSliderChnaged
+    .slide
+    .image-container:has(.blur-up-image--intro-slide-main.is-loaded)
+    .low-quality-image {
+    display: none !important;
+  }
+
+  .deviceImgSliderChnaged .slide .image-container .blur-up-image--intro-slide-main {
+    position: relative !important;
+    inset: auto;
+    min-height: 160px;
+    height: auto;
+  }
+
+  .deviceImgSliderChnaged
+    .slide
+    .image-container
+    .blur-up-image--intro-slide-main
+    .blur-up-image__img {
+    position: relative !important;
+    height: auto !important;
+  }
+
+  .deviceIntroCards {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 10px;
+    margin-top: 0.5rem;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1;
+  }
+
+  .deviceIntroPointsCards {
+    width: calc(50% - 10px);
+    min-width: 0;
+    max-width: 240px;
+    height: auto;
+    min-height: 200px;
+    margin-bottom: 12px;
+    box-sizing: border-box;
+  }
+
+  .deviceIntroCardNumb p {
+    font-size: 36px;
+  }
+
+  .deviceIntroCardIcon {
+    margin-top: 6px;
+    width: 52px;
+    height: 60px;
+  }
+
+  .deviceIntroCardDesc p {
+    font-size: 15px;
+    line-height: 1.3;
+    padding: 0 8px;
+    letter-spacing: 0;
+  }
+
+  .deviceIntroCardsMain .courseIntroAboutStartButton {
+    margin: 20px 0 28px;
+    position: relative;
+    z-index: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .deviceImgSliderChnaged {
+    margin: 20px 0 24px;
+  }
+
+  .deviceImgSliderChnaged #slider {
+    min-height: 0 !important;
+    max-height: none !important;
+  }
+
+  .deviceImgSliderChnaged .courseDetailsSliderAComp {
+    max-width: calc(100% - 56px);
+  }
+
+  .deviceImgSliderChnaged .courseSliderArrow {
+    width: 24px;
+    min-width: 24px;
+  }
+
+  .deviceImgSliderChnaged .courseSliderArrow img,
+  .deviceImgSliderChnaged .courseSliderArrow .skipopen {
+    width: 14px !important;
+    max-width: 14px;
+    max-height: 24px !important;
+  }
+
+  /* Keep two-column intro cards on small phones */
+  .deviceIntroPointsCards {
+    width: calc(50% - 8px);
+    max-width: 170px;
+    min-height: 180px;
+    height: auto;
+  }
+
+  .deviceIntroCardNumb p {
+    font-size: 28px;
+  }
+
+  .deviceIntroCardDesc p {
+    font-size: 13px;
+  }
+}

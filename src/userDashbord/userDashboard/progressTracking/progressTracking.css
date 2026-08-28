@@ -1,0 +1,180 @@
+.progressTrackingBox {
+    width: auto;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: #001221;
+    box-shadow: 0px 0px 4px 2px #4460FFFC;
+    margin-top: 15px;
+}
+
+.progressTrackingBoxHeading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progressTrackingBoxHeadingLeft p {
+    font-family: Shrikhand;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 24px;
+    line-height: 31.51px;
+    letter-spacing: -2%;
+    text-align: center;
+    color: white;
+}
+
+.progressTrackingBoxHeadingRight {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.progressTrackingBoxHeadingRight p {
+    font-family: Poppins;
+    font-weight: 700;
+    font-size: 14.72px;
+    line-height: 22.09px;
+    letter-spacing: 0.18px;
+    color: white;
+}
+
+.progressTrackingBoxHeadingRight select {
+    background-color: #00AEED;
+    color: white;
+    border-radius: 9px;
+    border: 0.88px solid #7CD3DB4D;
+    padding: 7px;
+}
+
+
+.MuiBarElement-root {
+    border-radius: 3px !important;
+}
+
+.barcartLegend {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    align-items: center;
+}
+
+.colorBoxLegend {
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    background-color: #0CC0DF;
+}
+.colorBoxLegendOrange{
+    background-color: var(--secondColor);
+}
+
+.barcartLegend p {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 22.4px;
+    letter-spacing: 0.18px;
+    color: white;
+    margin: 0;
+}
+
+@media (max-width:600px) {
+    .progressTrackingBox{
+        padding: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .progressTrackingBox {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding: 16px;
+    }
+
+    .progressTrackingBoxHeading {
+        flex-direction: column;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .progressTrackingBoxHeadingLeft,
+    .progressTrackingBoxHeadingRight {
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .progressTrackingBoxHeadingRight {
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: flex-start;
+    }
+
+    .progressTrackingBoxHeadingLeft p {
+        text-align: left;
+        font-size: 20px;
+        line-height: 1.25;
+    }
+
+    .barcartLegend {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .css-172kpif-MuiResponsiveChart-container {
+        height: 260px !important;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .progressTrackingBox {
+        padding: 12px;
+        margin-top: 10px;
+    }
+
+    .progressTrackingBoxHeading {
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .progressTrackingBoxHeadingLeft p {
+        font-size: 18px;
+        line-height: 24px;
+        text-align: left;
+    }
+
+    .progressTrackingBoxHeadingRight {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: flex-start;
+    }
+
+    .progressTrackingBoxHeadingRight p {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .progressTrackingBoxHeadingRight select {
+        padding: 5px;
+        font-size: 11px;
+    }
+
+    .barcartLegend {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .barcartLegend p {
+        font-size: 12px;
+        line-height: 18px;
+    }
+}

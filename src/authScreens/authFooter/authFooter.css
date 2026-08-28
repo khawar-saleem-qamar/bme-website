@@ -1,0 +1,93 @@
+.authFooterMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.authFooter{
+    width: 100%;
+    max-width: 1300px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.authFooterLinks{
+    display: flex;
+    gap: 20px;
+    font-family: Plus Jakarta Sans;
+font-weight: 600;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0px;
+color: white;
+justify-content: center;
+}
+.authFooterLinks p{
+    margin: 0;
+}
+.authFooterCopy{
+    display: flex;
+    justify-content: center;
+}
+.authFooterCopy p{
+    font-family: Plus Jakarta Sans;
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0px;
+color: white;
+text-align: center;
+}
+
+@media (max-width:1100px){
+    .authFooterLinks {
+        padding-top: 20px;
+        width: 100%;
+    }
+    .authFooterCopy {
+        width: 100%;
+        display: flex
+    ;
+        justify-content: center;
+        margin-top: 25px;
+    }
+}
+/* ========== Mobile-only overrides (append) ========== */
+@media (max-width: 768px) {
+  .authFooterMain {
+    margin-top: 24px;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+  .authFooter {
+    align-items: center;
+  }
+  .authFooterLinks {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 16px;
+    width: 100%;
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .authFooterCopy p {
+    font-size: 13px;
+    line-height: 1.4;
+    padding: 0 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .authFooterLinks {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+  }
+  .authFooterCopy {
+    margin-top: 16px;
+  }
+  .authFooterCopy p {
+    font-size: 12px;
+  }
+}

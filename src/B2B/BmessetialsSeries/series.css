@@ -1,0 +1,1473 @@
+/* Scrollbar only when content overflows - not when content is less */
+html.bmessentials-series-page {
+  overflow-y: auto;
+}
+
+/* PDF tab: allow vertical page scroll so content fits; PDF area keeps horizontal scroll */
+html.bmessentials-pdf-tab {
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-height: 100%;
+}
+html.bmessentials-pdf-tab body {
+  overflow-x: visible;
+  overflow-y: visible;
+  min-height: 100%;
+}
+
+.the_bm_essentials_text {
+  font-size: calc(40px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  font-family: shrikhand;
+  line-height: calc(45px * var(--scale, 1));
+  color: white;
+  max-width: 100%;
+  text-align: center;
+}
+.the_bm_essentials_text span {
+  color: #ff7505;
+}
+.bmessential_para {
+  font-family: var(--popins);
+  color: white;
+  font-size: calc(14px * var(--scale, 1));
+  line-height: calc(18px * var(--scale, 1));
+  font-weight: 600;
+  font-style: italic;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 0 calc(15px * var(--scale, 1));
+}
+.biomedical_text_train {
+  font-size: calc(18px * var(--scale, 1));
+  line-height: calc(20px * var(--scale, 1));
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.the_bm_essentials_text_trianed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(20px * var(--scale, 1));
+  padding-top: calc(30px * var(--scale, 1));
+}
+
+.bmessential_buttons_text {
+  display: flex;
+  align-items: center;
+  gap: calc(15px * var(--scale, 1));
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex-wrap: nowrap;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  align-self: stretch;
+  padding-bottom: calc(8px * var(--scale, 1));
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  touch-action: pan-x pinch-zoom;
+  overscroll-behavior-x: contain;
+  cursor: grab;
+  user-select: none;
+}
+.bmessential_buttons_text:active,
+.bmessential_buttons_text.is-dragging {
+  cursor: grabbing;
+}
+.bmessential_buttons_text::-webkit-scrollbar {
+  display: none;
+}
+.bmessential_buttons_text_inner {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: inherit;
+  width: max-content;
+  min-width: max-content;
+  flex: 0 0 auto;
+}
+.bmessential_buttons_text button {
+  background-color: #041d32;
+  color: white;
+  padding: calc(5px * var(--scale, 1)) calc(20px * var(--scale, 1));
+  border-radius: calc(30px * var(--scale, 1));
+  border: calc(2px * var(--scale, 1)) solid white;
+  font-family: shrikhand;
+  font-size: calc(14px * var(--scale, 1));
+  line-height: calc(20px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  flex: 0 0 auto;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .bmessential_buttons_text button:hover {
+    /* transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05); */
+    box-shadow:
+      0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+        rgba(255, 117, 5, 0.3),
+      0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.2);
+    border-color: #ff7505;
+    color: #ff7505;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .bmessential_buttons_text button:not(.bmessential_filter_active):hover,
+  .bmessential_buttons_text button:not(.bmessential_filter_active):focus-visible {
+    border-color: white;
+    color: white;
+    box-shadow: none;
+  }
+}
+.bmessential_filter_active {
+  border-color: #ff7505 !important;
+  color: #ff7505 !important;
+  box-shadow: 0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.3);
+}
+.bmessential_loading {
+  color: white;
+  font-family: var(--popins);
+  font-size: calc(16px * var(--scale, 1));
+  padding: calc(20px * var(--scale, 1));
+}
+.bmessential_play_overlay_progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+  cursor: pointer;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.bmessential_play_overlay_progress .biomedical_open_img {
+  pointer-events: none;
+}
+
+.bmessential_seek_controls {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.bmessential_seek_button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: calc(58px * var(--scale, 1));
+  height: calc(58px * var(--scale, 1));
+  border-radius: 50%;
+  border: calc(2px * var(--scale, 1)) solid rgba(255, 255, 255, 0.85);
+  background: rgba(0, 18, 33, 0.75);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.bmessential_seek_button svg {
+  width: calc(34px * var(--scale, 1));
+  height: calc(34px * var(--scale, 1));
+}
+
+.bmessential_seek_button_back {
+  left: calc(22px * var(--scale, 1));
+}
+
+.bmessential_seek_button_forward {
+  right: calc(22px * var(--scale, 1));
+}
+
+.bmessential_seek_button:hover {
+  transform: translateY(-50%) scale(1.06);
+  background: rgba(1, 60, 103, 0.88);
+}
+
+.bmessential_video_loader_overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 18, 33, 0.55);
+  pointer-events: none;
+}
+
+.bmessential_video_spinner {
+  width: calc(52px * var(--scale, 1));
+  height: calc(52px * var(--scale, 1));
+  border: calc(4px * var(--scale, 1)) solid rgba(255, 255, 255, 0.25);
+  border-top-color: #ff7505;
+  border-radius: 50%;
+  animation: bmessential_video_spin 0.9s linear infinite;
+}
+
+@keyframes bmessential_video_spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.bmessential_why_does {
+  color: white;
+  font-family: var(--popins);
+  font-style: italic;
+  font-size: calc(13px * var(--scale, 1));
+  line-height: calc(18px * var(--scale, 1));
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: calc(300px * var(--scale, 1));
+}
+.bmessential_Why_does_box {
+  width: calc(300px * var(--scale, 1));
+  height: calc(180px * var(--scale, 1));
+  background-color: #05233c;
+  border: calc(2px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(10px * var(--scale, 1));
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+.bmessential_thumb_placeholder {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #05233c;
+  pointer-events: none;
+}
+.bmessential_Why_does_box img,
+.bmessential_Why_does_box .blur-up-image__img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 1px;
+  box-sizing: border-box;
+}
+.bmessential_thumb_placeholder_detailed,
+.bmessential_thumb_placeholder_progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #05233c;
+}
+.bmessential_no_data_message {
+  color: white;
+  font-family: var(--popins);
+  font-size: calc(16px * var(--scale, 1));
+  font-style: italic;
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  padding: calc(20px * var(--scale, 1));
+}
+.bmessential_colus_set {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: fit-content;
+  gap: calc(10px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bmessential_colus_set:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+}
+
+.bmessential_colus_set:hover .bmessential_Why_does_box {
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1))
+      rgba(255, 117, 5, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(255, 117, 5, 0.2);
+  border-color: #ff7505;
+  border-width: calc(3px * var(--scale, 1));
+}
+
+.bmessential_colus_set:hover .bmessential_why_does {
+  color: #ff7505;
+}
+
+/* Lock overlay (same condition as courseSectionCards / deviceLibraryCards: logged out or no subscription) */
+.bmessential_colus_set.locked-course {
+  opacity: 0.6;
+  cursor: not-allowed;
+  position: relative !important;
+}
+
+.bmessential_colus_set.locked-course .lock-overlay {
+  position: absolute;
+
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  z-index: 99999;
+  pointer-events: none;
+}
+
+.bmessential_colus_set.locked-course .lock-overlay svg,
+.bmessential_colus_set.locked-course .lock-overlay .lock-overlay-icon {
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px;
+  min-height: 36px;
+  flex-shrink: 0;
+  fill: #ff7505;
+}
+
+.bmessential_colus_set.locked-course:hover {
+  transform: none !important;
+}
+
+/* Keep card content behind the overlay when locked */
+.bmessential_colus_set.locked-course .bmessential_Why_does_box,
+.bmessential_colus_set.locked-course .bmessential_why_does {
+  position: relative;
+  z-index: 0;
+}
+
+.bmessential_colus_set.stack-choose-selected {
+  outline: 2px solid var(--secondColor);
+  border-color: var(--secondColor);
+}
+
+/* Saved in userDashboard (users.saved_bmessentials) — match activeCourses .active_bme_saved_bmee blue */
+.bmessential_colus_set.bmessential-saved-from-dashboard
+  .bmessential_Why_does_box {
+  border-color: #027fbd;
+}
+
+.bmessential_colus_set.bmessential-saved-from-dashboard:hover
+  .bmessential_Why_does_box {
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1))
+      rgba(2, 127, 189, 0.35),
+    0 0 calc(20px * var(--scale, 1)) rgba(2, 127, 189, 0.25);
+  border-color: #027fbd;
+  border-width: calc(3px * var(--scale, 1));
+}
+
+.bmessential_colus_set.bmessential-saved-from-dashboard:hover
+  .bmessential_why_does {
+  color: #027fbd;
+}
+
+.bmessential_colus_set_mainned {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(45px * var(--scale, 1));
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.bmessential_buttons_text_mainedd {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-top: calc(40px * var(--scale, 1));
+  gap: calc(30px * var(--scale, 1));
+  margin-bottom: calc(40px * var(--scale, 1));
+  padding: 0 calc(20px * var(--scale, 1));
+  box-sizing: border-box;
+  overflow-x: visible;
+  overflow-y: visible;
+  /* background-color: red; */
+}
+
+/* Shimmer effect */
+.bmessential_shimmer {
+  background: linear-gradient(
+    90deg,
+    #05233c 0%,
+    #0a3a5c 20%,
+    #05233c 40%,
+    #05233c 100%
+  );
+  background-size: 200% 100%;
+  animation: bmessential_shimmer_anim 1.5s ease-in-out infinite;
+  border-radius: calc(10px * var(--scale, 1));
+}
+@keyframes bmessential_shimmer_anim {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+.bmessential_shimmer_button {
+  width: calc(140px * var(--scale, 1));
+  height: calc(36px * var(--scale, 1));
+}
+.bmessential_shimmer_card {
+  width: calc(300px * var(--scale, 1));
+  height: calc(180px * var(--scale, 1));
+}
+.bmessential_shimmer_card_title {
+  width: calc(300px * var(--scale, 1));
+  height: calc(18px * var(--scale, 1));
+  margin-top: calc(10px * var(--scale, 1));
+}
+
+/* ============ SERIES DETAILED VIEW STYLES ============ */
+.biomedial_engineer_video {
+  width: calc(1000px * var(--scale, 1));
+  max-width: 100%;
+  height: calc(450px * var(--scale, 1));
+  background-color: #05233c;
+  border: calc(2px * var(--scale, 1)) solid white;
+  position: relative;
+  overflow: hidden;
+}
+.biomedial_engineer_video img,
+.biomedial_engineer_video .blur-up-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.biomedial_engineer_video .blur-up-image {
+  position: absolute;
+  inset: 0;
+}
+.bmessential_video_element {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: #05233c;
+}
+.biomdeial_video_absolute {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  /* background-color: red; */
+}
+.biomedical_open_img {
+  width: calc(140px * var(--scale, 1));
+  height: fit-content;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.biomedical_open_img:hover {
+  transform: scale(1.1);
+}
+.biomedical_open_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.biomdeial_new_logo {
+  position: absolute;
+  right: calc(10px * var(--scale, 1));
+  bottom: calc(10px * var(--scale, 1));
+  z-index: 2;
+}
+.biomdeial_new_logo_mained {
+  width: calc(40px * var(--scale, 1));
+  height: fit-content;
+}
+.biomdeial_new_logo_mained img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.biomedial_eng_text {
+  font-size: calc(29px * var(--scale, 1));
+  line-height: calc(30px * var(--scale, 1));
+}
+.biomedial_eng_text_biggg {
+  font-size: calc(45px * var(--scale, 1));
+  line-height: calc(40px * var(--scale, 1));
+}
+.biomedial_eng_text_biggg_module {
+  font-size: calc(24px * var(--scale, 1));
+  line-height: calc(20px * var(--scale, 1));
+  max-width: 100%;
+}
+.the_bm_essentials_text_film {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: calc(5px * var(--scale, 1));
+}
+.the_bm_essentials_text_film_Start {
+  background-color: #05233c;
+  width: fit-content;
+  height: fit-content;
+  border: calc(3px * var(--scale, 1)) solid white;
+  padding: calc(10px * var(--scale, 1)) calc(80px * var(--scale, 1))
+    calc(17px * var(--scale, 1)) calc(80px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.the_bm_essentials_text_film_Start:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+      rgba(255, 255, 255, 0.25),
+    0 0 calc(15px * var(--scale, 1)) rgba(255, 255, 255, 0.2);
+  /* border-color: white; */
+}
+.the_bm_essentials_text_film_Started {
+  display: flex;
+  align-items: center;
+}
+
+/* Active Tab Styles */
+.active_tab_option_bio {
+  border-color: #ff7505;
+  box-shadow: 0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.4);
+}
+.active_tab_option_bio .biomedial_eng_text_biggg span {
+  color: #ff7505;
+}
+.active_tab_option_bio .biomedial_eng_text_biggg_module {
+  color: #ff7505;
+}
+
+/* Module Tab Content */
+.module_tab_content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.start_modeule_button_clicked {
+  width: calc(1200px * var(--scale, 1));
+  max-width: 100%;
+  background-color: #05233c;
+  border-radius: calc(15px * var(--scale, 1));
+  border: calc(2px * var(--scale, 1)) solid #ff7505;
+  font-family: shrikhand;
+  color: white;
+  font-size: calc(20px * var(--scale, 1));
+  padding: calc(15px * var(--scale, 1));
+  height: fit-content;
+  max-height: 500px;
+  overflow-y: auto;
+  resize: none;
+  outline: none;
+}
+.start_modeule_button_clicked:focus {
+  box-shadow: 0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.3);
+}
+.start_modeule_button_clicked::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+  font-style: italic;
+}
+.start_modeule_skills_html {
+  overflow: auto;
+  font-family: shrikhand;
+  box-sizing: border-box;
+  color: white;
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(28px * var(--scale, 1));
+}
+.start_modeule_skills_html p {
+  margin: 0 0 calc(10px * var(--scale, 1)) 0;
+  color: white;
+  font-family: shrikhand;
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(28px * var(--scale, 1));
+}
+.start_modeule_skills_html p:last-child {
+  margin-bottom: 0;
+}
+/* Hide native video progress/controls - video only */
+.bmessential_video_element::-webkit-media-controls,
+.bmessential_video_element::-webkit-media-controls-enclosure,
+.bmessential_video_element::-webkit-media-controls-panel {
+  display: none !important;
+}
+.bmessential_video_element {
+  -webkit-appearance: none;
+  appearance: none;
+}
+.bmessential_video_element::-webkit-media-controls-timeline,
+.bmessential_video_element::-webkit-media-controls-current-time-display,
+.bmessential_video_element::-webkit-media-controls-time-remaining-display {
+  display: none !important;
+}
+.why_does_biomdeial_contaoner_box:fullscreen,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+}
+.why_does_biomdeial_contaoner_box:fullscreen .bmessential_video_element,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen
+  .bmessential_video_element {
+  object-fit: contain;
+}
+
+.why_does_biomdeial_contaoner_box:fullscreen .bmessential_seek_button,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen .bmessential_seek_button {
+  width: 58px;
+  height: 58px;
+  border-width: 2px;
+}
+
+.why_does_biomdeial_contaoner_box:fullscreen .bmessential_seek_button svg,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen
+  .bmessential_seek_button
+  svg {
+  width: 34px;
+  height: 34px;
+}
+
+.why_does_biomdeial_contaoner_box:fullscreen .bmessential_seek_button_back,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen
+  .bmessential_seek_button_back {
+  left: 24px;
+}
+
+.why_does_biomdeial_contaoner_box:fullscreen .bmessential_seek_button_forward,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen
+  .bmessential_seek_button_forward {
+  right: 24px;
+}
+
+.why_does_biomdeial_contaoner_box:fullscreen .bmessential_video_spinner,
+.why_does_biomdeial_contaoner_box:-webkit-full-screen
+  .bmessential_video_spinner {
+  width: 52px;
+  height: 52px;
+  border-width: 4px;
+}
+
+.big_imge_video_Set.bmessential_fullscreen_btn {
+  cursor: pointer;
+}
+
+.start_module_button_textss {
+  margin-top: calc(20px * var(--scale, 1));
+}
+.start_module_button_textss button {
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  font-family: shrikhand;
+  font-size: calc(26px * var(--scale, 1));
+  background-color: #05233c;
+  color: white;
+  padding: calc(5px * var(--scale, 1)) calc(25px * var(--scale, 1));
+  border-radius: calc(30px * var(--scale, 1));
+  margin-bottom: calc(40px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.start_module_button_textss button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow: 0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+    rgba(255, 117, 5, 0.4);
+  /* background-color: #ff7505;
+  color: #05233c; */
+}
+
+.series_detailed_container {
+  width: 100%;
+}
+
+/* ============ PDF TAB SECTION (bmessential_module type === 'pdf') ============ */
+.bmessentials_pdf_container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* min-height: calc(93vh * var(--scale, 1)); */
+  gap: calc(20px * var(--scale, 1));
+  margin-bottom: calc(10px * var(--scale, 1));
+  padding: calc(20px * var(--scale, 1)) 0;
+  box-sizing: border-box;
+}
+.bmessential_pdf_section {
+  width: calc(1200px * var(--scale, 1));
+  max-width: 100%;
+  height: calc(550px * var(--scale, 1));
+  background-color: #041d32;
+  border: calc(2px * var(--scale, 1)) solid white;
+  border-radius: calc(15px * var(--scale, 1));
+  overflow: hidden;
+  position: relative;
+}
+.bmessential_pdf_section_scroll {
+  width: calc(1400px * var(--scale, 1));
+  max-width: 100%;
+  height: calc(700px * var(--scale, 1));
+  overflow-x: auto;
+  overflow-y: hidden;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+.bmessential_pdf_section_scroll::-webkit-scrollbar {
+  display: none;
+}
+.bmessential_pdf_iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  border: none;
+  display: flex;
+  flex-direction: row;
+  overflow: visible;
+}
+.bmessential_pdf_iframe .rpv-core-inner-pages {
+  justify-content: center;
+}
+.bmessential_pdf_iframe .rpv-core-viewer {
+  flex-direction: column;
+}
+.bmessential_pdf_iframe .rpv-core-inner-container {
+  overflow: auto;
+}
+.bmessential_pdf_iframe .rpv-core-toolbar,
+.bmessential_pdf_iframe .rpv-core-sidebar,
+.bmessential_pdf_iframe [data-testid="toolbar"],
+.bmessential_pdf_iframe .rpv-default-layout__toolbar,
+.bmessential_pdf_iframe .rpv-default-layout__sidebar {
+  display: none !important;
+}
+.bmessential_pdf_react_pdf {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: visible;
+  min-height: 100%;
+  height: 100%;
+}
+.bmessential_pdf_react_pdf_horizontal {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  width: max-content;
+  min-width: 100%;
+  min-height: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.bmessential_pdf_react_pdf_horizontal .react-pdf__Document {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  min-height: 100%;
+  height: 100%;
+  width: max-content;
+}
+.bmessential_pdf_page_wrap {
+  width: var(--pdf-page-width, 100%);
+  min-width: var(--pdf-page-width, 100%);
+  height: 100%;
+  min-height: 100%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.bmessential_pdf_react_pdf .react-pdf__Page {
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bmessential_pdf_react_pdf .react-pdf__Page__canvas {
+  max-width: 100% !important;
+  max-height: 100% !important;
+  width: auto !important;
+  height: auto !important;
+  object-fit: contain;
+  display: block;
+}
+.bmessential_pdf_react_pdf .react-pdf__Document {
+  display: flex;
+  justify-content: flex-start;
+}
+.bmessential_pdf_no_data {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-family: var(--popins);
+  font-size: calc(18px * var(--scale, 1));
+  margin: 0;
+  font-style: italic;
+}
+.bmessential_pdf_page_controls {
+  display: flex;
+  align-items: center;
+  gap: calc(15px * var(--scale, 1));
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.bmessential_pdf_page_btn {
+  background-color: #05233c;
+  color: white;
+  border: calc(2px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(30px * var(--scale, 1));
+  padding: calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1));
+  font-family: shrikhand;
+  font-size: calc(14px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.bmessential_pdf_page_btn:hover:not(:disabled) {
+  background-color: #ff7505;
+  box-shadow: 0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.3);
+}
+.bmessential_pdf_page_btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.bmessential_pdf_page_label {
+  color: white;
+  font-family: var(--popins);
+  font-size: calc(14px * var(--scale, 1));
+}
+.bmessentials_block_count {
+  width: calc(1100px * var(--scale, 1));
+  max-width: 100%;
+  background-color: #041d32;
+  padding: calc(1px * var(--scale, 1));
+  border-radius: calc(40px * var(--scale, 1));
+  display: flex;
+  align-items: center;
+  gap: calc(2px * var(--scale, 1));
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.bmessentials_block_count::-webkit-scrollbar {
+  display: none;
+}
+.bmesseentials_buttons_pdf_Count {
+  background-color: #016efd;
+  min-width: calc(128.5px * var(--scale, 1));
+  height: calc(42px * var(--scale, 1));
+  border-radius: calc(40px * var(--scale, 1));
+  flex-shrink: 0;
+}
+/* ============ PROGRESS VIEW STYLES ============ */
+.why_does_biomdeia_text {
+  font-family: var(--popins);
+  font-size: calc(32px * var(--scale, 1));
+  line-height: calc(32px * var(--scale, 1));
+  color: white;
+  font-weight: 600;
+  font-style: italic;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  max-width: 80%;
+  text-align: center;
+}
+.why_does_biomdeial_contaoner_box {
+  width: calc(1050px * var(--scale, 1));
+  max-width: 100%;
+  height: calc(500px * var(--scale, 1));
+  background-color: #05233c;
+  border: calc(2px * var(--scale, 1)) solid white;
+  position: relative;
+  overflow: hidden;
+}
+
+.why_does_biomdeial_contaoner_box .bmessential_video_element {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-color: #05233c;
+}
+.why_does_biomdeia_text_maineddd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(30px * var(--scale, 1));
+  height: 95vh;
+  padding-top: calc(20px * var(--scale, 1));
+}
+.why_your_Slide_containersss {
+  font-family: shrikhand;
+  color: white;
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(25px * var(--scale, 1));
+  background-color: #05233c;
+  text-align: center;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  padding: calc(10px * var(--scale, 1)) calc(30px * var(--scale, 1));
+  border-radius: calc(15px * var(--scale, 1));
+  border: calc(3px * var(--scale, 1)) solid #016efd;
+}
+.bio_mdeial_counter_space_between {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  bottom: calc(-5px * var(--scale, 1));
+  z-index: 10;
+}
+.bio_mdeial_counter_space_between_actions {
+  display: flex;
+  align-items: center;
+  gap: calc(12px * var(--scale, 1));
+}
+.bmessential_save_heart_btn {
+  background-color: #001221;
+  border: none;
+  box-shadow: 0px 0px 4px 2px #0090ff;
+  font-size: calc(24px * var(--scale, 1));
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: calc(8px * var(--scale, 1)) calc(14px * var(--scale, 1));
+  color: white;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+.bmessential_save_heart_btn:hover {
+  color: #0090ff;
+}
+.big_imge_video_Set {
+  width: calc(30px * var(--scale, 1));
+  height: fit-content;
+  cursor: pointer;
+}
+.big_imge_video_Set img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.bio_eng_progress_bar {
+  width: 55%;
+  height: calc(30px * var(--scale, 1));
+  background-color: #041d32;
+  border-radius: calc(20px * var(--scale, 1));
+  border: calc(2px * var(--scale, 1)) solid #ff7505;
+  font-family: shrikhand;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: calc(20px * var(--scale, 1));
+}
+.bio_eng_progress_bar_scrubbable {
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+.bio_eng_progress_bar span {
+  color: #ff7505;
+  pointer-events: none;
+}
+/* When progress fill crosses the span (center), use white so text stays visible */
+.bio_eng_progress_bar.bio_eng_progress_bar_filled span {
+  color: white;
+}
+
+/* Caption cues (when WebVTT / subtitleUrl is provided on the module) */
+.bmessential_video_element::cue {
+  background: rgba(0, 18, 33, 0.78);
+  color: #ffffff;
+  font-family: var(--popins);
+  font-size: 1rem;
+  line-height: 1.35;
+}
+.why_your_Slide_containersss_mained {
+  display: flex;
+  gap: calc(40px * var(--scale, 1));
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+.why_your_Slide_containersss_mained_clickable {
+  cursor: pointer;
+  padding-bottom: 20px;
+}
+.device-presentation {
+  margin-top: 50px;
+}
+.home_head_beamer {
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  font-style: none;
+  /* background-color: red; */
+}
+
+@media (max-width: 600px) {
+  .bmessential_buttons_text_mainedd {
+    margin-top: 0;
+    gap: 16px;
+    padding: 0 12px;
+    align-items: stretch;
+    overflow-x: visible;
+  }
+
+  .bmessential_buttons_text {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 4px 2px 10px;
+    gap: 8px;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pinch-zoom;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+  }
+
+  .bmessential_buttons_text::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bmessential_buttons_text_inner {
+    gap: 8px;
+  }
+
+  .bmessential_buttons_text button {
+    font-size: 14px;
+    line-height: 20px;
+    padding: 8px 14px;
+    touch-action: manipulation;
+    min-height: 44px;
+  }
+
+  /* series_detailed tab */
+  .the_bm_essentials_text_trianed {
+    gap: 14px;
+    padding: 16px 12px 0;
+  }
+
+  .biomedial_engineer_video {
+    width: 100%;
+    height: 220px;
+  }
+
+  .biomedial_eng_text {
+    max-width: 100%;
+    font-size: 24px;
+    line-height: 28px;
+  }
+
+  .the_bm_essentials_text_film_Started {
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .the_bm_essentials_text_film_Start {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 14px 12px;
+    box-sizing: border-box;
+  }
+
+  .the_bm_essentials_text_film {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .biomedial_eng_text_biggg {
+    font-size: 32px;
+    line-height: 34px;
+  }
+
+  .biomedial_eng_text_biggg_module {
+    font-size: 18px;
+    line-height: 22px;
+    max-width: 100%;
+    white-space: normal;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  .start_modeule_button_clicked {
+    width: 100%;
+    font-size: 16px;
+    line-height: 22px;
+    padding: 12px;
+    max-height: 360px;
+  }
+
+  .start_modeule_skills_html,
+  .start_modeule_skills_html p {
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .start_module_button_textss button {
+    font-size: 20px;
+    padding: 7px 20px;
+    border-width: 3px;
+    margin-bottom: 20px;
+  }
+
+  /* progress tab */
+  .why_does_biomdeia_text_maineddd {
+    height: auto;
+    min-height: 0;
+    gap: 16px;
+    padding: 16px 12px 20px;
+  }
+
+  .why_does_biomdeia_text {
+    max-width: 100%;
+    font-size: 22px;
+    line-height: 26px;
+  }
+
+  .why_does_biomdeial_contaoner_box {
+    width: 100%;
+    height: 230px;
+  }
+
+  .bmessential_seek_button {
+    width: 46px;
+    height: 46px;
+    border-width: 1.5px;
+  }
+
+  .bmessential_seek_button svg {
+    width: 26px;
+    height: 26px;
+  }
+
+  .bmessential_seek_button_back {
+    left: 12px;
+  }
+
+  .bmessential_seek_button_forward {
+    right: 12px;
+  }
+
+  .bmessential_video_spinner {
+    width: 40px;
+    height: 40px;
+    border-width: 3px;
+  }
+
+  .why_your_Slide_containersss_mained {
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+  }
+
+  .why_your_Slide_containersss {
+    width: 100%;
+    font-size: 17px;
+    line-height: 22px;
+    box-sizing: border-box;
+  }
+
+  .bio_eng_progress_bar {
+    width: 100%;
+    height: 34px;
+    font-size: 18px;
+  }
+
+  .bmessential_colus_set_mainned {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    align-items: start;
+    justify-items: center;
+  }
+
+  .bmessential_colus_set {
+    width: 100%;
+    max-width: 240px;
+    gap: 8px;
+  }
+
+  .bmessential_Why_does_box,
+  .bmessential_why_does,
+  .bmessential_shimmer_card,
+  .bmessential_shimmer_card_title {
+    width: 100%;
+  }
+
+  .bmessential_Why_does_box,
+  .bmessential_shimmer_card {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .bmessential_colus_set_mainned
+    > .bmessential_colus_set:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    max-width: 55%;
+  }
+}
+
+@media (max-width: 430px) {
+ 
+  .bmessential_colus_set_mainned {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .bmessential_colus_set,
+  .bmessential_colus_set_mainned
+    > .bmessential_colus_set:last-child:nth-child(odd) {
+    max-width: 100%;
+  }
+
+  .bmessential_Why_does_box,
+  .bmessential_shimmer_card {
+    aspect-ratio: 16 / 9;
+    min-height: 180px;
+  }
+
+  .bmessential_why_does {
+    font-size: 16px;
+    line-height: 22px;
+    white-space: normal;
+    text-overflow: initial;
+    overflow: visible;
+  }
+}
+
+html.bmessentials-series-page .bmessentials_pdf_scroll {
+  width: 100%;
+  height: 70vh;
+  overflow: auto;
+  background-color: #041d32;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  display: block;
+}
+html.bmessentials-series-page .bmessentials_pdf_scroll .react-pdf__Document {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+html.bmessentials-series-page .bmessentials_pdf_page_item {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 6px 0;
+}
+html.bmessentials-series-page .bmessentials_pdf_page_item .react-pdf__Page {
+  max-width: 100%;
+  background-color: #ffffff !important;
+}
+html.bmessentials-series-page .bmessentials_pdf_page_item .react-pdf__Page__canvas {
+  max-width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+html.bmessentials-series-page .bmessentials_pdf_inline_loading {
+  color: white;
+  font-family: var(--popins);
+  text-align: center;
+  padding: 40px 16px;
+}
+html.bmessentials-series-page .bmessentials_pdf_page_placeholder {
+  width: 100%;
+  min-height: 280px;
+  background: linear-gradient(
+    90deg,
+    #05233c 0%,
+    #0a3a5c 20%,
+    #05233c 40%,
+    #05233c 100%
+  );
+  background-size: 200% 100%;
+  animation: bmessential_shimmer_anim 1.5s ease-in-out infinite;
+}
+
+@media (max-width: 800px) {
+  html.bmessentials-pdf-tab .pdf-overlay {
+    display: none !important;
+  }
+
+  html.bmessentials-series-page {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+
+  html.bmessentials-series-page body {
+    overflow-x: visible;
+    overflow-y: visible;
+    max-width: 100%;
+  }
+
+  html.bmessentials-series-page .bmessentials_pdf_scroll {
+    height: 62vh;
+    height: 62dvh;
+  }
+
+  html.bmessentials-series-page .why_your_Slide_containersss_mained_clickable {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    min-height: 48px;
+  }
+}
+
+/* Mobile containment: prevent filter-row / card overflow past viewport.
+   Scoped to BMEssentials only — unscoped rules were freezing BMEssence
+   filter scroll on iOS Safari once series.css stayed loaded in the SPA. */
+@media (max-width: 768px) {
+  html.bmessentials-series-page {
+    max-width: 100%;
+    overflow-x: visible;
+  }
+
+  html.bmessentials-series-page body {
+    overflow-x: visible;
+    max-width: 100%;
+  }
+
+  html.bmessentials-series-page .navbarMain {
+    margin-bottom: calc(clamp(72px, 22vw, 100px) + 20px) !important;
+  }
+
+  html.bmessentials-series-page .homeHeadMain {
+    position: relative;
+    top: auto !important;
+    left: auto;
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+    height: fit-content !important;
+    min-height: 0;
+    max-height: none;
+    padding: 0 16px 4px;
+    margin: 0;
+    box-sizing: border-box;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  html.bmessentials-series-page .homeHeadMain .homeHead {
+    pointer-events: auto;
+  }
+
+  html.bmessentials-series-page .bmessential_buttons_text_mainedd {
+    margin-top: 0;
+    margin-bottom: 24px;
+    padding: 0 12px;
+    overflow-x: visible;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    align-items: stretch;
+  }
+
+  html.bmessentials-series-page .bmessential_buttons_text {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: auto !important;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pinch-zoom;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 4px 2px 10px;
+    gap: 8px;
+  }
+
+  html.bmessentials-series-page .bmessential_buttons_text::-webkit-scrollbar {
+    display: none;
+  }
+
+  html.bmessentials-series-page .bmessential_buttons_text_inner {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+    width: max-content;
+    min-width: max-content;
+  }
+
+  html.bmessentials-series-page .bmessential_buttons_text button {
+    touch-action: manipulation;
+    pointer-events: auto;
+    min-height: 44px;
+  }
+
+  html.bmessentials-series-page .bmessential_colus_set_mainned {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    padding: 0;
+  }
+
+  html.bmessentials-series-page .bmessential_colus_set {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  html.bmessentials-series-page .bmessential_Why_does_box,
+  html.bmessentials-series-page .bmessential_why_does,
+  html.bmessentials-series-page .bmessential_shimmer_card,
+  html.bmessentials-series-page .bmessential_shimmer_card_title {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+}

@@ -1,0 +1,267 @@
+.bme_cycles_page_root {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bme_cycles_page_root .preview_bme_expectaions {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(30.87px * var(--scale, 1));
+}
+
+.preview_bme_text_mainia {
+  display: flex;
+  flex-direction: column;
+  gap: calc(43.218px * var(--scale, 1));
+}
+.preview_bme_text_mainia_Set {
+  display: flex;
+  align-items: center;
+  gap: calc(43.218px * var(--scale, 1));
+}
+.learning_Stack_live {
+  /* background-color: red; */
+  padding: 0 calc(37.044px * var(--scale, 1));
+}
+.width_grip_three {
+  width: calc(620px * var(--scale, 1));
+}
+.button_fined_alot_jot button {
+  font-size: calc(25px * var(--scale, 1));
+}
+
+/* Hover effects for cards */
+.preview_bme_text_mained_life {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* .preview_bme_text_mained_life:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1)) rgba(219, 92, 0, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(219, 92, 0, 0.2);
+  border-color: var(--secondColor);
+} */
+
+.bme_yearly_img_mained_climb {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bme_yearly_img_mained_climb:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1)) rgba(219, 92, 0, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(219, 92, 0, 0.2);
+  border-color: var(--secondColor);
+}
+
+.preview_bme_button_sip button {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* .preview_bme_button_sip button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1)) rgba(219, 92, 0, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(219, 92, 0, 0.2);
+  border-color: var(--secondColor);
+} */
+
+.bme_yealry_button_text_clime button {
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* .bme_yealry_button_text_clime button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1)) rgba(219, 92, 0, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(219, 92, 0, 0.2);
+  border-color: var(--secondColor);
+} */
+.learning_Stack_live_mean_alot {
+  font-size: calc(30px * var(--scale, 1));
+  line-height: calc(40px * var(--scale, 1));
+  margin-bottom: calc(10px * var(--scale, 1));
+}
+.master_gin_flciker {
+  font-size: calc(24px * var(--scale, 1));
+  line-height: calc(28px * var(--scale, 1));
+}
+.upgrade_mania_dot_com button {
+  font-size: calc(27px * var(--scale, 1));
+}
+
+@media (max-width: 800px) {
+  .bme_cycles_page_root {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .bme_cycles_page_root .preview_bme_expectaions {
+    justify-content: flex-start;
+    padding: 16px 12px 20px;
+    box-sizing: border-box;
+    gap: 12px;
+  }
+
+  .preview_bme_text_mainia_Set,
+  .preview_bme_text_mained_classify,
+  .preview_bme_text_mainia,
+  .preview_bme_raza {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .preview_bme_text_mained_life,
+  .width_grip_three,
+  .kilo_knide {
+    width: 100% !important;
+    max-width: 640px;
+  }
+
+  .preview_bme_text_mained_life,
+  .bme_yearly_img_mained_climb {
+    border-width: 3px;
+    border-radius: 14px;
+    padding: 8px 10px 12px;
+    box-sizing: border-box;
+  }
+
+  .preview_bme_countss,
+  .bme_star_point_text {
+    font-size: 30px;
+    left: 8px;
+  }
+
+  .preview_bme_montly {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+
+  .learning_Stack_live_mean_alot,
+  .preview_bme_month {
+    font-size: 17px;
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+
+  .preview_bme_focused,
+  .master_gin_flciker {
+    font-size: 13px;
+    line-height: 1.35;
+    margin-top: 4px;
+  }
+
+  .button_fined_alot_jot button,
+  .upgrade_mania_dot_com button {
+    font-size: 14px;
+    border-width: 2px;
+    border-radius: 18px;
+    margin-top: 10px;
+    padding: 4px 14px;
+  }
+
+  .bme_yearly_img_mained {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+
+  .bme_yearly_img {
+    width: 24px;
+    flex: 0 0 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-height: 50px;
+    overflow: visible;
+  }
+
+  .bme_yearly_img img {
+    width: 24px;
+    max-width: 24px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .bme_yearly_assistance,
+  .bme_preview_iron,
+  .master_goon {
+    font-size: 16px;
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 500px) {
+  .bme_cycles_page_root .preview_bme_expectaions {
+    padding: 12px 10px 16px;
+    gap: 10px;
+  }
+
+  .preview_bme_text_mained_life,
+  .bme_yearly_img_mained_climb {
+    border-radius: 12px;
+    padding: 7px 8px 10px;
+  }
+
+  .preview_bme_countss,
+  .bme_star_point_text {
+    font-size: 24px;
+  }
+
+  .learning_Stack_live_mean_alot,
+  .preview_bme_month {
+    font-size: 15px;
+  }
+
+  .preview_bme_focused,
+  .master_gin_flciker {
+    font-size: 12px;
+  }
+
+  .button_fined_alot_jot button,
+  .upgrade_mania_dot_com button {
+    font-size: 13px;
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .bme_yearly_img {
+    width: 20px;
+    flex-basis: 20px;
+    max-height: 50px;
+  }
+
+  .bme_yearly_img img {
+    width: 20px;
+    max-width: 20px;
+  }
+
+  .bme_yearly_assistance,
+  .bme_preview_iron,
+  .master_goon {
+    font-size: 14px;
+  }
+}

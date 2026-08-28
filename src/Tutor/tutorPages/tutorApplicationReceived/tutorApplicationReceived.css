@@ -1,0 +1,242 @@
+.tutorApplicationReceivedMain {
+    min-height: 100vh;
+    width: 100%;
+    padding: 36px 24px 48px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+.tutorApplicationReceived {
+    width: 100%;
+    max-width: 1180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.tutorApplicationReceivedHeader {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.tutorApplicationReceivedTitle {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 26px;
+    color: #fff;
+    line-height: 1.25;
+}
+
+.tutorApplicationReceivedTitle span {
+    color: var(--secondColor);
+}
+
+.tutorApplicationReceivedSubtitle {
+    margin: 6px 0 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.95);
+    line-height: 1.45;
+}
+
+.tutorApplicationReceivedBadge {
+    margin-top: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tutorApplicationReceivedBadgeCheck {
+    width: 22px;
+    height: 22px;
+    border-radius: 2px;
+    background: #1aa05b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+.tutorApplicationReceivedBadgeText {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 24px;
+    color: #fff;
+    line-height: 1;
+}
+
+.tutorApplicationReceivedBadgeText span {
+    color: var(--secondColor);
+}
+
+.tutorApplicationReceivedSectionHeading {
+    margin: 16px 0 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 24px;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.tutorApplicationReceivedSectionHeading span {
+    color: var(--secondColor);
+    font-weight: 100 !important;
+    font-size: 20px;
+}
+
+.tutorApplicationReceivedStepsRow {
+    margin-top: 24px;
+    width: 100%;
+    display: flex;
+    gap: 22px;
+    justify-content: center;
+}
+
+.tutorApplicationReceivedStep {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px 20px;
+    background: #041d32;
+    border: 3px solid var(--secondColor);
+    border-radius: 18px;
+    box-sizing: border-box;
+    height: fit-content;
+    max-width: 300px;
+}
+
+.tutorApplicationReceivedStepLabel {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: italic;
+    font-size: 22px;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.tutorApplicationReceivedStepLabel span {
+    color: var(--secondColor);
+}
+
+.tutorApplicationReceivedStepHeading {
+    margin: 12px 0 14px;
+    font-family: Poppins, sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 15px;
+    color: #fff;
+    line-height: 1.35;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.tutorApplicationReceivedStepIcon {
+    font-size: 18px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.tutorApplicationReceivedStepHeadingDot {
+    color: var(--secondColor);
+    margin-left: -4px;
+}
+
+.tutorApplicationReceivedStepBody {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+}
+
+.tutorApplicationReceivedStepParagraph {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 13px;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.tutorApplicationReceivedFooter {
+    margin-top: 36px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.tutorApplicationReceivedSubmitWrap {
+    display: inline-flex;
+}
+
+.tutorApplicationReceivedSubmit {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    color: #fff;
+    background-color: #041d32;
+    border: 8px double var(--secondColor);
+    border-radius: 22px;
+    padding: 5px 32px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+
+@media (max-width: 992px) {
+    .tutorApplicationReceivedStepsRow {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tutorApplicationReceivedTitle {
+        font-size: 19px;
+    }
+
+    .tutorApplicationReceivedSubtitle {
+        font-size: 12px;
+    }
+
+    .tutorApplicationReceivedSectionHeading {
+        font-size: 18px;
+    }
+
+    .tutorApplicationReceivedStepLabel {
+        font-size: 19px;
+    }
+
+    .tutorApplicationReceivedStepHeading {
+        font-size: 14px;
+    }
+
+    .tutorApplicationReceivedStepParagraph {
+        font-size: 12px;
+    }
+
+    .tutorApplicationReceivedSubmit {
+        font-size: 14px;
+        padding: 9px 24px;
+    }
+}

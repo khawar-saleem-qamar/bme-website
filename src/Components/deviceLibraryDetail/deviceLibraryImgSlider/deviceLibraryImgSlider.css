@@ -1,0 +1,169 @@
+.deviceSliderMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.deviceSlider{
+    width: 100%;
+    max-width: 1370px;
+    height: 90vh;
+    max-height: 962px;
+    background-color: var(--cardsBg);
+    /* border: 3px solid rgba(255, 255, 255, 1); */
+    box-shadow: 0px 0px 4px 4px rgba(0, 144, 255, 1);
+    border-radius: 15px;
+}
+
+/* ............... Opened img container ............... */
+
+.deviceSliderImgOpened{
+    width: 100%;
+    height: 60%;
+}
+.deviceSliderImgOpened img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    overflow: scroll;
+    border-radius: 15px 15px 0 0;
+}
+
+/* ............ slider img boxes ............ */
+
+.deviceSliderSliderImages{
+    width: 100%;
+    height: 40%;
+    border-radius:  0 0 15px 15px;
+    border: 3px solid white;
+    border-top: none;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    overflow-x: scroll;
+    padding-left: 20px;
+
+}
+.sliderImgBox{
+    min-width: 417px;
+    height: 90%;
+    border-radius: 15px;
+    border: 3px solid white;
+    box-shadow: 0px 0px 4px 2px rgba(0, 144, 255, 1);
+    margin-right: 20px;
+
+}
+.sliderImgBox img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+    cursor: pointer;
+}
+.deviceSliderSliderImages::-webkit-scrollbar {
+    height: 0px;
+  }
+
+/* Mobile: full image detail view — no page overflow, usable thumbs */
+@media (max-width: 768px) {
+  .deviceSliderMain {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .deviceSlider {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: none;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+  }
+
+  .deviceSliderImgOpened {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    flex-shrink: 0;
+  }
+
+  .deviceSliderImgOpened img {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    object-fit: contain;
+    background: transparent;
+    display: block;
+  }
+
+  .deviceSliderSliderImages {
+    width: 100%;
+    height: auto;
+    min-height: 112px;
+    max-height: 140px;
+    padding: 10px 12px;
+    gap: 10px;
+    box-sizing: border-box;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  .sliderImgBox {
+    flex: 0 0 auto;
+    min-width: 0;
+    width: min(140px, 38vw);
+    height: 96px;
+    margin-right: 0;
+    border-width: 2px;
+    box-sizing: border-box;
+  }
+
+  .sliderImgBox img {
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 480px) {
+  .deviceSliderMain {
+    padding: 0 8px;
+  }
+
+  .deviceSlider {
+    border-radius: 12px;
+  }
+
+  .deviceSliderImgOpened {
+    min-height: 0;
+    max-height: none;
+  }
+
+  .deviceSliderImgOpened img {
+    max-height: none;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .deviceSliderSliderImages {
+    min-height: 96px;
+    max-height: 118px;
+    padding: 8px;
+    gap: 8px;
+    border-width: 2px;
+  }
+
+  .sliderImgBox {
+    width: min(110px, 42vw);
+    height: 78px;
+    border-radius: 10px;
+    border-width: 2px;
+  }
+
+  .sliderImgBox img {
+    border-radius: 8px;
+  }
+}

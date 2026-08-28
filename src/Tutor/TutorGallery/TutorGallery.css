@@ -1,0 +1,763 @@
+/* ============================================================
+   Tutor Gallery — themed to BMEssentia platform.
+   Palette: deep navy (#041d32) + --secondColor (orange) accents,
+   Shrikhand for display, Poppins for body.
+   ============================================================ */
+
+.tutorGalleryMain {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 24px 80px;
+    box-sizing: border-box;
+    background:
+        radial-gradient(1200px 600px at 10% -10%, rgba(219, 92, 0, 0.18), transparent 60%),
+        radial-gradient(900px 500px at 100% 0%, rgba(1, 110, 253, 0.14), transparent 60%),
+        linear-gradient(180deg, #041d32 0%, #03152b 60%, #020e1e 100%);
+    overflow: hidden;
+    font-family: Poppins, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #ffffff;
+}
+
+/* Soft animated background glow blobs */
+.tutorGalleryBgGlow {
+    position: absolute;
+    pointer-events: none;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.35;
+    z-index: 0;
+}
+
+.tutorGalleryBgGlow--one {
+    width: 420px;
+    height: 420px;
+    top: -120px;
+    left: -120px;
+    background: var(--secondColor, #db5c00);
+}
+
+.tutorGalleryBgGlow--two {
+    width: 480px;
+    height: 480px;
+    top: 30%;
+    right: -180px;
+    background: #016efd;
+    opacity: 0.22;
+}
+
+.tutorGalleryBgGlow--three {
+    width: 360px;
+    height: 360px;
+    bottom: -120px;
+    left: 30%;
+    background: #8a098a;
+    opacity: 0.22;
+}
+
+.tutorGallery {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+/* ---------------------------- HERO ---------------------------- */
+
+.tutorGalleryHero {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.tutorGalleryEyebrow {
+    display: inline-block;
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--secondColor, #db5c00);
+    padding: 6px 14px;
+    border: 1px solid rgba(219, 92, 0, 0.4);
+    border-radius: 999px;
+    background: rgba(219, 92, 0, 0.08);
+    margin-bottom: 22px;
+}
+
+.tutorGalleryTitle {
+    font-family: Shrikhand, serif;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.05;
+    color: #ffffff;
+    margin: 0 0 14px 0;
+    letter-spacing: 0.5px;
+}
+
+.tutorGalleryTitle span {
+    color: var(--secondColor, #db5c00);
+}
+
+.tutorGalleryDot {
+    color: var(--secondColor, #db5c00);
+}
+
+.tutorGallerySubtitle {
+    font-family: Poppins, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.78);
+    max-width: 720px;
+    margin: 0 auto 32px;
+    line-height: 1.5;
+}
+
+/* Stats strip */
+.tutorGalleryHeroStats {
+    display: inline-flex;
+    align-items: center;
+    gap: 28px;
+    padding: 18px 32px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    margin-bottom: 28px;
+}
+
+.tutorGalleryStat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+}
+
+.tutorGalleryStatNum {
+    font-family: Shrikhand, serif;
+    font-size: 36px;
+    color: var(--secondColor, #db5c00);
+    line-height: 1;
+}
+
+.tutorGalleryStatLabel {
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 6px;
+}
+
+.tutorGalleryStatDivider {
+    width: 1px;
+    height: 36px;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+/* Search */
+.tutorGallerySearch {
+    position: relative;
+    max-width: 600px;
+    margin: 0 auto 28px;
+}
+
+.tutorGallerySearch input {
+    width: 100%;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 14px 110px 14px 20px;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.tutorGallerySearch input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+.tutorGallerySearch input:focus {
+    border-color: var(--secondColor, #db5c00);
+    background: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 0 4px rgba(219, 92, 0, 0.15);
+}
+
+.tutorGallerySearchClear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--secondColor, #db5c00);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.tutorGallerySearchClear:hover {
+    filter: brightness(1.1);
+}
+
+/* Quick nav chips */
+.tutorGalleryQuickNav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.tutorGalleryQuickChip {
+    --chip-accent: var(--secondColor, #db5c00);
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 16px;
+    font-family: Poppins, sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.tutorGalleryQuickChipNum {
+    font-family: Shrikhand, serif;
+    color: var(--chip-accent);
+    font-size: 14px;
+}
+
+.tutorGalleryQuickChip:hover {
+    transform: translateY(-2px);
+    border-color: var(--chip-accent);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+/* -------------------------- SECTIONS -------------------------- */
+
+.tutorGalleryEmpty {
+    text-align: center;
+    padding: 60px 20px;
+    color: rgba(255, 255, 255, 0.6);
+    font-style: italic;
+}
+
+.tutorGallerySection {
+    --group-accent: var(--secondColor, #db5c00);
+    margin-bottom: 60px;
+    scroll-margin-top: 24px;
+}
+
+.tutorGallerySectionHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tutorGallerySectionMeta {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-width: 0;
+}
+
+.tutorGallerySectionStep {
+    font-family: Shrikhand, serif;
+    font-size: 40px;
+    line-height: 1;
+    color: var(--group-accent);
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 10px 16px;
+    flex-shrink: 0;
+}
+
+.tutorGallerySectionTitle {
+    font-family: Shrikhand, serif;
+    font-weight: 400;
+    font-size: 30px;
+    color: #fff;
+    margin: 0 0 4px 0;
+    line-height: 1.1;
+}
+
+.tutorGallerySectionTitle span {
+    color: var(--group-accent);
+}
+
+.tutorGallerySectionSubtitle {
+    font-family: Poppins, sans-serif;
+    font-style: italic;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.65);
+    margin: 0;
+}
+
+.tutorGallerySectionCount {
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--group-accent);
+    padding: 6px 12px;
+    border: 1px solid var(--group-accent);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.02);
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* --------------------------- GRID ---------------------------- */
+
+.tutorGalleryGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 22px;
+}
+
+/* --------------------------- CARD ---------------------------- */
+
+.tutorGalleryCard {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+    padding: 22px;
+    cursor: pointer;
+    transition:
+        transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+    overflow: hidden;
+}
+
+.tutorGalleryCard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    padding: 1px;
+    background: linear-gradient(135deg, var(--group-accent), transparent 60%);
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.tutorGalleryCard:hover {
+    transform: translateY(-6px);
+    border-color: var(--group-accent);
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+    box-shadow:
+        0 18px 38px rgba(0, 0, 0, 0.45),
+        0 0 22px rgba(219, 92, 0, 0.18);
+}
+
+.tutorGalleryCard:hover::before {
+    opacity: 1;
+}
+
+.tutorGalleryCard--withVariations {
+    cursor: default;
+}
+
+.tutorGalleryCardTop {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.tutorGalleryCardNum {
+    flex-shrink: 0;
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    background: var(--group-accent);
+    color: #fff;
+    font-family: Shrikhand, serif;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.tutorGalleryCardTitleWrap {
+    min-width: 0;
+    flex: 1;
+}
+
+.tutorGalleryCardTitle {
+    font-family: Shrikhand, serif;
+    font-weight: 400;
+    font-size: 22px;
+    color: #fff;
+    margin: 0 0 4px 0;
+    line-height: 1.2;
+    word-break: break-word;
+}
+
+.tutorGalleryCardRoute {
+    display: inline-block;
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    color: var(--group-accent);
+    background: rgba(0, 0, 0, 0.25);
+    padding: 3px 8px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tutorGalleryCardDesc {
+    font-family: Poppins, sans-serif;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.78);
+    margin: 0 0 18px 0;
+    flex: 1;
+}
+
+/* Variations */
+.tutorGalleryVariations {
+    margin-bottom: 18px;
+    padding: 14px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px dashed rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+}
+
+.tutorGalleryVariationsLabel {
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--group-accent);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.tutorGalleryVariationsList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tutorGalleryVariationBtn {
+    background: rgba(255, 255, 255, 0.06);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    padding: 7px 12px;
+    border-radius: 8px;
+    font-family: Poppins, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.tutorGalleryVariationBtn:hover {
+    background: var(--group-accent);
+    border-color: var(--group-accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.tutorGalleryVariationBtn:active {
+    transform: translateY(0);
+}
+
+/* Card footer */
+.tutorGalleryCardFooter {
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.tutorGalleryCardComponent {
+    font-family: "Courier New", monospace;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.55);
+    background: rgba(0, 0, 0, 0.25);
+    padding: 4px 8px;
+    border-radius: 6px;
+    max-width: 60%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tutorGalleryCardCta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--group-accent);
+    color: #fff;
+    border: none;
+    padding: 9px 16px;
+    border-radius: 10px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tutorGalleryCardCta:hover {
+    transform: translateY(-2px) scale(1.04);
+    filter: brightness(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.tutorGalleryCardCta:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.tutorGalleryCardCta span {
+    transition: transform 0.2s ease;
+}
+
+.tutorGalleryCardCta:hover span {
+    transform: translateX(3px);
+}
+
+/* --------------------------- FOOTER --------------------------- */
+
+.tutorGalleryFooter {
+    margin-top: 60px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tutorGalleryFooterRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tutorGalleryFooter h4 {
+    font-family: Shrikhand, serif;
+    font-weight: 400;
+    color: #fff;
+    margin: 0 0 6px 0;
+    font-size: 22px;
+}
+
+.tutorGalleryFooter p {
+    margin: 0;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.6);
+    font-style: italic;
+}
+
+.tutorGalleryFooterMeta {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.45);
+    letter-spacing: 0.5px;
+}
+
+/* ------------------------- RESPONSIVE ------------------------- */
+
+@media (max-width: 1024px) {
+    .tutorGalleryMain {
+        padding: 48px 20px 64px;
+    }
+
+    .tutorGalleryTitle {
+        font-size: 52px;
+    }
+
+    .tutorGallerySectionTitle {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tutorGalleryMain {
+        padding: 40px 14px 56px;
+    }
+
+    .tutorGalleryEyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .tutorGalleryTitle {
+        font-size: 40px;
+    }
+
+    .tutorGallerySubtitle {
+        font-size: 15px;
+    }
+
+    .tutorGalleryHeroStats {
+        gap: 14px;
+        padding: 14px 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .tutorGalleryStatNum {
+        font-size: 28px;
+    }
+
+    .tutorGalleryStatLabel {
+        font-size: 10px;
+    }
+
+    .tutorGalleryStatDivider {
+        display: none;
+    }
+
+    .tutorGallerySearch input {
+        font-size: 14px;
+        padding: 12px 96px 12px 16px;
+    }
+
+    .tutorGalleryQuickChip {
+        font-size: 12px;
+        padding: 7px 12px;
+    }
+
+    .tutorGallerySectionHeader {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .tutorGallerySectionStep {
+        font-size: 32px;
+        padding: 8px 12px;
+    }
+
+    .tutorGallerySectionTitle {
+        font-size: 22px;
+    }
+
+    .tutorGalleryGrid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .tutorGalleryCard {
+        padding: 18px;
+    }
+
+    .tutorGalleryCardNum {
+        width: 40px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .tutorGalleryCardTitle {
+        font-size: 19px;
+    }
+
+    .tutorGalleryCardFooter {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .tutorGalleryCardComponent {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .tutorGalleryCardCta {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .tutorGalleryTitle {
+        font-size: 32px;
+    }
+
+    .tutorGalleryHeroStats {
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .tutorGalleryStat {
+        min-width: 70px;
+    }
+
+    .tutorGallerySectionMeta {
+        gap: 12px;
+    }
+
+    .tutorGallerySectionStep {
+        font-size: 26px;
+        padding: 6px 10px;
+        border-radius: 10px;
+    }
+
+    .tutorGalleryVariationBtn {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+}
+
+/* Prevent minmax(360px) overflow when container < 360 */
+@media (max-width: 400px) {
+    .tutorGalleryMain {
+        padding: 28px 12px 40px;
+        overflow-x: hidden;
+    }
+
+    .tutorGalleryGrid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tutorGalleryTitle {
+        font-size: 28px;
+    }
+
+    .tutorGallerySearch input {
+        padding: 12px 72px 12px 12px;
+        font-size: 13px;
+    }
+
+    .tutorGalleryStat {
+        min-width: 0;
+        flex: 1 1 40%;
+    }
+}
+

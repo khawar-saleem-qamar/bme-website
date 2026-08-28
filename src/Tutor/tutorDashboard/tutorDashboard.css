@@ -1,0 +1,760 @@
+.tutorDashboardPage {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-sizing: border-box;
+    margin-top: 0;
+}
+
+.tutorDashboardSiteNavbar.navbarMain.new_home_navbar_spacer {
+    margin-bottom: clamp(6px, 1.2vw, 12px);
+    flex-shrink: 0;
+}
+
+@media (max-width: 750px) {
+    .tutorDashboardSiteNavbar.navbarMain.new_home_navbar_spacer {
+        margin-bottom: clamp(4px, 2vw, 10px);
+    }
+}
+
+.tutorDashboardMain {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    min-height: 0;
+    height: auto;
+    overflow: hidden;
+}
+
+.tutorDashboard {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-height: 100%;
+    height: 100%;
+}
+
+.tutorDashboard h1,
+.tutorDashboard h2,
+.tutorDashboard p {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    color: white;
+    font-weight: 300;
+}
+
+.tutorDashboard span {
+    color: var(--secondColor);
+}
+
+.tutorDashboardNavbar {
+    width: 100%;
+    max-width: 100%;
+    background-color: #041d32;
+    border: 2px solid #0a2c49;
+    border-radius: 10px;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    min-height: 72px;
+    gap: 16px;
+}
+
+.tutorNameSection {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    flex: 1;
+    z-index: 1;
+}
+
+.tutorNameSectionIcon {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.tutorNameSectionInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+}
+
+.tutorNameSectionName {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-size: 22px;
+    font-weight: 300;
+    font-style: italic;
+    color: #fff;
+    line-height: 1.1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+.tutorNameSectionTitle {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-size: 13px;
+    font-weight: 300;
+    font-style: italic;
+    color: #fff;
+    border: 2px solid #006efd;
+    border-radius: 999px;
+    padding: 2px 14px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.tutorDashboardBrand {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: baseline;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.tutorDashboardBrandBme {
+    font-family: Shrikhand, cursive;
+    font-size: 28px;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--secondColor);
+    line-height: 1;
+}
+
+.tutorDashboardBrandRest {
+    font-family: Shrikhand, cursive;
+    font-size: 28px;
+    font-weight: 300;
+    font-style: italic;
+    color: #fff;
+    line-height: 1;
+}
+
+.tutorDashboardNavbarActions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-shrink: 0;
+    z-index: 1;
+}
+
+.tutorDashboardProfileBtn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 50%;
+    line-height: 0;
+}
+
+.tutorDashboardProfileBtn img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    display: block;
+}
+
+.tutorDashboardNotifyBtn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondColor);
+    font-size: 26px;
+    line-height: 1;
+}
+
+.tutorDashboardNotifyBtn:hover,
+.tutorDashboardProfileBtn:hover {
+    opacity: 0.9;
+}
+
+.tutorDashboardLayout {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    align-items: stretch;
+}
+
+.tutorDashboardSideBar {
+    border: 3px solid #0a2c49;
+    width: 25%;
+    max-width: 350px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px 10px 12px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    min-height: 0;
+    height: fit-content;
+    overflow: hidden;
+    transition: width 0.28s ease, min-width 0.28s ease, max-width 0.28s ease, padding 0.28s ease;
+}
+
+.tutorDashboardSideBar.collapsed {
+    width: fit-content;
+    min-width: fit-content;
+    max-width: fit-content;
+    padding: 5px 8px 12px;
+}
+
+.tutorDashboardSideBar.collapsed .tutorDashboardSidebarButton {
+    justify-content: center;
+}
+
+.tutorDashboardSidebarButton {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    flex-shrink: 0;
+}
+
+.tutorDashboardSidebarButton button {
+    border: 2px solid #006efd;
+    background-color: #041d32;
+    padding: 6px 10px;
+    display: flex;
+    align-items: center;
+    font-weight: 800;
+    font-size: 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.tutorDashboardSidebarNav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    margin-top: 10px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 4px;
+    transition: width 0.28s ease;
+}
+
+.tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav {
+    width: fit-content;
+    margin-inline: auto;
+    padding-right: 0;
+}
+
+.tutorDashboardSidebarNav button {
+    font-family: Shrikhand, cursive;
+    color: white;
+    font-size: 22px;
+    background-color: #041d32;
+    width: 100%;
+    padding: 12px 0;
+    border-radius: 15px;
+    border: 2px solid #006efd;
+    white-space: nowrap;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    transition: width 0.28s ease, padding 0.28s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav button {
+    width: fit-content;
+    min-width: 62px;
+    padding: 12px 8px;
+    font-size: 18px;
+}
+
+.tutorDashboardSidebarNav button.activeTab {
+    border-color: var(--secondColor);
+}
+
+.tutorDashboardTabLabel {
+    line-height: 1;
+    color: white !important;
+}
+
+.tutorDashboardSidebarNav button.lockedTab {
+    opacity: 0.55;
+    padding-bottom: 22px;
+}
+
+.tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav button.lockedTab {
+    padding: 12px 8px 22px;
+}
+
+.tutorDashboardSidebarNav button.lockedTab.activeTab {
+    opacity: 0.78;
+}
+
+.tutorDashboardSidebarNav button.lockedTab:hover {
+    opacity: 0.85;
+}
+
+.tutorDashboardTabLock {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffb608 !important;
+    font-size: 11px;
+    line-height: 1;
+}
+
+.tutorDashboardSidebarLogout {
+    width: 100%;
+    flex-shrink: 0;
+    margin-top: 8px;
+    padding-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.tutorDashboardSidebarLogout button {
+    font-family: Shrikhand;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #041d32;
+    width: fit-content;
+    border-radius: 15px;
+    cursor: pointer;
+    padding: 2px 10px;
+    border-radius: 7px;
+    border: none;
+    transition: background-color 0.2s ease;
+
+}
+.tutorDashboardSidebarLogout button:nth-child(2){
+    color: var(--secondColor);
+}
+
+
+
+.tutorDashboardOpenedSection {
+    width: 100%;
+    border-radius: 10px;
+    min-height: 0;
+    height: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: stretch;
+    box-sizing: border-box;
+    padding: 12px;
+    overflow: auto;
+}
+
+.tutorDashboardSectionWrap {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    justify-content: flex-start;
+}
+
+.tutorDashboardSectionWrap--locked {
+    pointer-events: none;
+    user-select: none;
+    opacity: 0.78;
+    filter: saturate(0.85);
+}
+
+.tutorDashboardSectionWrap--locked * {
+    pointer-events: none !important;
+}
+
+/* —— Under Review dialog —— */
+
+.tutorUnderReviewOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 11, 21, 0.82);
+    backdrop-filter: blur(4px);
+    z-index: 2000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    animation: tutorUnderReviewFade 0.25s ease;
+}
+
+@keyframes tutorUnderReviewFade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.tutorUnderReviewDialog {
+    width: 100%;
+    max-width: 560px;
+    background: #001221;
+    border: 8px solid #031625;
+    border-radius: 22px;
+    padding: 36px 32px 32px;
+    text-align: center;
+    color: #fff;
+    box-sizing: border-box;
+    animation: tutorUnderReviewPop 0.32s cubic-bezier(0.2, 1.1, 0.4, 1);
+}
+
+@keyframes tutorUnderReviewPop {
+    from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.tutorUnderReviewBadge {
+    margin: 0 auto 14px;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background: rgba(255, 117, 5, 0.14);
+    border: 2px solid var(--secondColor);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondColor);
+    font-size: 22px;
+}
+
+.tutorUnderReviewTitle {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 26px;
+    color: #fff;
+    line-height: 1.2;
+}
+
+
+.tutorUnderReviewLead {
+    margin: 16px 0 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 14px;
+    color: #fff;
+    line-height: 1.5;
+}
+
+.tutorUnderReviewBody {
+    margin: 12px 0 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.55;
+}
+
+.tutorUnderReviewButton {
+    margin-top: 26px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    color: #fff;
+    background-color: #05233c;
+    border: 3px solid #006efd;
+    border-radius: 22px;
+    
+    padding: 5px 26px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+
+@media (max-width: 600px) {
+    .tutorUnderReviewDialog {
+        padding: 28px 22px 26px;
+    }
+
+    .tutorUnderReviewTitle {
+        font-size: 22px;
+    }
+
+    .tutorUnderReviewLead,
+    .tutorUnderReviewBody {
+        font-size: 12px;
+    }
+
+    .tutorUnderReviewButton {
+        font-size: 14px;
+        padding: 9px 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .tutorDashboardPage,
+    .tutorDashboardMain,
+    .tutorDashboard,
+    .tutorDashboardLayout {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .tutorDashboardOpenedSection,
+    .tutorDashboardSectionWrap {
+        max-width: 100%;
+        overflow-x: clip;
+        box-sizing: border-box;
+    }
+
+    .tutorDashboardLayout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    /* Full-width horizontal nav — overrides collapsed fit-content rail void */
+    .tutorDashboardSideBar,
+    .tutorDashboardSideBar.collapsed {
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+        height: auto;
+        max-height: none;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 8px;
+        padding: 8px 10px;
+        box-sizing: border-box;
+    }
+
+    .tutorDashboardSidebarButton {
+        width: auto;
+        flex-shrink: 0;
+        justify-content: center;
+        order: 1;
+    }
+
+    .tutorDashboardSidebarButton button {
+        padding: 8px 10px;
+        font-size: 18px;
+    }
+
+    .tutorDashboardSidebarNav,
+    .tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        flex: 1 1 0;
+        width: auto;
+        min-width: 0;
+        max-width: 100%;
+        margin-top: 0;
+        margin-inline: 0;
+        gap: 8px;
+        padding-right: 0;
+        overflow-x: auto;
+        overflow-y: hidden;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        order: 2;
+    }
+
+    .tutorDashboardSidebarNav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .tutorDashboardSidebarNav button,
+    .tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav button {
+        width: auto;
+        min-width: max-content;
+        flex: 0 0 auto;
+        padding: 10px 14px;
+        font-size: 15px;
+        border-radius: 12px;
+    }
+
+    .tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav button.lockedTab {
+        padding: 10px 14px 20px;
+    }
+
+    .tutorDashboardSidebarLogout {
+        width: 100%;
+        flex-shrink: 0;
+        margin-top: 0;
+        padding-top: 6px;
+        flex-direction: row;
+        justify-content: center;
+        gap: 12px;
+        order: 3;
+    }
+
+    .tutorDashboardSidebarLogout button {
+        font-size: 16px;
+        padding: 4px 10px;
+        white-space: nowrap;
+    }
+
+    .tutorDashboardSideBar.collapsed .tutorDashboardSidebarLogout {
+        display: none;
+    }
+
+    .tutorDashboardOpenedSection {
+        width: 100%;
+        padding: 8px 4px 12px;
+        min-height: 0;
+        height: auto;
+        flex: 1;
+    }
+
+    .tutorDashboardNavbar {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 12px 14px;
+    }
+
+    .tutorDashboardBrand {
+        position: static;
+        transform: none;
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        margin-top: 4px;
+    }
+
+    .tutorNameSection {
+        flex: 1 1 auto;
+        max-width: calc(100% - 72px);
+    }
+
+    .tutorNameSectionName {
+        font-size: 18px;
+    }
+
+    .tutorNameSectionTitle {
+        font-size: 11px;
+        padding: 2px 10px;
+    }
+
+    .tutorDashboardBrandBme,
+    .tutorDashboardBrandRest {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .tutorDashboard {
+        padding: 8px;
+        gap: 10px;
+    }
+
+    .tutorDashboardNavbar {
+        padding: 10px 12px;
+        min-height: 0;
+        gap: 10px;
+    }
+
+    .tutorNameSectionIcon {
+        width: 28px;
+        height: 28px;
+    }
+
+    .tutorNameSectionName {
+        font-size: 16px;
+    }
+
+    .tutorNameSectionTitle {
+        font-size: 10px;
+        padding: 2px 8px;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .tutorDashboardProfileBtn img {
+        width: 36px;
+        height: 36px;
+    }
+
+    .tutorDashboardNotifyBtn {
+        font-size: 22px;
+    }
+
+    .tutorDashboardBrandBme,
+    .tutorDashboardBrandRest {
+        font-size: 20px;
+    }
+
+    .tutorDashboardSidebarNav button,
+    .tutorDashboardSideBar.collapsed .tutorDashboardSidebarNav button {
+        padding: 8px 12px;
+        font-size: 13px;
+        border-radius: 10px;
+    }
+
+    .tutorDashboardOpenedSection {
+        padding: 4px 0 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .tutorDashboardBrandBme,
+    .tutorDashboardBrandRest {
+        font-size: 18px;
+    }
+
+    .tutorNameSection {
+        max-width: calc(100% - 64px);
+        gap: 8px;
+    }
+
+    .tutorDashboardNavbarActions {
+        gap: 10px;
+    }
+}

@@ -1,0 +1,226 @@
+.accountDeletedOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(0, 144, 255, 0.28), transparent 55%),
+    rgba(0, 8, 18, 0.82);
+  overflow: hidden;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+}
+
+.accountDeletedModal {
+  position: relative;
+  box-sizing: border-box;
+  width: min(440px, 100%);
+  max-height: none;
+  height: auto;
+  margin: auto;
+  padding: 28px 28px 26px;
+  border: 3px solid #000;
+  border-top-left-radius: 80px;
+  border-top-right-radius: 16px;
+  border-bottom-right-radius: 16px;
+  border-bottom-left-radius: 16px;
+  background:
+    linear-gradient(165deg, rgba(0, 144, 255, 0.12) 0%, transparent 38%),
+    #001a2e;
+  box-shadow:
+    0 0 0 1px rgba(0, 144, 255, 0.35),
+    0 18px 48px rgba(0, 0, 0, 0.55);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  pointer-events: auto;
+  user-select: text;
+  touch-action: manipulation;
+  overflow: hidden;
+  animation: accountDeletedIn 0.45s ease-out;
+}
+
+.accountDeletedModal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, #0090ff, transparent);
+  pointer-events: none;
+}
+
+@keyframes accountDeletedIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.accountDeletedBrand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.accountDeletedLogoRing {
+  width: 118px;
+  height: 118px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 35% 30%, rgba(0, 144, 255, 0.25), transparent 65%);
+  box-shadow: 0 0 0 2px rgba(0, 144, 255, 0.35);
+  animation: accountDeletedPulse 2.8s ease-in-out infinite;
+}
+
+.accountDeletedLogo {
+  width: 108px;
+  height: 108px;
+  object-fit: contain;
+  display: block;
+}
+
+.accountDeletedDivider {
+  width: 72px;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, transparent, #0090ff, transparent);
+  margin: 2px 0 4px;
+}
+
+.accountDeletedTitle {
+  margin: 0;
+  font-family: Shrikhand, cursive;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 1.65rem;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+  color: #fff;
+}
+
+.accountDeletedMessage {
+  margin: 0;
+  max-width: 28rem;
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  color: #e8f4ff;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.accountDeletedMessage--accent {
+  color: #b8d9f5;
+}
+
+.accountDeletedActions {
+  margin-top: 8px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+
+.accountDeletedPrimaryBtn,
+.accountDeletedSecondaryBtn,
+.accountDeletedLogoutBtn {
+  min-width: 140px;
+  width: 100%;
+  padding: 13px 28px;
+  border: none;
+  border-radius: 10px;
+  font-family: Poppins, sans-serif;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.accountDeletedPrimaryBtn,
+.accountDeletedLogoutBtn {
+  background: var(--secondColor, #0090ff);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 144, 255, 0.35);
+}
+
+.accountDeletedSecondaryBtn {
+  background: transparent;
+  color: #e8f4ff;
+  border: 1.5px solid rgba(0, 144, 255, 0.55);
+  font-family: Shrikhand, cursive;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+.accountDeletedPrimaryBtn:hover,
+.accountDeletedLogoutBtn:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+}
+
+.accountDeletedSecondaryBtn:hover {
+  background: rgba(0, 144, 255, 0.12);
+}
+
+.accountDeletedPrimaryBtn:focus-visible,
+.accountDeletedSecondaryBtn:focus-visible,
+.accountDeletedLogoutBtn:focus-visible {
+  outline: 2px solid #7ec8ff;
+  outline-offset: 2px;
+}
+
+@keyframes accountDeletedPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 2px rgba(0, 144, 255, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(0, 144, 255, 0.55), 0 0 22px rgba(0, 144, 255, 0.25);
+  }
+}
+
+@media (max-width: 480px) {
+  .accountDeletedOverlay {
+    padding: 16px 12px;
+  }
+
+  .accountDeletedModal {
+    padding: 24px 18px 20px;
+    border-top-left-radius: 64px;
+  }
+
+  .accountDeletedLogoRing {
+    width: 100px;
+    height: 100px;
+  }
+
+  .accountDeletedLogo {
+    width: 92px;
+    height: 92px;
+  }
+
+  .accountDeletedTitle {
+    font-size: 1.35rem;
+  }
+
+  .accountDeletedMessage {
+    font-size: 0.9rem;
+  }
+}

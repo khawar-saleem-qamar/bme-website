@@ -1,0 +1,240 @@
+.certificates {
+  padding: 10px;
+  border-radius: 20px;
+  background-color: #00213a;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+  color: white;
+}
+
+.certificates-heading h3 {
+  font-size: 2rem;
+  font-weight: 300;
+  font-family: Shrikhand;
+}
+
+.certificates-section {
+  display: flex;
+  flex-direction: row;
+  font-family: poppins;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 0px;
+}
+
+.certificates-list {
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  width: 310px;
+  align-items: start;
+  margin-left: 15px;
+  border-right: 1px solid white;
+  align-items: end;
+}
+
+.certificates-img img {
+  height: 107px;
+  width: 156px;
+  border-radius: 6px;
+}
+
+.certificates-info p {
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.certificates-info h3 {
+  font-size: 13px;
+  margin: 0;
+}
+
+.certificates-info {
+  width: 156px;
+}
+
+.semi {
+  color: rgba(219, 92, 0, 1);
+}
+
+.awards-heading {
+  font-size: 2.2rem;
+  font-weight: 300;
+  font-family: Shrikhand;
+}
+
+.awards-section {
+  font-family: poppins;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 0px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.awards-list {
+  padding: 10px;
+  border-right: 1px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  width: 323px;
+  gap: 10px;
+  margin-left: 15px;
+}
+
+.awards-info p {
+  font-size: 12px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+
+.awards-info {
+  width: 156px;
+  height: 115px;
+}
+
+.awards-list {
+  width: 327px;
+}
+
+/* .awards-desc{
+    word-wrap: break-word;
+    white-space: normal;
+} */
+
+.modal {
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 6px;
+}
+
+@media (min-width: 300px) and (max-width: 600px) {
+  .certificates-img img {
+    height: 80px;
+    width: 120px;
+    border-radius: 6px;
+  }
+
+  .certificates-list {
+    width: 10%;
+  }
+
+  .certificates-heading h3 {
+    font-size: 18px; /* Adjust the font size as needed */
+  }
+
+  .certificates-section {
+    flex-direction: row; /* Adjust the flex direction as needed */
+    gap: 5px; /* Adjust the gap as needed */
+  }
+
+  .certificates-list {
+    width: 100%; /* Adjust the width as needed */
+    padding: 5px; /* Adjust the padding as needed */
+    border: 0;
+  }
+
+  .certificates-info p {
+    font-size: 10px; /* Adjust the font size as needed */
+  }
+
+  .certificates-info h3 {
+    font-size: 11px; /* Adjust the font size as needed */
+  }
+
+  .certificates-info {
+    width: 100px; /* Adjust the width as needed */
+  }
+
+  .awards-heading {
+    font-size: 18px; /* Adjust the font size as needed */
+  }
+
+  .awards-section {
+    flex-direction: row; /* Adjust the flex direction as needed */
+    gap: 5px; /* Adjust the gap as needed */
+  }
+
+  .awards-list {
+    width: 100%; /* Adjust the width as needed */
+    padding: 5px; /* Adjust the padding as needed */
+    border: 0;
+  }
+
+  .awards-info p {
+    font-size: 10px; /* Adjust the font size as needed */
+  }
+
+  .awards-info {
+    width: 100px; /* Adjust the width as needed */
+    height: 100px; /* Adjust the height as needed */
+  }
+
+  .awards-img img {
+    height: 80px;
+    width: 120px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1100px) {
+  .certificates-list {
+    width: 40%;
+    padding: 5px;
+    border: 0;
+  }
+
+  .certificates-info {
+    width: 100px;
+  }
+
+  /* .certificates-list{
+        width:40%
+    } */
+
+  .certificates-info p {
+    font-size: 10px;
+  }
+
+  .certificates-info h3 {
+    font-size: 12px;
+  }
+
+  .awards-list {
+    width: 40%;
+    padding: 5px;
+    border: 0;
+    margin-bottom: 0;
+  }
+
+  .awards-info {
+    width: 100px;
+    height: 100px;
+  }
+
+  .awards-info p {
+    font-size: 10px;
+  }
+
+  .awards-info h3 {
+    font-size: 12px;
+  }
+
+  /* .awards-img img{
+        height: 80px;
+        width: 120px;
+    } */
+}

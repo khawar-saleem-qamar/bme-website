@@ -1,0 +1,214 @@
+.courseSearchBarMain {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.courseSearchBar {
+    width: 100%;
+    max-width: 1440px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.searchBar {
+    width: 95%;
+    max-width: 608px;
+    height: 52px;
+    border-radius: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+.searchBar button {
+    background-color: rgba(19, 64, 100, 1);
+    height: 100%;
+    width: 130px;
+    border-radius: 50px;
+    border: none;
+}
+
+.searchBar button svg {
+    width: 20px;
+    height: 20px;
+}
+
+.searchBar input {
+    width: 70%;
+    height: 100%;
+    border-radius: 50px;
+    border: 1px solid transparent;
+    padding-left: 40px;
+    font-family: Poppins;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 31.51px;
+    letter-spacing: 0.05em;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--inputText);
+    outline: none;
+}
+
+.searchBar input::placeholder {
+    color: var(--inputText);
+}
+
+.searchBar input:focus {
+    border: 1px solid transparent;
+}
+
+.courseSearchBarTabs {
+    width: 80%;
+    max-width: 900px;
+    height: fit-content;
+    border-radius: 18px;
+    background-color: rgba(16, 59, 93, 1);
+    box-shadow: 0px 0px 4px 2px rgba(0, 144, 255, 1);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 21px;
+    padding: 7px 0;
+}
+
+.courseSearchBarTabs button {
+    width: 49%;
+    max-width: 438px;
+    height: 45px;
+    border-radius: 18px;
+    background-color: rgba(0, 18, 33, 1);
+    font-family: Shrikhand;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 400;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    border: none;
+}
+
+.courseSearchBarTabs button.active {
+    box-shadow: 0px 0px 4px 2px rgba(0, 144, 255, 1);
+}
+
+.courseSearchBarTabs button:hover {
+    box-shadow: 0px 0px 4px 2px rgba(0, 144, 255, 1);
+}
+
+@media (max-width: 1070px) {
+    .courseSearchBarTabs button {
+        font-size: 17px !important;
+    }
+}
+
+@media (max-width: 825px) {
+    .courseSearchBarTabs button {
+        font-size: 14px !important;
+    }
+
+    .courseSearchBarTabs {
+        padding: 7px 5px;
+    }
+}
+
+@media (max-width: 660px) {
+    .courseSearchBarTabs button {
+        font-size: 13px !important;
+    }
+
+    .searchBar input::placeholder {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 610px) {
+    .courseSearchBarTabs {
+        flex-wrap: wrap;
+        width: 96%;
+        max-width: 100%;
+        height: auto;
+        gap: 8px;
+        padding: 8px;
+        box-sizing: border-box;
+    }
+
+    .courseSearchBarTabs button {
+        width: 100%;
+        height: auto;
+        min-height: 42px;
+        font-size: 14px !important;
+        padding: 8px 10px;
+        line-height: 1.2;
+    }
+}
+
+@media (max-width: 768px) {
+  .courseSearchBarMain,
+  .courseSearchBar {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .searchBar {
+    width: 100%;
+    max-width: 100%;
+    height: 48px;
+  }
+
+  .searchBar button {
+    width: 56px;
+    flex-shrink: 0;
+  }
+
+  .searchBar input {
+    width: auto;
+    flex: 1;
+    min-width: 0;
+    padding-left: 16px;
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+
+  .courseSearchBarTabs {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .searchBar {
+    height: 46px;
+    padding: 4px;
+  }
+
+  .searchBar button {
+    width: 48px;
+  }
+
+  .searchBar input {
+    padding-left: 12px;
+    font-size: 13px;
+  }
+
+  .searchBar input::placeholder {
+    font-size: 12px;
+  }
+
+  .courseSearchBarTabs button {
+    font-size: 13px !important;
+    min-height: 40px;
+  }
+}

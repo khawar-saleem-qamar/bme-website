@@ -1,0 +1,80 @@
+.authHeaderMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.authHeader{
+    width: 96%;
+    max-width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.authHeaderLogo img{
+    width: 120px;
+    height: auto;
+    cursor: pointer;
+    object-fit: contain;
+    transform: none;
+    -webkit-transform: none;
+}
+
+.authHeader .socialLogin {
+    width: 108px;
+    height: 46.32px;
+    margin-left: 0;
+    flex-shrink: 0;
+}
+
+.authHeader .socialLogin img {
+    width: 18px;
+    height: auto;
+}
+/* ========== Mobile-only overrides (append) ========== */
+@media (max-width: 768px) {
+  .authHeader {
+    width: 94%;
+    margin-top: 12px;
+    align-items: center;
+    gap: 12px;
+  }
+  .authHeaderLogo img {
+    width: 88px;
+    max-width: 88px;
+    height: auto;
+    transform: none !important;
+  }
+  .authHeader .socialLogin {
+    width: 86px !important;
+    max-width: 86px !important;
+    height: 36px !important;
+    margin-left: 0;
+    padding: 0 10px;
+    box-sizing: border-box;
+    gap: 8px;
+  }
+  .authHeader .socialLogin img {
+    width: 16px !important;
+    height: auto;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .authHeader {
+    width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+  .authHeaderLogo img {
+    width: 84px;
+    max-width: 84px;
+    height: auto;
+  }
+  .authHeader .socialLogin {
+    width: 80px !important;
+    max-width: 80px !important;
+    height: 36px !important;
+    padding: 0 8px;
+  }
+}

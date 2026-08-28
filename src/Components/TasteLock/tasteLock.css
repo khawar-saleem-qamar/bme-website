@@ -1,0 +1,160 @@
+/* Shared taste lock / blur overlays */
+
+.taste-locked {
+  position: relative;
+  filter: blur(2.5px) grayscale(0.35) brightness(0.72);
+  opacity: 0.72;
+  pointer-events: auto;
+  cursor: not-allowed !important;
+  user-select: none;
+
+}
+
+.taste-locked::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgba(7, 24, 42, 0.35);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.taste-locked__badge {
+  position: absolute;
+  top: 20% !important;
+  left: 40% !important;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 122, 0, 0.85);
+  background: rgba(11, 30, 51, 0.92);
+  color: #fff;
+  font-family: "Poppins", system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  filter: none;
+}
+
+.taste-locked__badge svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+/* Tab bar / nav chips: dull + locked, never blurry */
+.taste-locked-dull {
+  position: relative;
+  opacity: 0.45;
+  filter: none !important;
+  cursor: not-allowed !important;
+  user-select: none;
+}
+
+.taste-locked-dull::after {
+  display: none;
+}
+
+.taste-locked-dull .tab-button,
+.taste-locked-dull .taste-locked__badge {
+  filter: none !important;
+}
+
+.tab-section.taste-locked-dull {
+  opacity: 1 !important;
+  display: flex;
+  justify-content: center !important;
+  align-items: center !important;
+  height: fit-content;
+}
+
+.tab-section.taste-locked-dull .tab-button {
+  opacity: 1;
+  color: rgba(255, 255, 255, 0.55) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  box-shadow: none !important;
+ 
+}
+
+.tab-section.taste-locked-dull .taste-locked__badge {
+  position: absolute;
+top: auto;
+  left: auto;
+  transform: none;
+  padding: 3px 8px;
+  font-size: 0.62rem;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0.8;
+
+}
+
+.taste-img-locked {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Must beat .high-quality-image.loaded { filter: none } after images finish loading */
+.taste-img-locked img,
+.taste-img-locked .taste-img-locked__media,
+.taste-img-locked .high-quality-image,
+.taste-img-locked .high-quality-image.loaded,
+.taste-img-locked .low-quality-image,
+.image-container.taste-img-locked img,
+.image-container.taste-img-locked .high-quality-image.loaded,
+.image-container.taste-img-locked .blur-up-image__img,
+.image-container.taste-img-locked .blur-up-image__img.is-loaded,
+.courseDetailSliderBOpenedImg.taste-img-locked img,
+.courseDetailSliderBOpenedImg.taste-img-locked .high-quality-image.loaded,
+.courseDetailsSliderBImgBox.taste-img-locked img,
+.courseDetailsSliderBImgBox.taste-img-locked .high-quality-image.loaded {
+  filter: blur(4px) grayscale(0.45) brightness(0.62) !important;
+  transform: scale(1.04);
+}
+
+.taste-img-locked::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 16, 28, 0.45);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.taste-img-locked .taste-locked__badge {
+  z-index: 2;
+}
+
+.deviceIntroPointsCards.taste-locked {
+  box-shadow: none !important;
+}
+
+.courseIntroChaptersCard.taste-locked,
+.course-intro-chapter.taste-locked {
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.quizMeButton.taste-locked-dull,
+.toggleBox.taste-locked-dull {
+  opacity: 0.5;
+  filter: none !important;
+}
+
+.quizMeButton.taste-locked-dull .taste-locked__badge,
+.toggleBox.taste-locked-dull .taste-locked__badge {
+  top: -10px;
+  right: 0;
+  left: auto;
+  transform: none;
+  padding: 3px 8px;
+  font-size: 0.62rem;
+}

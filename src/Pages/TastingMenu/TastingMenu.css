@@ -1,0 +1,599 @@
+html.taste-menu-active {
+  overflow-x: clip;
+  overscroll-behavior-y: auto;
+}
+
+body.taste-menu-active {
+  overflow-x: visible;
+  overflow-y: visible;
+  overscroll-behavior-y: auto;
+}
+
+.taste-menu-page {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--taste-bg, #00213a);
+}
+
+.taste-menu-page .newhome-footer {
+  width: 100%;
+  margin-top: 0;
+  padding: 0 clamp(16px, 4vw, 40px) 28px;
+  box-sizing: border-box;
+}
+
+.taste-menu {
+  --taste-card: #07182a;
+  --taste-orange: rgba(219, 92, 0, 1);
+  --taste-purple: #8b7cf6;
+  --taste-text: #ffffff;
+  --taste-serif: "Playfair Display", Georgia, serif;
+  --taste-sans: "Poppins", system-ui, sans-serif;
+
+  position: relative;
+  flex: 1 0 auto;
+  min-height: 0;
+  background: var(--taste-bg);
+  color: var(--taste-text);
+  overflow-x: clip;
+  overflow-y: visible;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: clamp(28px, 4vw, 48px) clamp(16px, 4vw, 40px) 36px;
+  box-sizing: border-box;
+  font-family: var(--taste-sans);
+}
+
+.taste-menu__glow {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.35;
+  z-index: 0;
+}
+
+.taste-menu__glow--a {
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(255, 122, 0, 0.22), transparent 70%);
+  top: -120px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.taste-menu__glow--b {
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(40, 90, 150, 0.35), transparent 70%);
+  bottom: -180px;
+  right: -80px;
+}
+
+.taste-menu__brand,
+.taste-menu__badge,
+.taste-menu__headline,
+.taste-menu__sub,
+.taste-menu__cards,
+.taste-menu__footer {
+  position: relative;
+  z-index: 1;
+}
+
+.taste-menu__back {
+  position: absolute;
+  left: clamp(16px, 4vw, 40px);
+  top: clamp(28px, 4vw, 48px);
+  z-index: 2;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  font-family: var(--taste-sans);
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 8px 4px;
+}
+
+.taste-menu__back:hover {
+  color: var(--taste-orange);
+}
+
+.taste-menu__brand {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: clamp(18px, 3vw, 28px);
+  animation: taste-fade-up 0.7s ease both;
+}
+
+.taste-menu__brand-icon {
+  width: 52px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  transform: none !important;
+  -webkit-transform: none !important;
+}
+
+.taste-menu__brand-divider {
+  width: 1px;
+  height: clamp(28px, 3.5vw, 38px);
+  background: rgba(255, 255, 255, 0.85);
+}
+
+.taste-menu__brand-text {
+  font-style: normal;
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2.4vw, 1.45rem);
+  letter-spacing: 0.01em;
+  line-height: 1;
+}
+
+.taste-menu__brand-bme {
+  color: var(--taste-orange);
+  font-style: normal;
+  font-family: var(--taste-sans);
+  font-weight: 300;
+  font-family: Shrikhand;
+}
+
+.taste-menu__brand-rest {
+  color: #fff;
+  font-style: normal;
+  font-family: var(--taste-sans);
+  font-weight: 200;
+  font-family: Shrikhand;
+}
+
+/* Desktop default: hide platform MainLogo (mobile-only) */
+.taste-menu__brand-platform {
+  display: none;
+}
+
+.taste-menu__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 22px;
+  border: 2px solid var(--taste-orange);
+  border-radius: 999px;
+  color: #fff;
+  font-size: clamp(0.68rem, 1.1vw, 0.78rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: clamp(20px, 3vw, 28px);
+  animation: taste-fade-up 0.75s ease 0.08s both;
+  font-family: Poppins;
+  
+}
+
+.taste-menu__headline {
+  margin: 0;
+  max-width: 1000px;
+  text-align: center;
+  font-family: Shrikhand;
+  font-style: normal;
+  font-weight: 300;
+  font-size: clamp(1.55rem, 3.6vw, 1.75rem);
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+  animation: taste-fade-up 0.8s ease 0.14s both;
+}
+
+.taste-menu__headline span {
+  color: var(--taste-orange);
+}
+
+.taste-menu__sub {
+  margin: clamp(14px, 2vw, 20px) 0 clamp(28px, 4vw, 44px);
+  text-align: center;
+  font-size: clamp(0.88rem, 1.35vw, 0.8rem);
+  font-weight: 600;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.92);
+  animation: taste-fade-up 0.85s ease 0.2s both;
+  font-family: Poppins;
+}
+
+.taste-menu__cards {
+  width: min(1100px, 100%);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+  margin-bottom: clamp(28px, 4vw, 40px);
+  /* No delay — card art must paint immediately (was 0.26s + 0.9s fade = felt "late") */
+  animation: taste-fade-up 0.35s ease both;
+}
+
+.taste-menu__cards.is-loading .taste-menu__card {
+  /* Dim only the CTA state, not the whole card art */
+  opacity: 1;
+}
+
+.taste-menu__cards.is-loading .taste-menu__card-btn {
+  opacity: 0.72;
+}
+
+.taste-menu__card {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(220px, 42vw, 280px);
+  border-radius: 18px;
+  background: var(--taste-card);
+  border: 2px solid #091a2b;
+  box-shadow:
+    0 0 0 1px rgba(255, 122, 0, 0.08),
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  overflow: hidden;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.taste-menu__card.is-active {
+  border-color: var(--taste-orange);
+ 
+  transform: translateY(-4px);
+}
+
+.taste-menu__card-shadow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+  opacity: 0.14;
+  filter: grayscale(0.35) contrast(1.05) brightness(0.55);
+  pointer-events: none;
+  z-index: 0;
+  transform: scale(1.08);
+}
+
+/* Real card art (e.g. guide.webp): full card height, auto width, centered */
+img.taste-menu__card-shadow {
+  inset: auto;
+  top: 50%;
+  left: 50%;
+  width: auto;
+  height: 100%;
+  max-width: none;
+  object-fit: unset;
+  object-position: center;
+  transform: translate(-50%, -50%);
+}
+
+.taste-menu__card-shadow--fallback {
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: 78% auto;
+  opacity: 0.18;
+}
+
+.taste-menu__card-shadow--device {
+  background-image: radial-gradient(
+      ellipse at 50% 80%,
+      rgba(120, 160, 200, 0.35),
+      transparent 60%
+    ),
+    linear-gradient(180deg, transparent 20%, rgba(80, 120, 160, 0.25));
+}
+
+.taste-menu__card-shadow--course {
+  background-image: radial-gradient(
+    ellipse at 50% 70%,
+    rgba(140, 150, 190, 0.4),
+    transparent 65%
+  );
+}
+
+.taste-menu__card-shadow--guide {
+  background-image: radial-gradient(
+    ellipse at 50% 65%,
+    rgba(150, 150, 170, 0.35),
+    transparent 60%
+  );
+}
+
+.taste-menu__card-inner {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  min-height: inherit;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: clamp(22px, 3vw, 32px) clamp(16px, 2vw, 24px) clamp(20px, 2.5vw, 28px);
+  box-sizing: border-box;
+}
+
+.taste-menu__card-number {
+  font-family: var(--taste-serif);
+  font-style: normal;
+  font-weight: 300;
+  font-size: clamp(2.6rem, 4vw, 2.4rem);
+  color: var(--taste-orange);
+  line-height: 1;
+  margin-bottom: 10px;
+  font-family: Shrikhand;
+}
+
+.taste-menu__card-title {
+  margin: 0 0 12px;
+  font-family: var(--taste-serif);
+  font-weight: 300;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  color: #fff;
+  letter-spacing: -0.01em;
+  font-family: Shrikhand;
+  font-style: normal;
+}
+
+.taste-menu__card-desc {
+  margin: 0;
+  flex: 1;
+  max-width: 340px;
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(0.92rem, 1.25vw, 1.05rem);
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.92);
+  font-family: Poppins;
+}
+
+.taste-menu__card-btn {
+  margin-top: 22px;
+  appearance: none;
+  background: transparent;
+  color: #fff;
+  border: 3px solid var(--taste-orange);
+  border-radius: 999px;
+  padding: 5px 22px;
+  font-family: var(--taste-sans);
+  font-size: clamp(1.10rem, 1.1vw, 0.92rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.taste-menu__card-btn:hover:not(:disabled) {
+  background: var(--taste-orange);
+  color: #0b1e33;
+  transform: translateY(-1px);
+}
+
+.taste-menu__card-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.taste-menu__card.is-active .taste-menu__card-btn {
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.taste-menu__timer {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 18px;
+  text-align: center;
+  font-family: var(--taste-sans);
+  font-size: clamp(0.85rem, 1.4vw, 0.95rem);
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.72);
+  letter-spacing: 0.01em;
+}
+
+.taste-menu__timer strong {
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Minimal Device nudge — soft pulse on Start now (AUG21 Comment #1) */
+@keyframes taste-start-nudge {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(219, 92, 0, 0.35);
+    border-color: var(--taste-orange);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(219, 92, 0, 0);
+    border-color: rgba(255, 160, 80, 0.95);
+  }
+}
+
+.taste-menu__card--device-nudge.is-active .taste-menu__card-btn--nudge,
+.taste-menu__card-btn--nudge {
+  animation: taste-start-nudge 1.6s ease-in-out infinite;
+}
+
+.taste-menu__card-btn--nudge:disabled {
+  animation: none;
+}
+
+.taste-menu__footer {
+  margin-top: auto;
+  text-align: center;
+  font-size: clamp(0.82rem, 1.15vw, 0.95rem);
+  color: rgba(255, 255, 255, 0.92);
+  animation: taste-fade-up 0.95s ease 0.32s both;
+  position: relative;
+  width: 90%;
+}
+
+.taste-menu__footer button {
+  appearance: none;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--taste-orange);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  font-family: Poppins;
+}
+
+.taste-menu__footer button:hover {
+  text-decoration: underline;
+}
+
+.taste-menu__dot {
+  color: rgba(255, 255, 255, 0.75);
+}
+.signupfooterNew{
+  position: absolute;
+  top: -7px;
+  right: 0;
+}
+.signupfooterNew button{
+  font-family: Shrikhand;
+  font-weight: 300;
+  color: white;
+  font-size: 18px;
+  border: 3px solid #8a098a;
+  padding: 3px 20px;
+  border-radius: 30px;
+  transition:  transform 0.25s ease;;
+  
+}
+.signupfooterNew button:hover{
+  text-decoration: none;
+    transform: translateY(-3px);
+
+}
+
+@keyframes taste-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .taste-menu {
+    padding-top: clamp(56px, 10vw, 72px);
+  }
+
+  .taste-menu__brand {
+    gap: 0;
+    margin-top: 8px;
+    margin-bottom: clamp(36px, 7vw, 52px);
+  }
+
+  /* Remove circled mark + wordmark on mobile web */
+  .taste-menu__brand-icon,
+  .taste-menu__brand-divider,
+  .taste-menu__brand-text {
+    display: none !important;
+  }
+
+  /* Same MainLogo used in mobile navbar */
+  .taste-menu__brand-platform {
+    display: block;
+    width: min(140px, 42vw);
+    height: auto;
+    object-fit: contain;
+    transform: none !important;
+    -webkit-transform: none !important;
+  }
+
+  .taste-menu__cards {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
+  .taste-menu__card {
+    min-height: 300px;
+  }
+
+  .taste-menu__card.is-active {
+    transform: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .taste-menu__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    line-height: 1.55;
+    padding-top: 8px;
+    width: 100%;
+  }
+
+  .signupfooterNew {
+    position: static;
+    top: auto;
+    right: auto;
+    order: -1;
+    margin: 0 0 4px;
+  }
+
+  .signupfooterNew button {
+    font-size: 15px;
+    padding: 6px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .taste-menu {
+    padding: 56px 16px 28px;
+  }
+
+  .taste-menu__badge {
+    padding: 7px 14px;
+    letter-spacing: 0.03em;
+    font-size: 0.62rem;
+  }
+
+  .taste-menu__footer {
+    line-height: 1.7;
+  }
+
+  .taste-menu__brand {
+    gap: 0;
+    max-width: 100%;
+    margin-bottom: clamp(40px, 8vw, 56px);
+  }
+
+  .taste-menu__brand-icon {
+    display: none !important;
+  }
+
+  .taste-menu__brand-platform {
+    width: min(120px, 46vw);
+  }
+
+  .taste-menu__cards {
+    max-width: 100%;
+  }
+
+  .taste-menu__card {
+    min-height: 260px;
+  }
+
+  .taste-menu__back {
+    left: 12px;
+    top: 16px;
+    font-size: 0.85rem;
+  }
+}
+

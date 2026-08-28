@@ -1,0 +1,252 @@
+.courses-container{
+  padding:10px;
+  border-radius: 40px;
+  background-color:#00213A ;
+  color:white;
+}
+
+.courses-heading h3{
+    font-size: 1.8rem;
+    font-family:Shrikhand;
+    font-weight: 300; 
+}
+
+.courses-section-friend-profile{
+  display: flex;
+  font-family: poppins;
+  margin-bottom: 20px;
+}
+
+.semi{
+    color: rgba(219, 92, 0, 1);
+}
+
+.more-button{
+    color: rgba(219, 92, 0, 1);
+}
+
+
+
+.course-card{
+  width: 200px;
+  background-color: #001A2E;
+  border-radius: 20px;
+}
+
+.card-container{
+  display: flex;
+  flex-direction: column;
+
+  padding: 10px;
+ 
+}
+
+.card-image{
+  display: flex;
+  justify-content: center;
+}
+
+.info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: poppins;
+  font-size: 12px;
+  display: flex;
+  margin:0;
+  
+  flex-direction: column;
+  /* background-color: #2e3840; */
+}
+
+.info h3{
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-family: poppins;
+  margin:0;
+}
+
+.info p{
+  text-align: center;
+  font-size: .9rem;
+  font-weight: 600;
+  font-family: poppins;
+  margin:0;
+}
+
+.percentage{
+  margin:0;
+  padding: 10px;
+  display: flex;  
+  gap:25px;
+  justify-content: start;
+}
+
+.quizes{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width:120px;
+  height:120px;
+  font-size: 1.3rem;
+  align-items: center;
+  font-weight: 500;
+  color: rgba(219, 92, 0, 1);
+  font-family: poppins;
+  font-style: bold;
+}
+
+
+.course{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-weight: 500;
+  gap: 10px;
+  width:120px;
+  height:120px;
+  font-size: 1.3rem;
+  font-family: poppins;
+  font-style: bold;
+  color: rgba(219, 92, 0, 1);
+}
+
+@media (min-width:300px) and (max-width: 480px){
+
+  .courses-section-friend-profile {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+  }
+
+  .double-arrows{
+    display: none;
+  }
+
+  .course-card{
+    width: 250px;
+  }
+  .courses-container{
+    padding: 20px;
+  }
+
+  .card-image img{
+    height: 60px;
+    width:80px ;
+  }
+
+  .info h3 {
+    font-size: 14px; /* Adjust the font size as needed */
+}
+
+.info p {
+    font-size: 12px; /* Adjust the font size as needed */
+}
+
+}
+
+@media (min-width: 480px) and (max-width: 600px) {
+
+  .courses-container {
+      padding: 20px; /* Adjust the padding as needed */
+  }
+
+  .courses-heading h3 {
+      font-size: 1.2rem; /* Adjust the font size as needed */
+  }
+
+  .courses-section-friend-profile {
+      flex-direction: row; /* Adjust the flex direction as needed */
+      gap: 5px; /* Adjust the gap as needed */
+  }
+
+  .course-card {
+      width: 80%; /* Adjust the width as needed */
+      padding: 5px; /* Adjust the padding as needed */
+  }
+
+  .card-image img{
+    height: 60px;
+    width:100px ;
+  }
+
+
+  .info h3 {
+      font-size: 10px; /* Adjust the font size as needed */
+  }
+
+  .info p {
+      font-size: 8px; /* Adjust the font size as needed */
+  }
+  .quizes, .course {
+    width: 60px; /* Adjust the width as needed */
+    height: 60px; /* Adjust the height as needed */
+    font-size: 10px; /* Adjust the font size as needed */
+}
+.percentage{
+
+  display: none;
+
+}
+
+.double-arrows{
+  display: none;
+}
+
+.courses-section-friend-profile {
+  flex-direction: row; /* Adjust the flex direction as needed */
+  gap: 25px; /* Adjust the gap as needed */
+}
+
+}
+
+@media (min-width: 600px) and (max-width: 1060px){
+
+  .courses-container {
+    padding: 20px; /* Adjust the padding as needed */
+}
+
+.courses-heading h3 {
+    font-size: 1.2rem; /* Adjust the font size as needed */
+}
+
+.courses-section-friend-profile {
+    flex-direction: row; /* Adjust the flex direction as needed */
+    gap: 5px; /* Adjust the gap as needed */
+}
+
+.course-card {
+    width: 80%; /* Adjust the width as needed */
+    padding: 5px; /* Adjust the padding as needed */
+}
+
+
+
+.info h3 {
+    font-size: 13px; /* Adjust the font size as needed */
+}
+
+.info p {
+    font-size: 10px; /* Adjust the font size as needed */
+}
+.quizes, .course {
+  width: 60px; /* Adjust the width as needed */
+  height: 60px; /* Adjust the height as needed */
+  font-size: 10px; /* Adjust the font size as needed */
+}
+
+.percentage{
+  
+  display: flex;
+  width:100px;
+  gap:5px;
+  padding:0;
+  margin-top: 2px;
+}
+
+  
+}

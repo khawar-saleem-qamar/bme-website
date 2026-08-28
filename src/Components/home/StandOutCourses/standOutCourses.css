@@ -1,0 +1,599 @@
+.standCoutCourses {
+    width: 96%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.standOutCoursesCards {
+    width: 100%;
+    max-width: 1340px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.standOutCards:nth-child(3) {
+    margin-top: 80px;
+    box-shadow: -8px 8px 4px 3px #027FBDB2;
+}
+
+.standOutCards:nth-child(1) {
+    box-shadow: -8px 8px 4px 3px #660066B2;
+}
+
+.standOutCards:nth-child(5) {
+    box-shadow: -8px 8px 4px 3px #2C2371B2;
+}
+
+.standOutCards {
+    width: 280px;
+    height: 440px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 3px solid black;
+    border-radius: 20px 100px 20px 20px;
+    box-shadow: -8px 8px 4px 3px rgba(255, 225, 0, 0.7);
+    cursor: pointer;
+    background-color: #001A2E;
+}
+
+.standOutCardsImg {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.standOutCardsImg img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+}
+
+.standOutCardsHeading {
+    height: 50px;
+}
+
+.standOutCardsHeading p {
+    font-family: Shrikhand;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: -0.02em;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin: 0;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    padding-left: 12px;
+    box-sizing: border-box;
+}
+
+.standOutCardsDesc {
+    display: flex;
+    align-items: center;
+    height: 33%;
+}
+
+.standOutCardsDesc p {
+    font-family: Poppins;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 23px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin: 0;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.standOutCardsButton button {
+    width: 100%;
+    height: 50px;
+    border-radius: 0 0 20px 20px;
+    font-family: Shrikhand;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 39.39px;
+    letter-spacing: -0.02em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    border: none;
+    border-top: 2px solid black;
+    background-color: #660066;
+}
+
+.standOutCards:nth-child(3) .standOutCardsButton button {
+    background-color: #027FBD;
+}
+
+.standOutCards:nth-child(5) .standOutCardsButton button {
+    background-color: #2C2371;
+}
+
+.standOutCardsLineMain {
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.standOutCardsLine {
+    width: 100px;
+    height: 2px;
+    background-color: white;
+    margin-right: 15px;
+    box-sizing: border-box;
+    rotate: 45deg;
+}
+
+.standOutCardsLine2 {
+    width: 100px;
+    height: 2px;
+    background-color: white;
+    margin-right: 15px;
+    box-sizing: border-box;
+    rotate: -45deg;
+}
+
+.middleStandOutCard {
+    display: flex;
+}
+
+/* ............media screen*/
+
+@media (max-width: 1380px) {
+    .standOutCards {
+        max-width: 359px;
+        width: 30%;
+    }
+
+    .standOutCoursesCards {
+        padding: 20px;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 1350px) {
+    .standOutCardsImg img {
+        width: 60%;
+        height: auto;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 1.6rem;
+    }
+    .standOutCardsDesc p {
+        font-size: 1.2rem;
+    }
+    .standOutCardsButton button {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    .standOutCards {
+        height: 30rem;
+    }
+    .standOutCardsImg img {
+        width: 60%;
+        padding: 1rem;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 1.3rem;
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+    .standOutCardsDesc p {
+        font-size: 1rem;
+        margin-bottom: 1rem;
+    }
+    .standOutCardsButton button {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 1000px) {
+    .standOutCards {
+        height: 25rem;
+    }
+    .standOutCardsImg img {
+        width: 60%;
+        padding: 1rem;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 1rem;
+        margin-top: 0.1rem;
+        margin-bottom: 0.1rem;
+    }
+    .standOutCardsDesc p {
+        font-size: 0.7rem;
+        margin-bottom: 1rem;
+        line-height: 15px;
+    }
+    .standOutCardsButton button {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 850px) {
+    .standCoutCourses {
+        margin-top: 20px;
+    }
+    .standOutCards {
+        height: 19rem;
+    }
+    .standOutCardsImg img {
+        width: 60%;
+        padding: 0.3rem;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 1rem;
+        margin-top: 0rem;
+        margin-bottom: 0rem;
+        margin: 0;
+        line-height: 20px;
+    }
+    .standOutCardsDesc p {
+        font-size: 0.7rem;
+        margin-bottom: 0.2rem;
+        line-height: 15px;
+        margin: 0;
+    }
+    .standOutCardsButton button {
+        font-size: 1rem;
+        height: 40px;
+    }
+    .standOutCardsLine, .standOutCardsLine2 {
+        width: 70px;
+    }
+}
+
+@media (max-width: 768px) {
+    .standOutCards:nth-child(3) {
+        margin-top: 240px;
+    }
+}
+
+@media (max-width: 670px) {
+    .standCoutCourses {
+        margin-top: 10px;
+    }
+    .standOutCards {
+        height: 17rem;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 0.8rem;
+        margin-top: 0rem;
+        margin-bottom: 0rem;
+        margin: 0;
+        line-height: 20px;
+        padding-left: 10px;
+    }
+    .standOutCardsDesc p {
+        font-size: 0.6rem;
+        margin-bottom: 0rem;
+        line-height: 15px;
+        margin: 0;
+        padding: 10px;
+    }
+    .standOutCardsButton button {
+        font-size: 0.8rem;
+        height: 40px;
+    }
+    .standOutCardsLine, .standOutCardsLine2 {
+        width: 40px;
+    }
+}
+
+@media (max-width: 550px) {
+    .standOutCards {
+        height: 15rem;
+    }
+    .standOutCards:nth-child(3) {
+        box-shadow: -8px 8px 4px -2px #027FBDB2;
+    }
+    .standOutCards:nth-child(1) {
+        box-shadow: -8px 8px 4px -2px #660066B2;
+    }
+    
+    .standOutCards:nth-child(5) {
+        box-shadow: -8px 8px 4px -2px #2C2371B2;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 0.7rem;
+        margin-top: 0rem;
+        margin-bottom: 0rem;
+        margin: 0;
+        line-height: 20px;
+        padding-left: 6px;
+    }
+    .standOutCardsDesc p {
+        font-size: 0.5rem;
+        margin-bottom: 0rem;
+        line-height: 10px;
+        margin: 0;
+        padding: 7px;
+    }
+    .standOutCardsButton button {
+        font-size: 0.7rem;
+        height: 40px;
+    }
+    .standOutCardsLine, .standOutCardsLine2 {
+        width: 40px;
+    }
+}
+
+@media (max-width: 510px) {
+    .standOutCoursesCards {
+        padding: 10px;
+        gap: 0px;
+        box-sizing: border-box;
+    }
+    .standOutCards {
+        height: 13rem;
+        border: 2px solid black;
+    }
+    .standOutCardsImg img {
+        width: 50%;
+        padding: 0rem;
+    }
+
+    .standOutCardsHeading p {
+        font-size: 0.7rem;
+        margin-top: 0rem;
+        margin-bottom: 0rem;
+        margin: 0;
+        line-height: 12px;
+        padding-left: 6px;
+    }
+    .standOutCardsDesc p {
+        font-size: 0.5rem;
+        margin-bottom: 0rem;
+        line-height: 11px;
+        margin: 0;
+        padding: 7px;
+    }
+    .standOutCardsButton button {
+        font-size: 0.7rem;
+        height: 30px;
+        line-height: 10px;
+    }
+    .standOutCardsLine, .standOutCardsLine2 {
+        width: 26px;
+    }
+}
+
+/* Default behavior (desktop) */
+.middleStandOutCard {
+    display: block;
+}
+
+/* Tablet layout at 768px */
+@media (max-width: 768px) {
+    .middleStandOutCard {
+        display: none; /* Hide all by default at 768px */
+    }
+
+    /* Show only the line between the top 2 cards */
+    .middleCard-0 {
+        display: block;
+        margin-bottom: 20px; /* optional spacing */
+    }
+
+    /* Add two lines below the first two cards (above the 3rd card) */
+    .bottomLinesWrapper {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+
+    .bottomLine {
+        width: 40%;
+        height: 2px;
+        background-color: #ccc;
+    }
+}
+
+@media (max-width: 768px) {
+    .standOutCards {
+        width: 100%; /* Full width on smaller screens */
+    }
+    .standOutCoursesCards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+ 
+    .standOutCards {
+        width: calc(33.33% - 20px); /* Adjust width as needed */
+        margin-bottom: 20px; /* Spacing between cards */
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .standOutCardsLine {
+        width: 70px;
+        rotate: 0deg;
+    }
+    .standOutCards:nth-child(3) {
+        margin-top: 0px !important;
+    }
+}
+
+@media (max-width: 500px) {
+    .standOutCardsLine {
+        width: 50px;
+    }
+}
+
+@media (max-width: 590px) {
+    .standOutCardsImg img {
+        width: 50%;
+        padding: 10px;
+    }
+}
+
+/* Lock overlay and dialog styles */
+.standOut-locked-course {
+    opacity: 0.6;
+    cursor: not-allowed;
+    position: relative;
+}
+
+.standOut-lock-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    border-radius:none;
+    /* padding: 10px; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border-top-right-radius: 90px;
+
+}
+
+.standOut-customDialogOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.standOut-customDialog {
+    background: #001A2E;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.standOut-congratsCrossIcon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.standOut-congratsDilogHeading h2 {
+    font-family: Shrikhand;
+    font-size: 24px;
+    font-weight: 400;
+    font-style: italic;
+    color: white;
+    margin: 0 0 10px 0;
+}
+
+.standOut-congratsDilogText p {
+    font-family: Poppins;
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+    margin: 5px 0;
+}
+
+.standOut-quizGalleryMcqsNextButton {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: #660066;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: Shrikhand;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.standOut-quizGalleryMcqsNextButton:hover {
+    background-color: #4d004d;
+}
+
+.standOut-quizGalleryMcqsQuitButton {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #E0AEFF;
+    border: 1px solid #660066;
+    cursor: pointer;
+    font-family: Shrikhand;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.standOut-quizGalleryMcqsQuitButton:hover {
+    background-color: rgba(102, 0, 102, 0.1);
+}
+
+@media (max-width: 590px) {
+    .standOut-customDialog {
+        padding: 15px;
+        max-width: 300px;
+    }
+
+    .standOut-congratsDilogHeading h2 {
+        font-size: 20px;
+    }
+
+    .standOut-congratsDilogText p {
+        font-size: 12px;
+    }
+
+    .standOut-quizGalleryMcqsNextButton, .standOut-quizGalleryMcqsQuitButton {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+}
+
+.tooltip-subscription-button {
+    background-color: var(--secondColor) !important;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Poppins;
+    margin-bottom: 20px;
+}
+.SubscriptionToolDesc{
+    margin: 20px 5px;
+    font-size: 17px;
+    color: white;
+    font-family: Poppins;
+    font-weight: 300;
+    /* line-height: 18px; */
+    text-align: center;
+    
+}

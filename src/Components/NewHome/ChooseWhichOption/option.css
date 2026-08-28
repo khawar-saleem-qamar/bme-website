@@ -1,0 +1,284 @@
+.choose-option-root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.choose-option-wrap {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  box-sizing: border-box;
+}
+
+.choose-option-header {
+  text-align: center;
+}
+
+.choose-option-title {
+  margin: 0;
+  font-family: shrikhand;
+  font-weight: 400;
+  font-size: clamp(24px, 3.1vw, 30px);
+  color: #ffffff;
+  line-height: 1.35;
+  text-shadow: 0 5px 8px rgba(0, 0, 0, 0.45);
+}
+
+.choose-option-title-accent {
+  color: #ff7505;
+  font-style: italic;
+}
+
+.choose-option-dot {
+  color: #ff7505;
+}
+
+.choose-option-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  box-sizing: border-box;
+}
+
+.choose-option-card {
+  position: relative;
+  border: 4px solid #5ce1e6;
+  border-radius: 20px;
+  background-color: #05233c;
+  padding: 14px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.22);
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.choose-option-card--teal {
+  border-color: #5ce1e6;
+}
+
+.choose-option-count {
+  position: absolute;
+  top: -2px;
+  left: 14px;
+  font-family: shrikhand;
+  font-size: 35px;
+  color: #8a098a;
+  text-shadow: 0 5px 8px rgba(0, 0, 0, 0.45);
+}
+
+.choose-option-count--purple {
+  color: #8a098a;
+}
+
+.choose-option-tag {
+  align-self: flex-end;
+  font-family: shrikhand;
+  font-size: 15px;
+  color: #ff7505;
+  text-shadow: 0 5px 8px rgba(0, 0, 0, 0.45);
+}
+
+.choose-option-card-title {
+  font-family: shrikhand;
+  font-size: clamp(20px, 2.5vw, 23px);
+  color: #5ce1e6;
+  text-shadow: 0 5px 8px rgba(0, 0, 0, 0.45);
+  margin-top: 4px;
+}
+
+.choose-option-card-title span {
+  color: #ffffff;
+}
+
+.choose-option-card-desc {
+  font-family: var(--popins);
+  font-size: 15px;
+  line-height: 1.5;
+  font-style: italic;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.choose-option-card-desc span {
+  color: #ff7505;
+}
+
+.choose-option-card-action button {
+  background-color: #05233c;
+  color: #ffffff;
+  border: 3px solid #5ce1e6;
+  border-radius: 28px;
+  padding: 6px 22px;
+  font-family: shrikhand;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.choose-option-card-action button:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 18px rgba(92, 225, 230, 0.3);
+}
+
+.choose-option-yearly-card {
+  width: min(580px, 100%);
+  position: relative;
+  border: 4px solid #8a098a;
+  border-radius: 24px;
+  background-color: transparent;
+  padding: 16px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.choose-option-yearly-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: shrikhand;
+  font-size: clamp(20px, 2.6vw, 30px);
+  color: #ffffff;
+  text-shadow: 0 5px 8px rgba(0, 0, 0, 0.45);
+}
+
+.choose-option-yearly-title span {
+  color: #ff7505;
+  font-style: italic;
+}
+
+.choose-option-sword {
+  width: 34px;
+  transform: rotate(-18deg);
+}
+
+.choose-option-yearly-subtitle {
+  font-family:shrikhand;
+  font-size: 20px;
+  color: #5ce1e6;
+  text-shadow: 0 5px 8px rgba(0, 0, 0, 0.45);
+}
+
+.choose-option-yearly-subtitle span {
+  color: #ffffff;
+}
+
+.choose-option-yearly-desc {
+  font-family: var(--popins);
+  font-size: 15px;
+  line-height: 1.5;
+  font-style: italic;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.choose-option-card-action--purple button {
+  border-color: #8a098a;
+}
+
+.choose-option-card-action--purple button:hover {
+  box-shadow: 0 10px 18px rgba(219, 92, 0, 0.25);
+}
+
+@media (max-width: 980px) {
+  .choose-option-root {
+    padding: 40px 20px 50px;
+    box-sizing: border-box;
+  }
+
+  .choose-option-wrap {
+    gap: 24px;
+  }
+
+  .choose-option-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .choose-option-card,
+  .choose-option-yearly-card {
+    width: 100%;
+  }
+
+  .choose-option-yearly-title {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .choose-option-root {
+    padding: 20px 12px 10px;
+  }
+
+  .choose-option-wrap {
+    gap: 20px;
+  }
+
+  .choose-option-card {
+    padding: 14px 16px 18px;
+  }
+
+  .choose-option-grid {
+    gap: 14px;
+  }
+
+  .choose-option-card-action button,
+  .choose-option-card-action--purple button {
+    font-size: 16px;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .choose-option-count {
+    font-size: 34px;
+  }
+
+  .choose-option-yearly-card {
+    padding: 14px 16px 18px;
+  }
+
+  .choose-option-yearly-title {
+    font-size: 22px;
+  }
+
+  .choose-option-yearly-subtitle {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .choose-option-title {
+    font-size: 20px;
+  }
+
+  .choose-option-card-title {
+    font-size: 20px;
+  }
+
+  .choose-option-card-desc,
+  .choose-option-yearly-desc {
+    font-size: 14px;
+  }
+
+  .choose-option-sword {
+    width: 28px;
+  }
+}

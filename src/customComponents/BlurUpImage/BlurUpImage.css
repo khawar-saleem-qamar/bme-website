@@ -1,0 +1,268 @@
+.blur-up-image {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #05233c;
+}
+
+.blur-up-image__screen {
+  position: absolute;
+  inset: -12%;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 30% 40%,
+      rgba(68, 96, 255, 0.28) 0%,
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 70% 60%,
+      rgba(255, 117, 5, 0.18) 0%,
+      transparent 50%
+    ),
+    linear-gradient(
+      115deg,
+      #041828 0%,
+      #0a3558 42%,
+      #05233c 58%,
+      #0b2f4d 100%
+    );
+  background-size: 100% 100%, 100% 100%, 220% 100%;
+  filter: blur(18px);
+  transform: scale(1.08);
+  opacity: 1;
+  transition: opacity 0.45s ease;
+  animation: blur-up-screen-drift 1.6s ease-in-out infinite;
+}
+
+.blur-up-image.is-loaded .blur-up-image__screen {
+  opacity: 0;
+  animation: none;
+}
+
+.blur-up-image__img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 1px;
+  box-sizing: border-box;
+  opacity: 0;
+  filter: blur(22px);
+  transform: scale(1.08);
+  transition:
+    opacity 0.45s ease,
+    filter 0.55s ease,
+    transform 0.55s ease;
+}
+
+.blur-up-image[data-object-fit="contain"] .blur-up-image__img {
+  object-fit: contain;
+}
+
+.blur-up-image[data-object-fit="fill"] .blur-up-image__img {
+  object-fit: fill;
+}
+
+.blur-up-image__img.is-loaded {
+  opacity: 1;
+  filter: none;
+  transform: scale(1);
+}
+
+/* Course / device ImageDialog: fill the dialog image pane */
+.blur-up-image.blur-up-image--dialog {
+  border-radius: 8px;
+  box-shadow: 0px 0px 2px 3px #8c00ff;
+  border: 2px solid white;
+  background-color: #001a2e;
+}
+
+@media (max-width: 900px) {
+  .blur-up-image.blur-up-image--dialog {
+    position: relative;
+    inset: auto;
+    width: 100%;
+    height: auto;
+    min-height: 120px;
+    display: block;
+    overflow: visible;
+  }
+
+  .blur-up-image.blur-up-image--dialog .blur-up-image__img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    max-height: min(58vh, 520px);
+    object-fit: contain;
+    padding: 0;
+  }
+
+  .blur-up-image.blur-up-image--dialog.is-loaded {
+    min-height: 0;
+  }
+
+  .blur-up-image.blur-up-image--dialog .blur-up-image__screen {
+    min-height: 120px;
+  }
+
+  .blur-up-image.blur-up-image--dialog.is-loaded .blur-up-image__screen {
+    min-height: 0;
+  }
+}
+
+.blur-up-image.blur-up-image--dialog .blur-up-image__img {
+  padding: 0;
+  border-radius: 5px;
+}
+
+/* Intrinsic: image sets height (BMEssence troubleshooting thumbs) */
+.blur-up-image.blur-up-image--intrinsic {
+  position: relative;
+  inset: auto;
+  height: auto;
+  min-height: 0;
+  display: block;
+}
+
+.blur-up-image.blur-up-image--intrinsic .blur-up-image__screen {
+  min-height: 140px;
+}
+
+.blur-up-image.blur-up-image--intrinsic.is-loaded .blur-up-image__screen {
+  min-height: 0;
+}
+
+.blur-up-image.blur-up-image--intrinsic .blur-up-image__img {
+  height: auto;
+  object-fit: unset;
+  padding: 0;
+  transform: none;
+}
+
+.blur-up-image.blur-up-image--intrinsic .blur-up-image__img:not(.is-loaded) {
+  /* Keep layout space while still blurred */
+  min-height: 140px;
+}
+
+/* Home hero carousel: fill the stage edge-to-edge (no letterbox gaps) */
+.blur-up-image.blur-up-image--carousel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  display: block;
+  background-color: #001221;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+  transition: opacity 0.28s ease;
+}
+
+.blur-up-image.blur-up-image--carousel.is-active-slide {
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+.blur-up-image.blur-up-image--carousel .blur-up-image__screen {
+  border-radius: 0;
+}
+
+.blur-up-image.blur-up-image--carousel .blur-up-image__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  /* Stretch to the fixed large frame — no letterbox gaps, no edge crop */
+  object-fit: fill;
+  object-position: center center;
+  padding: 0;
+  filter: blur(10px);
+  transform: scale(1.02);
+  transition:
+    opacity 0.28s ease,
+    filter 0.32s ease,
+    transform 0.32s ease;
+}
+
+.blur-up-image.blur-up-image--carousel .blur-up-image__img.is-loaded {
+  filter: none;
+  transform: scale(1);
+}
+
+.blur-up-image.blur-up-image--carousel .blur-up-image__img.is-loaded {
+  filter: none;
+  transform: scale(1);
+}
+
+/* Course / device introduction carousel: fill the slide pane */
+.blur-up-image.blur-up-image--intro-slide {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  border: none;
+  box-shadow: none;
+  border-radius: 4px;
+  background-color: #001a2e;
+  pointer-events: none;
+}
+
+.blur-up-image.blur-up-image--intro-slide-main {
+  z-index: 2;
+  background-color: transparent;
+  pointer-events: auto;
+}
+
+.blur-up-image.blur-up-image--intro-slide .blur-up-image__screen {
+  border-radius: 4px;
+}
+
+.blur-up-image.blur-up-image--intro-slide .blur-up-image__img {
+  transform: none;
+  object-fit: fill;
+}
+
+.blur-up-image.blur-up-image--intro-slide-main .blur-up-image__img.is-loaded {
+  border: 3px solid white;
+  box-shadow: 0px 0px 4px 2px #0090ff;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+
+@keyframes blur-up-screen-drift {
+  0% {
+    background-position: 0% 50%, 0% 50%, 0% 50%;
+  }
+  50% {
+    background-position: 0% 50%, 0% 50%, 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%, 0% 50%, 0% 50%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blur-up-image__screen {
+    animation: none;
+  }
+
+  .blur-up-image__img {
+    transition: opacity 0.2s ease;
+    filter: none;
+    transform: none;
+  }
+}

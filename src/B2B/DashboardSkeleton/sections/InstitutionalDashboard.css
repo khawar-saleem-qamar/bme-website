@@ -1,0 +1,1136 @@
+/* Institutional Dashboard – enterprise/advanced only. Uses userDashboard classes; this file adds layout overrides. */
+
+.institutionalDashboard__loading {
+  padding: 40px 20px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: Poppins, sans-serif;
+}
+
+.institutionalDashboard__skeletonNum {
+  opacity: 0.7;
+  min-width: 1ch;
+}
+
+/* Shimmer effect inside row 1 boxes (loading state) */
+.institutionalDashboard__row1Shimmer {
+  width: 56px;
+  height: 32px;
+  margin-top: 10px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.institutionalDashboard__row1Box .userDashboardTrendingCont .institutionalDashboard__row1Shimmer.shimmer {
+  background: linear-gradient(to right, #1a2a44 8%, #2f3d54 18%, #1a2a44 33%);
+  background-size: 800px 104px;
+  animation: institutionalDashboardShimmer 1.5s infinite linear;
+}
+
+@keyframes institutionalDashboardShimmer {
+  0% {
+    background-position: -468px 0;
+  }
+  100% {
+    background-position: 468px 0;
+  }
+}
+
+.institutionalDashboard__license {
+  margin-bottom: 12px;
+}
+
+.institutionalDashboard__trendingPlaceholder {
+  min-height: 145px;
+  background: transparent;
+}
+
+/* Row 1: four equal boxes */
+.userDashboardTrendingNow--four {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.userDashboardTrendingNow--four .institutionalDashboard__row1Box {
+  flex: 1 1 calc(25% - 9px);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.userDashboardTrendingNow--four .institutionalDashboard__row1Box .userDashboardTrendingCont {
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.userDashboardTrendingNow--four .institutionalDashboard__row1Box .userDashboardTrendingCont p:nth-child(2) {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--secondColor, #4460ff);
+  margin-top: 8px;
+}
+
+/* Row 3: three equal sections + margin-top from row 2 */
+.userDashboardTrendingNow--three {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.userDashboardTrendingNow--three .institutionalDashboard__thirdBox {
+  flex: 1;
+  min-width: calc(33.333% - 8px);
+  box-sizing: border-box;
+}
+
+.institutionalDashboard__cardContent {
+  padding: 16px 18px;
+  min-height: 200px;
+  box-sizing: border-box;
+}
+
+.institutionalDashboard__metricValue {
+  font-family: Julee, cursive;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--secondColor, #4460ff);
+  margin-bottom: 4px;
+}
+
+.institutionalDashboard__metricLabel {
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 12px;
+}
+
+.institutionalDashboard__recentList,
+.institutionalDashboard__rankList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.institutionalDashboard__recentList li,
+.institutionalDashboard__rankList li {
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.institutionalDashboard__analyticsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-content: start;
+}
+
+.institutionalDashboard__miniMetric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  background: rgba(68, 96, 255, 0.08);
+  border-radius: 8px;
+  border: 1px solid rgba(68, 96, 255, 0.2);
+}
+
+.institutionalDashboard__miniValue {
+  font-family: Julee, cursive;
+  font-size: 22px;
+  color: var(--secondColor, #4460ff);
+}
+
+.institutionalDashboard__miniLabel {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 2px;
+}
+
+.institutionalDashboard__empty {
+  margin: 0;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.institutionalDashboard__licenseText {
+  font-size: 14px !important;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.institutionalDashboard__row4Shimmer {
+  display: inline-block;
+  width: 80px;
+  height: 14px;
+  border-radius: 4px;
+  vertical-align: middle;
+}
+
+.institutionalDashboard__rankListShimmer .institutionalDashboard__row4Shimmer:last-child {
+  width: 48px;
+  margin-left: 8px;
+}
+
+.institutionalDashboard__row4Shimmer.shimmer {
+  background: linear-gradient(to right, #1a2a44 8%, #2f3d54 18%, #1a2a44 33%);
+  background-size: 800px 104px;
+  animation: institutionalDashboardShimmer 1.5s infinite linear;
+}
+
+@media (max-width: 900px) {
+  .userDashboardTrendingNow--four .institutionalDashboard__row1Box {
+    flex: 1 1 calc(50% - 6px);
+  }
+
+  .userDashboardTrendingNow--three .institutionalDashboard__thirdBox {
+    flex: 1 1 calc(50% - 6px);
+    min-width: calc(50% - 6px);
+  }
+}
+
+@media (max-width: 500px) {
+  .userDashboardTrendingNow--four .institutionalDashboard__row1Box {
+    flex: 1 1 100%;
+  }
+
+  .userDashboardTrendingNow--three .institutionalDashboard__thirdBox {
+    flex: 1 1 100%;
+    min-width: 100%;
+  }
+}
+
+/* ——— Role-based platform / professor dashboard ——— */
+.instDash__section--details {
+  margin-top: 28px;
+}
+
+.instDash {
+  width: 100%;
+  padding: 0 0 40px;
+  box-sizing: border-box;
+  color: var(--text, #f0f4f8);
+}
+
+.instDash__header {
+  margin-bottom: 22px;
+}
+
+.instDash__title {
+  margin: 0 0 6px;
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--text, #f0f4f8);
+}
+
+.instDash__subtitle {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--text-soft, rgba(255, 255, 255, 0.7));
+  max-width: 720px;
+}
+
+.instDash__loading {
+  padding: 48px 20px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.instDash__empty {
+  padding: 18px 16px;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+}
+
+.instDash__muted {
+  display: block;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin-top: 2px;
+}
+
+.instDash__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.instDash__statCard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: 1px solid var(--border, #1e3a5a);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  min-height: 84px;
+}
+
+.instDash__statLabel {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.instDash__statValue {
+  font-size: 1.35rem;
+  font-weight: 650;
+  color: var(--secondColor, #4460ff);
+  line-height: 1.2;
+}
+
+.instDash__statSub {
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.instDash__section {
+  margin-bottom: 36px;
+}
+
+.instDash__sectionTitle {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.instDash__sectionHint {
+  margin: 0 0 14px;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.instDash__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.instDash__chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  max-width: 260px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+}
+
+.instDash__chip:hover {
+  border-color: rgba(68, 96, 255, 0.55);
+  transform: translateY(-1px);
+}
+
+.instDash__chip--active {
+  border-color: var(--secondColor, #4460ff);
+  background: rgba(68, 96, 255, 0.18);
+  box-shadow: 0 0 0 1px rgba(68, 96, 255, 0.35);
+}
+
+.instDash__chipTitle {
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+}
+
+.instDash__chipMeta {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.instDash__chip .courseConfig__statusBadge {
+  margin-top: 2px;
+}
+
+/* Professor dashboard: refined layout without changing card colors/borders/shadows */
+.instDash--professor {
+  --professor-section-gap: 34px;
+  max-width: 1380px;
+  margin: 0 auto;
+  font-family: Poppins, sans-serif;
+}
+
+.instDash--professor button,
+.instDash--professor p,
+.instDash--professor span {
+  font-family: Poppins, sans-serif;
+}
+
+.instDash--professor .instDash__title,
+.instDash--professor .instDash__sectionHeading h2,
+.instDash--professor .instDash__selectedHeader h2,
+.instDash--professor .userDashboardTrendingCont > p:first-of-type,
+.instDash--professor .userDashboardSavedDevicesBoxHeading > p:first-child {
+  font-family: Shrikhand, cursive;
+  font-weight: 400;
+}
+
+.instDash__professorHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 10px 2px 24px;
+  margin-bottom: 24px;
+}
+
+.instDash__eyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--secondColor, #4460ff);
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.instDash__professorHeader .instDash__title {
+  margin-bottom: 8px;
+  font-size: clamp(1.7rem, 2.5vw, 2.2rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.instDash__professorHeader .instDash__subtitle {
+  max-width: 620px;
+}
+
+.instDash__courseCount {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex: 0 0 auto;
+  padding: 4px 0;
+}
+
+.instDash__materialStats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+.instDash__materialStat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 72px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.instDash__materialStat strong {
+  color: var(--secondColor, #4460ff);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.instDash__materialStat span {
+  color: var(--text-soft, rgba(255, 255, 255, 0.7));
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-align: center;
+}
+
+.instDash__materialTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.instDash__materialTab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.instDash__materialTab:hover {
+  border-color: rgba(68, 96, 255, 0.45);
+}
+
+.instDash__materialTab--active {
+  border-color: var(--secondColor, #4460ff);
+  background: rgba(68, 96, 255, 0.16);
+  color: #f0f4f8;
+}
+
+.instDash__materialTab--course.instDash__materialTab--active {
+  border-color: rgba(56, 189, 248, 0.65);
+  background: rgba(56, 189, 248, 0.12);
+}
+
+.instDash__materialTab--device.instDash__materialTab--active {
+  border-color: rgba(34, 197, 94, 0.55);
+  background: rgba(34, 197, 94, 0.1);
+}
+
+.instDash__materialTab--bmessence.instDash__materialTab--active {
+  border-color: rgba(167, 139, 250, 0.55);
+  background: rgba(167, 139, 250, 0.1);
+}
+
+.instDash__materialTabCount {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.28);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.instDash__empty--tab {
+  margin: 8px 0 0;
+  padding: 18px 16px;
+  border-radius: 12px;
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.instDash__courseCount strong {
+  color: var(--secondColor, #4460ff);
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.instDash__courseCount span {
+  max-width: 90px;
+  color: var(--text-soft, rgba(255, 255, 255, 0.7));
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.instDash__courseSelector {
+  margin-bottom: var(--professor-section-gap);
+}
+
+.instDash__sectionHeading,
+.instDash__selectedHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 14px;
+}
+
+.instDash__sectionHeading h2,
+.instDash__selectedHeader h2 {
+  margin: 0;
+  color: var(--text, #f0f4f8);
+  font-size: 1.08rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.instDash__selectedHeader h2 {
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
+  letter-spacing: -0.015em;
+}
+
+.instDash__sectionHeading p {
+  margin: 4px 0 0;
+  color: var(--text-soft, rgba(255, 255, 255, 0.65));
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.instDash__selectionHint,
+.instDash__selectedMeta {
+  flex: 0 0 auto;
+  color: var(--text-soft, rgba(255, 255, 255, 0.6));
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.instDash--professor .instDash__chips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  align-items: stretch;
+  gap: 12px;
+  margin-bottom: 0;
+}
+
+.instDash--professor .instDash__chip {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  max-width: none;
+  min-height: 74px;
+  padding: 12px 13px;
+}
+
+.instDash--professor .instDash__chip:hover {
+  transform: translateY(-2px);
+}
+
+.instDash--professor .instDash__chip:focus-visible {
+  outline: 2px solid var(--secondColor, #4460ff);
+  outline-offset: 3px;
+}
+
+.instDash__chipIndex {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: var(--text-soft, rgba(255, 255, 255, 0.65));
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.instDash__chip--active .instDash__chipIndex {
+  color: var(--secondColor, #4460ff);
+}
+
+.instDash__chipTitleRow,
+.instDash__selectedTitleRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.instDash__chipTitleRow .instDash__chipTitle,
+.instDash__selectedTitleRow h2,
+.instDash__selectedTitleRow h3 {
+  min-width: 0;
+}
+
+.instDash__materialTypeBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  white-space: nowrap;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(15, 23, 42, 0.55);
+  color: #e2e8f0;
+}
+
+.instDash__materialTypeBadge--course {
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.instDash__materialTypeBadge--device {
+  color: #86efac;
+  border-color: rgba(34, 197, 94, 0.45);
+}
+
+.instDash__materialTypeBadge--bmessence {
+  color: #c4b5fd;
+  border-color: rgba(167, 139, 250, 0.45);
+}
+
+.instDash__selectedHeader--inline {
+  margin: 0 0 18px;
+}
+
+.instDash__selectedHeader--inline h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--text, #f0f4f8);
+}
+
+.instDash__chipContent {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 5px;
+}
+
+.instDash--professor .instDash__chipTitle {
+  display: block;
+  max-width: 100%;
+  font-size: 0.86rem;
+  line-height: 1.25;
+}
+
+.instDash__chipStatus {
+  align-self: center;
+}
+
+.instDash__chipStatus .courseConfig__statusBadge {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.instDash__selectedCourse {
+  animation: instDashProfessorReveal 0.28s ease-out;
+}
+
+.instDash__selectedHeader {
+  margin-bottom: 17px;
+}
+
+.instDash--professor .userDashboardTrendingNow--four {
+  align-items: stretch;
+  margin-bottom: var(--professor-section-gap);
+}
+
+.instDash--professor .institutionalDashboard__row1Box {
+  min-height: 132px;
+}
+
+.instDash--professor .institutionalDashboard__row1Box .userDashboardTrendingCont {
+  position: relative;
+  min-height: 100%;
+  padding: 20px 16px;
+  box-sizing: border-box;
+}
+
+.instDash--professor .institutionalDashboard__row1Box .userDashboardTrendingCont p:first-of-type {
+  margin-top: 13px;
+}
+
+.instDash__metricNumber {
+  position: absolute;
+  top: 13px;
+  right: 14px;
+  color: var(--text-soft, rgba(255, 255, 255, 0.35));
+  font-size: 0.63rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.instDash__detailsHeading {
+  margin: 0 0 14px;
+}
+
+.instDash--professor .instDash__professorDetails {
+  align-items: stretch;
+  gap: 16px;
+  margin-top: 0;
+}
+
+.instDash--professor .instDash__professorDetails > * {
+  flex: 1 1 calc(50% - 8px);
+  width: auto;
+  min-width: 260px;
+}
+
+@keyframes instDashProfessorReveal {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.instDash__table {
+  font-size: 0.88rem;
+}
+
+.instDash__studentCell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.instDash__activation {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.instDash__activation--on {
+  background: rgba(34, 197, 94, 0.18);
+  color: #86efac;
+}
+
+.instDash__activation--off {
+  background: rgba(148, 163, 184, 0.16);
+  color: #cbd5e1;
+}
+
+@media (max-width: 700px) {
+  .instDash__chip {
+    max-width: 100%;
+    border-radius: 14px;
+  }
+
+  .instDash__chipTitle {
+    max-width: 100%;
+  }
+
+  .instDash__professorHeader,
+  .instDash__sectionHeading,
+  .instDash__selectedHeader {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .instDash__courseCount {
+    align-self: flex-start;
+  }
+
+  .instDash__selectionHint,
+  .instDash__selectedMeta {
+    white-space: normal;
+  }
+
+  .instDash--professor .instDash__chips {
+    grid-template-columns: 1fr;
+  }
+
+  .instDash--professor .instDash__chip {
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+  }
+}
+
+.instDash__detailGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 8px;
+}
+
+/* Browse details: same Saved Devices boxes, made clickable */
+button.userDashboardSavedDevicesBox.instDash__browseBox {
+  display: block;
+  width: 49%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+button.userDashboardSavedDevicesBox.instDash__browseBox:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+button.userDashboardSavedDevicesBox.instDash__browseBox:focus-visible {
+  outline: 2px solid var(--secondColor, #4460ff);
+  outline-offset: 2px;
+}
+
+button.userDashboardSavedDevicesBox.instDash__browseBox:disabled,
+button.userDashboardSavedDevicesBox.instDash__browseBox--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: none;
+}
+
+.instDash__browseCta {
+  margin: 14px 0 0;
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--secondColor, #4460ff);
+}
+
+.instDash__browseRow {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.instDash__browseRow .instDash__browseBox {
+  flex: 1 1 calc(50% - 8px);
+  min-width: 240px;
+  width: auto;
+}
+
+@media (max-width: 900px) {
+  button.userDashboardSavedDevicesBox.instDash__browseBox {
+    width: 100%;
+  }
+}
+
+.instDash__backBtn {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 14px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  cursor: pointer;
+  font-size: 0.88rem;
+}
+
+.instDash__backBtn:hover {
+  border-color: rgba(68, 96, 255, 0.5);
+}
+
+.instDash__searchRow {
+  margin-bottom: 14px;
+}
+
+.instDash__search {
+  width: 100%;
+  max-width: 360px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(0, 0, 0, 0.25);
+  color: #f0f4f8;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+}
+
+.instDash__search:focus {
+  outline: none;
+  border-color: rgba(68, 96, 255, 0.65);
+}
+
+.instDash__pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.instDash__pageMeta {
+  margin: 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.instDash__pageBtns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.instDash__pageBtn {
+  padding: 7px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.instDash__pageBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.instDash__pageNum {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.instDash__linkBtn {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(68, 96, 255, 0.45);
+  background: rgba(68, 96, 255, 0.12);
+  color: #93c5fd;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.instDash__linkBtn:hover {
+  background: rgba(68, 96, 255, 0.22);
+}
+
+.instDash__categoryOverview {
+  margin-bottom: 28px;
+}
+
+.instDash__overviewRow--active {
+  background: rgba(68, 96, 255, 0.1);
+}
+
+.instDash__tabSummaryRow {
+  margin-bottom: 24px;
+}
+
+.instDash__analyticsPanel {
+  margin-top: 28px;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.instDash__analyticsHeader {
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.instDash__analyticsHeaderMain {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.instDash__analyticsThumb {
+  width: 88px;
+  height: 60px;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.instDash__analyticsThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.instDash__analyticsId {
+  margin: 6px 0 0;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.instDash__metaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.instDash__metaCard {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  width: auto;
+  max-width: none !important;
+  word-break: break-all;
+}
+
+.instDash__metaLabel {
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.instDash__metaCard strong {
+  font-size: 0.88rem;
+  color: #f0f4f8;
+  line-height: 1.35;
+}
+
+.instDash__metaList p {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 8px;
+  font-size: 0.82rem;
+}
+
+.instDash__metaList p span {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.instDash__metaList p strong {
+  color: #f0f4f8;
+  text-align: right;
+}
+
+.instDash__detailGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.instDash__kpiRow {
+  margin-bottom: 20px;
+}
+
+.instDash__atRiskBlock {
+  margin-bottom: 24px;
+}
+
+.instDash__backBtn {
+  margin-bottom: 16px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e2e8f0;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.instDash__backBtn:hover {
+  border-color: rgba(68, 96, 255, 0.45);
+}

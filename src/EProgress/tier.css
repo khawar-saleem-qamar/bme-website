@@ -1,0 +1,232 @@
+.acheive_tier_shaper {
+  background-color: #061f3c;
+  width: 100%;
+  max-width: 1700px;
+  padding: 5px;
+  border-radius: 30px;
+  border: 3px solid #8a098a;
+  box-sizing: border-box;
+}
+.acheive_tier_main {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: fit-content;
+  box-sizing: border-box;
+  border: 3px solid #b3bfcb;
+  padding: 20px 40px 30px 40px;
+  border-radius: 42px;
+  background-color: #061f3c;
+  position: relative;
+}
+.golden_tier_border {
+  border-color: #ae6711;
+}
+.gold_tier_text {
+  color: #ae6711 !important;
+}
+.acheive_right_image {
+  position: absolute;
+  top: -19px;
+  right: -13px;
+}
+.platinum_tier_positon {
+  right: -9px;
+  top: -9px;
+}
+.golden_tier_positon {
+  right: -10px;
+  top: -10px;
+}
+.acheive_left_image {
+  position: absolute;
+  top: 28px;
+  left: 45px;
+}
+.dash_position_tier_class {
+  left: 20px;
+}
+.achioeve_left_country {
+  width: 150px;
+  height: 150px;
+}
+.achioeve_left_country img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.acheived_tier_text {
+  font-family: shrikhand;
+  color: #b3bfcb;
+  font-size: 45px;
+  font-weight: 500;
+}
+.acheived_tier_text_achieved {
+  font-family: shrikhand;
+  color: #b3bfcb;
+  font-size: 25px;
+  font-weight: 500;
+}
+.acheive_tier_mained {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.your_journey_begins {
+  color: white;
+  font-family: shrikhand;
+  font-size: 18px;
+  font-weight: 500;
+}
+.siver_dash_status {
+  color: white;
+  font-family: shrikhand;
+  font-size: 22px;
+  font-weight: 500;
+}
+.siver_dash_status span {
+  color: #ff7505;
+}
+.you_now_received {
+  color: white;
+  font-family: Poppins;
+  font-size: 22px;
+  font-weight: 500;
+}
+.you_now_received span {
+  color: #ff7505;
+}
+.and_your_upgrade {
+  color: white;
+  font-family: Poppins;
+  font-size: 14px;
+  font-weight: 500;
+}
+/* .gold_tier_text_change {
+  font-size: 16px;
+} */
+.gold_tier_text_change span {
+  color: #ae6711 !important;
+}
+.received_golder_tier span {
+  color: #ae6711 !important;
+}
+.platinum_color span {
+  color: #6fccef !important;
+}
+.platinum_tier_border {
+  border-color: #6fccef !important;
+}
+.platinum_text_change span,
+.received_platinum_tier span {
+  color: #6fccef !important;
+}
+.platinum_tier_text {
+  color: #6fccef;
+}
+.platinum_tier_text {
+  color: #6fccef !important;
+}
+.and_your_upgrade span {
+  color: #b3bfcb;
+}
+.siver_dash_status_mained {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.continue_trier_learning {
+  font-family: shrikhand;
+  color: #b3bfcb;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.acheive_tier_clip {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: center;
+}
+.dash_color_gold span {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .acheive_tier_main {
+    padding: 16px 14px 20px;
+    border-radius: 24px;
+    overflow: hidden;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .acheive_tier_shaper {
+    border-radius: 20px;
+    padding: 4px;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .achioeve_left_country {
+    width: 96px;
+    height: 96px;
+  }
+
+  .acheive_left_image {
+    left: 12px;
+    top: 12px;
+  }
+
+  .acheive_right_image {
+    right: 0;
+    top: -8px;
+    max-width: 72px;
+  }
+
+  .acheive_right_image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .acheived_tier_text {
+    font-size: 28px;
+  }
+
+  .acheived_tier_text_achieved {
+    font-size: 18px;
+  }
+
+  .you_now_received,
+  .siver_dash_status {
+    font-size: 16px;
+  }
+
+  .acheive_tier_clip {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .acheive_tier_main {
+    padding: 14px 12px 16px;
+  }
+
+  .acheived_tier_text {
+    font-size: 24px;
+  }
+
+  .acheived_tier_text_achieved {
+    font-size: 16px;
+  }
+
+  .achioeve_left_country {
+    width: 72px;
+    height: 72px;
+  }
+
+  .acheive_right_image {
+    max-width: 56px;
+  }
+}

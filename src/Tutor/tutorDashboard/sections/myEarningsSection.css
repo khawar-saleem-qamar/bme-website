@@ -1,0 +1,1056 @@
+/* My Earnings — Active Cohorts + Earnings Over Time */
+
+.myEarningsSection {
+    width: 100%;
+    padding-bottom: 32px;
+    position: relative;
+}
+
+.myEarningsHeaderRow {
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 90px;
+}
+
+.myEarningsHeaderCenter {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.myEarningsHeaderCenter h2 {
+    font-size: 30px;
+}
+
+.myEarningsLead {
+    margin-top: 8px;
+    font-size: 18px;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic;
+}
+
+.myEarningsManageBtn {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-size: 17px;
+    color: #fff;
+    background-color: transparent;
+    border: 3px solid #fff;
+    border-radius: 10px;
+    padding: 4px 18px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: border-color 0.2s ease;
+    z-index: 2;
+}
+
+.myEarningsManageBtn:hover {
+    border-color: #016efd;
+}
+
+.myEarningsTabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+    width: 100%;
+}
+
+.myEarningsTab {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 18px;
+    color: #fff;
+    background-color: #041d32;
+    border-radius: 10px;
+    padding: 5px 24px;
+    cursor: pointer;
+    border-width: 2px;
+    border-style: solid;
+    transition: background-color 0.2s ease;
+}
+
+.myEarningsTab--orange {
+    border-color: var(--secondColor);
+}
+
+.myEarningsTab--blue {
+    border-color: #016efd;
+}
+
+.myEarningsPanel {
+    width: 100%;
+    margin-top: 28px;
+    border-radius: 12px;
+    background-color: #03182a;
+    box-sizing: border-box;
+    padding: 20px 24px ;
+    padding-bottom: 30px;
+}
+
+.myEarningsPanelTitle {
+    margin: 0 0 28px;
+    font-family: Shrikhand, cursive;
+    margin-bottom: 20px !important;
+    font-weight: 300;
+    font-size: 28px;
+    text-align: center;
+    color: #fff;
+}
+
+.myEarningsCohortCards {
+    display: flex;
+    justify-content: center;
+    gap: 34px;
+    width: 100%;
+}
+
+.myEarningsCohortCard {
+    border: 2px solid #8a098a;
+    border-radius: 16px;
+    background-color: #041d32;
+    padding: 20px 20px 17px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    min-width: 450px;
+    width: fit-content;
+}
+
+.myEarningsCardTitle {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.myEarningsCardTitle--mri {
+    color: var(--secondColor) !important;
+}
+
+.myEarningsCardTitle--therapeutic {
+    color: #016efd !important;
+}
+
+.myEarningsCardDate,
+.myEarningsCardPayout {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 15px;
+    color: #fff;
+    line-height: 1.35;
+}
+
+.myEarningsCardEnrolled {
+    margin: 4px 0 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 15px;
+    color: #fff;
+}
+
+.myEarningsCardEnrolledNum--mri {
+    color: var(--secondColor);
+    font-weight: 700;
+}
+
+.myEarningsCardEnrolledNum--therapeutic {
+    color: #016efd !important;
+    font-weight: 700;
+}
+
+.myEarningsCardTotal {
+    margin: 15px 0 !important;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-size: 22px;
+    font-style: italic;
+    color: #fff;
+    line-height: 1.1;
+}
+
+.myEarningsCardStatus {
+    margin-top: 8px;
+    width: 100%;
+    text-align: center;
+}
+
+.myEarningsCardStatusLabel {
+    margin: 0;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic !important;
+    font-size: 16px;
+    color: #fff;
+}
+
+.myEarningsCardStatusMain {
+    margin: 4px 0 0;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic !important;
+    font-size: 16px;
+    line-height: 1.35;
+}
+
+.myEarningsCardStatusSub {
+    margin: 2px 0 0;
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic !important;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+.myEarningsCardStatus--pending .myEarningsCardStatusMain {
+    color: #fff;
+}
+
+.myEarningsCardStatus--confirmed .myEarningsCardStatusMain,
+.myEarningsCardStatus--confirmed .myEarningsCardStatusSub {
+    color: #4ca626;
+}
+
+.myEarningsEmpty {
+    margin: 0;
+    text-align: center;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 16px;
+    color: #fff;
+    padding: 16px 8px;
+}
+
+/* —— Earnings Over Time chart —— */
+
+.myEarningsPanel--chart {
+    padding: 28px 20px 24px;
+}
+
+.myEarningsTotalToDate {
+    margin: 20px 0;
+    margin-bottom: 30px !important;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20px;
+    color: #fff;
+    text-align: center;
+}
+
+.myEarningsTotalToDate span {
+    color: var(--secondColor);
+    font-weight: 300;
+}
+
+.myEarningsChart {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    min-height: 280px;
+}
+
+.myEarningsChartYAxis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-shrink: 0;
+    padding-bottom: 28px;
+    min-width: 44px;
+}
+
+.myEarningsChartYAxis span {
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    color: #fff;
+    text-align: right;
+    line-height: 1;
+}
+
+.myEarningsChartBody {
+    flex: 1;
+    position: relative;
+    min-width: 0;
+}
+
+.myEarningsChartGrid {
+    position: absolute;
+    inset: 0 0 28px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.myEarningsChartGridLine {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(10, 44, 73, 0.9);
+}
+
+.myEarningsChartBars {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    height: 252px;
+    padding-bottom: 0;
+    box-sizing: border-box;
+}
+
+
+.myEarningsChartBarCol {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    min-width: 0;
+    margin-bottom: -30px;
+}
+
+.myEarningsChartBarTrack {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.myEarningsChartBar {
+    width: 100%;
+    background: #006efd;
+    border-radius: 8px 8px 0px 0px;
+    min-height: 4px;
+    transition: height 0.3s ease;
+    cursor: pointer;
+}
+
+.myEarningsChartMonth {
+    margin-top: 8px;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    color: #fff !important;
+    text-align: center;
+}
+
+.myEarningsChartFooter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+    padding-top: 8px;
+    width: 100%;
+}
+
+.myEarningsChartFooter p {
+    margin: 0;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    color: #fff;
+}
+
+.myEarningsChartFooter span {
+    color: var(--secondColor);
+}
+
+@media (max-width: 900px) {
+    .myEarningsSection {
+        /* avoid flex-item collapse from overflow-x:hidden → overflow-y:auto */
+        overflow-x: clip;
+        overflow-y: visible;
+    }
+
+    .myEarningsHeaderRow {
+        min-height: auto;
+        height: auto;
+        flex-shrink: 0;
+        gap: 10px;
+        align-items: center;
+        overflow: visible;
+        margin-bottom: 4px;
+    }
+
+    .myEarningsHeaderCenter {
+        flex-shrink: 0;
+        width: 100%;
+    }
+
+    .myEarningsManageBtn {
+        position: static !important;
+        top: auto;
+        right: auto;
+        align-self: center;
+        margin-top: 4px;
+        margin-bottom: 4px;
+        white-space: normal;
+        text-align: center;
+        flex-shrink: 0;
+        z-index: 1;
+    }
+
+    .myEarningsCohortCards {
+        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .myEarningsCohortCard {
+        min-width: 0;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .myEarningsCardTotal {
+        font-size: 24px;
+    }
+
+    .myEarningsChartBars {
+        height: 220px;
+    }
+
+    .myEarningsChartFooter {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .payoutSetupBanner {
+        position: relative;
+        z-index: 0;
+        flex-direction: column;
+        align-items: stretch;
+        flex-shrink: 0;
+        margin-top: 16px;
+    }
+
+    .payoutSetupBannerBtn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .payoutSummaryStrip {
+        flex-shrink: 0;
+    }
+
+    .payoutSummaryCard {
+        min-width: 0;
+        flex: 1 1 100%;
+    }
+
+    .myEarningsTabs {
+        flex-shrink: 0;
+    }
+}
+
+/* —— Payout setup banner —— */
+
+.payoutSetupBanner {
+    margin-top: 22px;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    background: #041d32;
+    border: 2px solid var(--secondColor);
+    border-radius: 12px;
+    padding: 16px 20px;
+}
+
+.payoutSetupBannerText {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.payoutSetupBannerText strong {
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    color: #fff;
+}
+
+.payoutSetupBannerText span {
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    color: #ffd9b0;
+    max-width: 640px;
+}
+
+.payoutSetupBannerBtn {
+    flex-shrink: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 15px;
+    color: #fff;
+    background: var(--secondColor);
+    border: none;
+    border-radius: 10px;
+    padding: 9px 20px;
+    cursor: pointer;
+}
+
+/* —— Payout summary strip —— */
+
+.payoutSummaryStrip {
+    margin-top: 22px;
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.payoutSummaryCard {
+    flex: 1;
+    min-width: 240px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    background-color: #03182a;
+    border: 2px solid #0a2c49;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.payoutSummaryCard--pending {
+    border-color: var(--secondColor);
+}
+
+.payoutSummaryCard--paid {
+    border-color: #4ca626;
+}
+
+.payoutSummaryLabel {
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    color: #cfe2f5;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.payoutSummaryValue {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 28px;
+    color: #fff;
+}
+
+.payoutSummaryHint {
+    font-family: Poppins, sans-serif;
+    font-style: italic;
+    font-size: 12px;
+    color: #8fb2d4;
+}
+
+/* —— Manage payout modal —— */
+
+.payoutModalOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(1, 10, 20, 0.78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.payoutModal {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    background-color: #041d32;
+    border: 2px solid #0a2c49;
+    border-radius: 16px;
+    padding: 28px 26px;
+    box-sizing: border-box;
+}
+
+.payoutModalClose {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.payoutModalTitle {
+    margin: 0 0 10px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 24px;
+    color: #fff;
+}
+
+.payoutModalLead {
+    margin: 0 0 18px;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #cfe2f5;
+}
+
+.payoutModalState {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+}
+
+.payoutModalStateDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.payoutModalState--ready {
+    color: #4ca626;
+    background: rgba(76, 166, 38, 0.12);
+}
+
+.payoutModalState--pending {
+    color: var(--secondColor);
+    background: rgba(219, 92, 0, 0.12);
+}
+
+.payoutModalState--none {
+    color: #8fb2d4;
+    background: rgba(143, 178, 212, 0.12);
+}
+
+.payoutModalNote {
+    margin: 0 0 14px;
+    font-family: Poppins, sans-serif;
+    font-style: italic;
+    font-size: 13px;
+    color: #ffd9b0;
+}
+
+.payoutModalError {
+    margin: 0 0 14px;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    color: #ff8080;
+}
+
+.payoutModalCta {
+    width: 100%;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 17px;
+    color: #fff;
+    background: var(--secondColor);
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.payoutModalCta:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* —— Previous payouts table —— */
+
+.previousPayoutsTableWrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.previousPayoutsTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Poppins, sans-serif;
+}
+
+.previousPayoutsTable th,
+.previousPayoutsTable td {
+    text-align: left;
+    padding: 12px 14px;
+    color: #fff;
+    font-size: 14px;
+    border-bottom: 1px solid #0a2c49;
+}
+
+.previousPayoutsTable th {
+    font-weight: 600;
+    color: #8fb2d4;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+}
+
+.previousPayoutsSlipNo {
+    font-family: monospace;
+    color: var(--secondColor);
+}
+
+.previousPayoutsViewBtn {
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #016efd;
+    border-radius: 8px;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+/* —— Transfer slip —— */
+
+.payoutSlip {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    background: #ffffff;
+    color: #0a2c49;
+    border-radius: 14px;
+    padding: 30px 32px;
+    box-sizing: border-box;
+}
+
+.payoutSlip .payoutModalClose {
+    color: #0a2c49;
+}
+
+.payoutSlipHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    border-bottom: 2px solid #eef2f6;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+}
+
+.payoutSlipBrand {
+    font-family: Shrikhand, cursive;
+    font-size: 26px;
+}
+
+.payoutSlipBrandBme {
+    color: #041d32;
+}
+
+.payoutSlipBrandRest {
+    color: var(--secondColor);
+}
+
+.payoutSlipMeta {
+    text-align: right;
+}
+
+.payoutSlipTitle {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #6b7c8c;
+}
+
+.payoutSlipNumber {
+    margin: 2px 0 0;
+    font-family: monospace;
+    font-size: 16px;
+    font-weight: 700;
+    color: #041d32;
+}
+
+.payoutSlipRows {
+    margin-bottom: 18px;
+}
+
+.payoutSlipRow {
+    display: flex;
+    justify-content: space-between;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    padding: 5px 0;
+    color: #41566a;
+}
+
+.payoutSlipMono {
+    font-family: monospace;
+    word-break: break-all;
+    max-width: 60%;
+    text-align: right;
+}
+
+.payoutSlipTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 18px;
+}
+
+.payoutSlipTable th,
+.payoutSlipTable td {
+    text-align: left;
+    padding: 8px 10px;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    border-bottom: 1px solid #eef2f6;
+    color: #2a3c4d;
+}
+
+.payoutSlipTable th:last-child,
+.payoutSlipTable td:last-child {
+    text-align: right;
+}
+
+.payoutSlipTotal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #041d32;
+    padding-top: 14px;
+    font-family: Shrikhand, cursive;
+    font-size: 20px;
+    color: #041d32;
+}
+
+.payoutSlipPrint {
+    margin-top: 22px;
+    width: 100%;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    background: #041d32;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 18px;
+    cursor: pointer;
+}
+
+@media print {
+    body * {
+        visibility: hidden;
+    }
+    #bmePayoutSlip,
+    #bmePayoutSlip * {
+        visibility: visible;
+    }
+    #bmePayoutSlip {
+        position: absolute;
+        left: 0;
+        top: 0;
+        box-shadow: none;
+    }
+    .payoutSlipNoPrint {
+        display: none !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .myEarningsSection {
+        overflow-x: clip;
+        overflow-y: visible;
+        max-width: 100%;
+        padding-bottom: 20px;
+    }
+
+    .myEarningsHeaderRow {
+        min-height: auto !important;
+        height: auto !important;
+        flex-shrink: 0;
+    }
+
+    .myEarningsHeaderCenter h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .myEarningsLead {
+        font-size: 14px;
+        padding: 0 4px;
+        text-align: center;
+        line-height: 1.35;
+    }
+
+    .myEarningsManageBtn {
+        position: static !important;
+        width: 100%;
+        max-width: 240px;
+        align-self: center;
+        margin: 8px auto 12px;
+        font-size: 15px;
+        padding: 8px 16px;
+        box-sizing: border-box;
+        flex-shrink: 0;
+    }
+
+    .payoutSetupBanner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 14px 12px;
+        margin-top: 12px;
+        flex-shrink: 0;
+    }
+
+    .payoutSetupBannerText strong {
+        font-size: 15px;
+        line-height: 1.3;
+    }
+
+    .payoutSetupBannerText span {
+        font-size: 12px;
+        max-width: 100%;
+        line-height: 1.4;
+    }
+
+    .payoutSetupBannerBtn {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+
+    .payoutSummaryStrip {
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 16px;
+        flex-shrink: 0;
+    }
+
+    .payoutSummaryCard {
+        min-width: 0;
+        width: 100%;
+        padding: 14px 14px;
+    }
+
+    .payoutSummaryValue {
+        font-size: 24px;
+    }
+
+    .myEarningsTabs {
+        gap: 10px;
+        margin-top: 14px;
+        flex-shrink: 0;
+    }
+
+    .myEarningsTab {
+        font-size: 14px;
+        padding: 8px 12px;
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+        line-height: 1.2;
+    }
+
+    .myEarningsPanel {
+        padding: 16px 12px 20px;
+        margin-top: 18px;
+        overflow-x: clip;
+        flex-shrink: 0;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .myEarningsPanelTitle {
+        font-size: 22px;
+        margin-bottom: 16px !important;
+    }
+
+    .myEarningsCohortCard {
+        min-width: 0 !important;
+        width: 100%;
+        max-width: 100%;
+        padding: 16px 14px;
+    }
+
+    .myEarningsChart {
+        min-height: 220px;
+        gap: 6px;
+    }
+
+    .myEarningsChartYAxis {
+        min-width: 32px;
+    }
+
+    .myEarningsChartYAxis span,
+    .myEarningsChartMonth {
+        font-size: 11px;
+    }
+
+    .myEarningsChartBar {
+        max-width: 22px;
+    }
+
+    .myEarningsChartBars {
+        gap: 6px;
+        height: 180px;
+    }
+
+    .payoutModalOverlay {
+        padding: 12px;
+        align-items: flex-start;
+        overflow-y: auto;
+    }
+
+    .payoutModal {
+        padding: 20px 16px;
+        max-height: 92vh;
+        overflow-y: auto;
+    }
+
+    .payoutModalTitle {
+        font-size: 20px;
+        padding-right: 28px;
+    }
+
+    .payoutSlip {
+        padding: 18px 14px;
+    }
+
+    .previousPayoutsTable th,
+    .previousPayoutsTable td {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}

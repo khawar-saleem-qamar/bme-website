@@ -1,0 +1,218 @@
+.navbarHome {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  max-width: min(1361px, 100%);
+  margin-top: 26px;
+  min-height: 100px;
+  box-sizing: border-box;
+  /* background: var(--background); */
+
+}
+.nabarHomeMain {
+  width: 100%;
+  max-width: 1440px;
+  display: flex;
+  justify-content: center;
+}
+.navbarHomeMax {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  height: fit-content;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 400;
+  transition: background 0.3s ease-in-out;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  /* position: fixed;
+    top: 0;
+    z-index: 200; */
+}
+.navbarHomeMax.scrolled {
+  background: var(--background);
+}
+
+/* Shrink header chrome when scrolled (desktop / tablet landscape). */
+.navbarHomeMax.scrolled .navbarHome {
+  margin-top: 10px;
+  min-height: 64px;
+  transition: margin-top 0.3s ease-in-out, min-height 0.3s ease-in-out;
+}
+
+.navbarHomeMax.scrolled .navbar-logo:not(.navbar-logo--scrolled) {
+  /* NavBarImg also toggles --scrolled; keep a fallback shrink via parent. */
+  width: 72px;
+  max-width: 72px;
+}
+.navbarHead {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.navbarMain {
+  margin-bottom: 240px;
+}
+/* .navbarSticky{
+    position: fixed;
+    z-index: 200;
+    top: 0;
+    background-color: grey;
+} */
+
+/* .......Media......... */
+
+@media (max-width: 1300px) {
+  .navbarHead {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .navbarHome {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    padding: 20px;
+    padding-top: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+}
+
+@media (max-width: 1030px) {
+  .navbarHome {
+    align-items: center;
+    min-height: 76px;
+    padding-right: 74px;
+    overflow: visible;
+  }
+
+  /* Let the slide-in drawer escape the short fixed header */
+  .navbarHomeMax,
+  .nabarHomeMain,
+  .navbarHead {
+    overflow: visible;
+  }
+
+  .navbarHomeMax:has(.navbar-right.open) {
+    z-index: 500;
+  }
+}
+
+@media (max-width: 750px) {
+  .navbarHead {
+    width: 100%;
+  }
+
+}
+@media (max-width: 530px) {
+  .navbarMain {
+  margin-bottom: 170px;
+}
+
+}
+
+
+.freeTrialButtonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  overflow: hidden;
+}
+
+/* ── Base button ─────────────────────────────────────── */
+.freeTrialButton {
+  padding:     15px 40px;
+  border-radius: 10px;
+  background:  var(--secondColor);
+  color:       white;
+  cursor:      pointer;
+  font-family: shrikhand;
+  font-size:   20px;
+  font-style:  italic;
+  font-weight: 500;
+  transition:  all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border:      none;
+  outline:     none;
+}
+
+/* ── Hero ── strongest / most prominent ──────────────── */
+.freeTrial-hero {
+   padding:        10px 20px;
+  font-size:      16px;
+  border: 2px solid #9D00FF;
+  background:    #05233c;   /* ← change to your strong color if needed */
+  box-shadow:     0 4px 10px #9D00FF;
+  transform:      scale(1.03);
+}
+
+
+
+/* ── Courses ── slightly calmer than hero ────────────── */
+.freeTrial-courses {
+   padding:        10px 20px;
+  font-size:      16px;
+  border: 2px solid #9D00FF;
+  background:    #05233c;   /* ← change to your strong color if needed */
+  box-shadow:     0 4px 10px #9D00FF;
+  transform:      scale(1.03);
+}
+
+/* ── Device Library ── secondary / cleaner look ──────── */
+.freeTrial-device {
+    padding:        10px 20px;
+  font-size:      16px;
+  border: 2px solid #9D00FF;
+  background:    #05233c;   /* ← change to your strong color if needed */
+  box-shadow:     0 4px 10px #9D00FF;
+  transform:      scale(1.03);
+}
+
+
+
+/* ── Final CTA ── strong but not oversized ───────────── */
+.freeTrial-final {
+  padding:        10px 20px;
+  font-size:      16px;
+  border: 2px solid #9D00FF;
+  background:    #05233c;   /* ← change to your strong color if needed */
+  box-shadow:     0 4px 10px #9D00FF;
+  transform:      scale(1.03);
+}
+
+/* Mobile adjustments ─────────────────────────────────── */
+@media (max-width: 768px) {
+  .freeTrialButton {
+    padding: 12px 30px;
+    font-size: 16px;
+  }
+  .freeTrialButtonContainer {
+    padding: 30px 20px;
+  }
+
+  .freeTrial-hero { padding: 14px 36px; font-size: 18px; }
+  .freeTrial-courses { padding: 11px 32px; font-size: 17px; }
+  .freeTrial-device { padding: 11px 30px; font-size: 16px; }
+  .freeTrial-final { padding: 13px 36px; font-size: 18px; }
+}
+
+@media (max-width: 480px) {
+  .freeTrialButton {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+  .freeTrialButtonContainer {
+    padding: 25px 15px;
+  }
+}

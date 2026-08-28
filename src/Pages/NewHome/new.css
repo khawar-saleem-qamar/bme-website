@@ -1,0 +1,65 @@
+/* New Home only: global `.navbarMain` uses 240px margin for legacy pages; hero needs less gap under fixed nav */
+.navbarMain.new_home_navbar_spacer {
+  margin-bottom: clamp(88px, 18vw, 128px);
+}
+
+@media (max-width: 750px) {
+  .navbarMain.new_home_navbar_spacer {
+    margin-bottom: clamp(72px, 22vw, 100px);
+  }
+}
+
+/* Clip X only on html (the window scroller) + page wrappers.
+   Never set overflow-x on html AND body — that freezes iOS scroll. */
+html.new-home-active {
+  overflow-x: clip;
+  overscroll-behavior-y: auto;
+  background: var(--background);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+body.new-home-active {
+  overflow-x: visible;
+  overflow-y: visible;
+  overscroll-behavior-y: auto;
+  background: var(--background);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+}
+
+@media (min-width: 769px) {
+  html.new-home-active,
+  body.new-home-active {
+    background-attachment: fixed;
+  }
+}
+
+.new_home_page_main {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  overflow-y: visible;
+  overscroll-behavior: auto;
+}
+
+.new_home_page {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+  overflow-x: clip;
+  overflow-y: visible;
+}
+
+/* Horizontal chip/filter rows: allow pan-x without stealing vertical page scroll */
+.new_home_page [class*="buttons_text"],
+.new_home_page .home-bmessence-inline .bmessential_buttons_text {
+  overscroll-behavior-x: contain;
+  overscroll-behavior-y: auto;
+  touch-action: pan-x pan-y;
+}

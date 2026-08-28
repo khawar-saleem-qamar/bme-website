@@ -1,0 +1,25 @@
+.coursesMain{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.courses{
+    width: 100%;
+    max-width: 1361px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+@media (max-width:1350px) {
+    .courses{
+        /* padding: 10px; */
+        box-sizing: border-box;
+        padding: 0 30px;
+    }
+}
+@media (max-width:890px) {
+    .courses{
+        flex-direction: column;
+    }
+}

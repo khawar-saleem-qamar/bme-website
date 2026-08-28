@@ -1,0 +1,325 @@
+.companionRightMain {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.companionRightImgesSlider {
+  padding: 0 10px;
+  height: auto;
+  overflow: hidden;
+}
+
+.companionRightImgBox {
+  width: 100%;
+  display: flex;
+  display: -webkit-flex;
+  justify-content: space-evenly;
+  -webkit-justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  height: auto;
+}
+
+.companionRightImgBox img {
+  width: 30%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+  aspect-ratio: 3 / 2; 
+}
+
+.companionRightImgBox img:nth-child(2) {
+  margin-top: 60px;
+}
+
+.customArrow,
+.customArrowRight {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 7px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.customArrow img,
+.customArrowRight img {
+  width: 24px;
+  height: 24px;
+}
+
+.custom-dots-container2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+/* .custom-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.custom-dot.slick-active {
+  background-color: #000;
+} */
+
+/* Media Queries */
+@media (max-width: 1200px) {
+  .custom-dots-container2 {
+    display: none !important;
+  }
+}
+
+@media (max-width: 890px) {
+  .companionRightMain {
+    width: 90%;
+    padding: 10px;
+  }
+  .companionRightImgBox {
+    height: auto;
+    margin-bottom: 10px;
+  }
+  .companionRightImgBox img {
+    width: 30%;
+    height: 160px;
+    object-fit: contain;
+    aspect-ratio: 3 / 2;
+  }
+  .customArrow,
+  .customArrowRight {
+    display: none;
+  }
+  .custom-dot {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .companionRightImgBox img:nth-child(2) {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .companionRightImgBox img {
+    width: 45%;
+    height: 140px;
+  }
+  .companionRightImgBox img:nth-child(3) {
+    display: none;
+  }
+  .companionRightImgBox img:nth-child(2) {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 450px) {
+  .companionRightImgBox img {
+    width: 100%;
+    height: 140px;
+  }
+  .companionRightImgBox img:nth-child(2),
+  .companionRightImgBox img:nth-child(3) {
+    display: none;
+  }
+}
+.gigigigig {
+  margin-left: 20px;
+}
+
+
+
+/* companionRight.css – add these rules (keep your existing ones) */
+
+.cr-dialog-outer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.cr-dialog-container {
+  position: relative;
+  width: 95vw;
+  height: 90vh;
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cr-image-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.cr-dialog-image {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0px 0px 2px 3px #8c00ff;
+  border: 2px solid white;
+  background-color: #001a2e;
+}
+
+.cr-close-button {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 40px;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  z-index: 1001;
+}
+
+.cr-add-resources-button {
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  font-size: 12px;
+  color: white;
+  background-color: rgba(0, 18, 33, 0.95);
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-family: Shrikhand, cursive;
+  box-shadow: 0 0 3px 1px rgba(0, 144, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  transition: all 0.3s ease;
+  border: none;
+  z-index: 1001;
+}
+
+.cr-add-resources-button.cr-added {
+  background-color: #4caf50;
+  box-shadow: 0 0 6px 2px rgba(76, 175, 80, 0.9);
+}
+
+.cr-add-resources-button:hover {
+  background-color: #ff6200;
+  box-shadow: 0 0 6px 2px rgba(255, 98, 0, 0.9);
+}
+
+/* Mobile tweaks */
+@media (max-width: 768px) {
+  .cr-close-button {
+    top: 15px;
+    right: 15px;
+    font-size: 32px;
+  }
+  .cr-add-resources-button {
+    top: 15px;
+    left: 15px;
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+  .cr-image-container {
+    padding: 10px;
+  }
+}
+
+
+  .slider-dialog-outer {
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100vw;
+          height: 100vh;
+          background-color: rgba(0, 0, 0, 0.8);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 1000;
+        }
+
+        .slider-dialog-container {
+          display: flex;
+          width: 95vw;
+          height: 90vh;
+          max-width: 1200px;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .slider-dialog-container-centered {
+          justify-content: center;
+        }
+
+        .slider-image-container {
+          width: 60%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 65vh;
+        }
+        .slider-image-container-full {
+          width: 100%;
+        }
+
+        .slider-dialog-image {
+          max-width: 100%;
+          max-height: 80vh;
+          /* height: 100%; */
+          border-radius: 8px;
+          box-shadow: 0px 0px 2px 3px #8c00ff;
+          border: 2px solid white;
+          background-color: #001a2e;
+          object-fit: contain;
+        }
+
+        .slider-close-button {
+          position: absolute;
+          top: 20px;
+          right: 30px;
+          font-size: 40px;
+          color: white;
+          cursor: pointer;
+          font-weight: bold;
+        }
+
+        .companionRightImgesSlider {
+  pointer-events: none; /* Disable slider interaction */
+}
+
+.companionRightImgesSlider img {
+  pointer-events: auto; /* Re-enable only on images */
+  /* cursor: zoom-in; */
+}

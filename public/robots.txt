@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Private or user-specific routes
+Disallow: /userDashboard
+Disallow: /userDashboard/
+Disallow: /edit-profile
+Disallow: /friend-profile/
+Disallow: /chat
+Disallow: /chat/
+Disallow: /post/
+Disallow: /dashboard/
+Disallow: /institute/
+Disallow: /stack/
+Disallow: /mystack/
+Disallow: /payment/
+Disallow: /my-sub
+Disallow: /success
+Disallow: /test-streak-gift
+
+Sitemap: https://bmessentia.com/sitemap.xml

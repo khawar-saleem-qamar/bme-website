@@ -1,0 +1,47 @@
+.loaderCompMainParent {
+    width: 100vw; /* Ensure full width */
+    height: 100vh; /* Full height */
+    z-index: 2000;
+    position: fixed; /* Stays on screen */
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(5, 5, 5, 0.596);
+}
+
+.loaderMain {
+    width: 48px;
+    height: 48px;
+    position: relative; /* Needed for pseudo-elements */
+}
+
+.loaderMain::after,
+.loaderMain::before {
+    content: "";
+    box-sizing: border-box;
+    width: 48px;
+    height: 48px;
+    border: 2px solid #3DAAFF;
+    position: absolute;
+    left: 0;
+    border-radius: 10px;
+    top: 0;
+    animation: rotation 4s ease-in-out infinite alternate;
+}
+
+.loaderMain::after {
+    border-color: #BEF5FF;
+    animation-direction: alternate-reverse;
+    border-radius: 10px;
+}
+
+@keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}

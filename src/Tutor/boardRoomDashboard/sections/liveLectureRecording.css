@@ -1,0 +1,316 @@
+/* LiveKit Room Composite recording layout — fixed 16:9 canvas, no app chrome */
+
+body.liveLectureRecordingActive {
+    margin: 0;
+    overflow: hidden;
+    background: #020d18;
+}
+
+body.liveLectureRecordingActive #root {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+body.liveLectureRecordingActive .splash-screen {
+    display: none !important;
+}
+
+.liveLectureRecordingPage {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    background: #020d18;
+    position: relative;
+    padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+        env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    box-sizing: border-box;
+}
+
+.liveLectureRecordingRoom {
+    display: contents;
+}
+
+/* Full-frame screen share stage */
+.liveLectureRecordingStage {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #020d18;
+    overflow: hidden;
+}
+
+.liveLectureRecordingStageVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Hidden audio mix — never visible, never affects layout. */
+.liveLectureRecordingAudioSinks {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.liveLectureRecordingStageEmpty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 24px;
+    text-align: center;
+}
+
+.liveLectureRecordingStageEmptyLabel {
+    font-family: Shrikhand, Poppins, sans-serif;
+    font-size: 28px;
+    font-weight: 300;
+    color: #8a098a;
+    margin: 0;
+}
+
+.liveLectureRecordingStageEmptyHint {
+    font-family: Poppins, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.55);
+    margin: 0;
+    max-width: 520px;
+}
+
+/* Participant overlay — tutor top-right, students along the top-left */
+.liveLectureRecordingOverlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 4;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    pointer-events: none;
+    box-sizing: border-box;
+}
+
+.liveLectureRecordingStudentsRow {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 8px;
+    flex-wrap: nowrap;
+    max-width: calc(100% - 220px);
+    overflow: hidden;
+}
+
+.liveLectureRecordingStudentTile {
+    flex: 0 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 10px 8px;
+    border: 2px solid #0a2c49;
+    background: rgba(5, 35, 60, 0.82);
+    backdrop-filter: blur(6px);
+    min-width: 102px;
+    min-height: 72px;
+    border-radius: 8px;
+}
+
+.liveLectureRecordingTutorPip {
+    flex: 0 0 auto;
+    margin-left: auto;
+}
+
+.liveLectureRecordingTutorInner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 12px 12px;
+    border-radius: 12px;
+    border: 3px solid #0a2c49;
+    background: rgba(5, 35, 60, 0.88);
+    backdrop-filter: blur(8px);
+    min-width: 180px;
+    min-height: 120px;
+}
+
+.liveLectureRecordingTileMedia {
+    width: 84px;
+    height: 54px;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #041d32;
+}
+
+.liveLectureRecordingTileMediaTutor {
+    width: 156px;
+    height: 88px;
+    border-radius: 8px;
+}
+
+.liveLectureRecordingTileVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.liveLectureRecordingAvatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #016efd, #8a098a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Shrikhand, Poppins, sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    color: white;
+    border: 2px solid #8bb6ff;
+}
+
+.liveLectureRecordingAvatarTutor {
+    width: 56px;
+    height: 56px;
+    font-size: 24px;
+}
+
+.liveLectureRecordingName {
+    font-family: Shrikhand, Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 300;
+    color: white;
+    white-space: nowrap;
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.liveLectureRecordingMoreBadge {
+    align-self: center;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid #134064;
+    background: rgba(4, 29, 50, 0.85);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* Preview mode banner (local design check only) */
+.liveLectureRecordingPreviewBanner {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 6;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(138, 9, 138, 0.85);
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    color: white;
+    pointer-events: none;
+}
+
+.liveLectureRecordingMissingParams {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 24px;
+    box-sizing: border-box;
+    color: white;
+    font-family: Poppins, sans-serif;
+    text-align: center;
+}
+
+.liveLectureRecordingMissingParams h1 {
+    font-family: Shrikhand, Poppins, sans-serif;
+    font-size: 28px;
+    font-weight: 300;
+    margin: 0;
+    color: #8a098a;
+}
+
+.liveLectureRecordingMissingParams p {
+    margin: 0;
+    max-width: 560px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+/* Mobile / narrow: stack overlay so tiles don't clip (desktop layout unchanged) */
+@media (max-width: 900px) {
+    .liveLectureRecordingOverlay {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .liveLectureRecordingStudentsRow {
+        max-width: 100%;
+        flex-wrap: wrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .liveLectureRecordingTutorPip {
+        margin-left: 0;
+        align-self: flex-end;
+    }
+
+    .liveLectureRecordingTutorInner {
+        min-width: 120px;
+        min-height: 88px;
+        padding: 8px 10px;
+    }
+
+    .liveLectureRecordingTileMediaTutor {
+        width: 112px;
+        height: 64px;
+    }
+
+    .liveLectureRecordingStudentTile {
+        min-width: 84px;
+        min-height: 64px;
+        padding: 4px 8px 6px;
+    }
+
+    .liveLectureRecordingStageEmptyLabel {
+        font-size: 20px;
+    }
+
+    .liveLectureRecordingStageEmptyHint {
+        font-size: 14px;
+    }
+
+    .liveLectureRecordingMissingParams {
+        width: 100%;
+        height: 100dvh;
+        padding: 16px;
+    }
+}

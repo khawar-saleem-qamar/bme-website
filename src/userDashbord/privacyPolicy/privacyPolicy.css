@@ -1,0 +1,86 @@
+.privacyPolicyMain {
+    width: 100%;
+    background: linear-gradient(61.09deg, #134064 0%, #00213A 34.33%, #001220 69.31%);
+    border-radius: 10px;
+    height: auto;
+    box-shadow: 0px 0px 4px 2px #4460FF;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.privacyPolicyMain p{
+    font-family: Poppins;
+font-weight: 600;
+font-size: 14px;
+line-height: 21px;
+letter-spacing: 0%;
+
+}
+.privacyPolicyLogo {
+    display: flex;
+    justify-content: center;
+}
+
+.privacyPolicyLogo img {
+    width: 80px;
+}
+
+.privacyPolicyHeading {
+    display: flex;
+    justify-content: center;
+    font-family: Shrikhand;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 20px;
+    line-height: 26.26px;
+    letter-spacing: 5%;
+    color: white;
+}
+
+@media (max-width:768px){
+    .privacyPolicyHeading {
+        font-size: 18px;
+    }
+    .aboutUsDashboardTexts p {
+        font-size: 14px !important;
+        margin-top: 20px;
+    }
+}
+@media (max-width:600px){
+    .privacyPolicyHeading {
+        font-size: 16px;
+    }
+    .aboutUsDashboardTexts p  {
+        font-size: 12px !important;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .privacyPolicyMain {
+        padding: 14px;
+    }
+
+    .privacyPolicyMain p {
+        font-size: 13px;
+        line-height: 1.45;
+        word-break: break-word;
+    }
+}
+
+@media (max-width: 480px) {
+    .privacyPolicyMain {
+        padding: 10px;
+    }
+
+    .privacyPolicyLogo img {
+        width: 64px;
+    }
+
+    .privacyPolicyHeading {
+        font-size: 15px;
+    }
+
+    .privacyPolicyMain p {
+        font-size: 12px;
+    }
+}

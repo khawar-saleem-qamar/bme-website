@@ -1,0 +1,247 @@
+.field-complete {
+  position: relative;
+  color: #ffffff;
+  font-family: var(--popins);
+  padding: 0 0 60px 0;
+  /* overflow-x: hidden; */
+}
+
+.field-complete__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.field-complete__header {
+  position: relative;
+  margin-bottom: 18px;
+}
+.field-complete__card--left{
+    opacity: 0.5;
+}
+
+.field-complete__close {
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(5, 35, 60, 0.92);
+  border: 2px solid #0a2c49;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.field-complete__title {
+  font-family: shrikhand;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 0 0 8px;
+  line-height: 1.25;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+
+.field-complete__sub {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.4;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+
+.field-complete__mid {
+  margin: 20px 0 18px;
+}
+
+.field-complete__mid-title {
+  font-family: shrikhand;
+  font-size: 28px;
+  font-weight: 500;
+  margin: 0 0 4px;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+
+.field-complete__mid-sub {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  font-style: italic;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+
+.field-complete__cards {
+  display: flex;
+  justify-content: center;
+  gap: 38px;
+  align-items: center;
+}
+
+.field-complete__card {
+  position: relative;
+  background: #05233c;
+  border: 2px solid #1b6dff;
+  border-radius: 16px;
+  padding: 18px 20px 20px;
+  width: 360px;
+  min-height: 360px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
+  text-align: center;
+}
+
+.field-complete__card--right {
+  border: 3px solid #ff7505;
+  width: 400px;
+  padding-top: 20px;
+}
+
+.field-complete__pill {
+  display: inline-block;
+  background: #05233c;
+  border: 2px solid #1b6dff;
+  color: #ffffff;
+  font-family: shrikhand;
+  font-size: 14px;
+  padding: 2px 14px 3px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.field-complete__pill--right {
+  border: 2px solid #ff7505;
+}
+
+.field-complete__knife {
+  position: absolute;
+  right: 10px;
+  top: -55px;
+  width: 60px;
+  height: auto;
+  transform: rotate(-23deg);
+  pointer-events: none;
+}
+
+.field-complete__list {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.field-complete__item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  font-size: 13.5px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.field-complete__icon {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1.2;
+  margin-top: 1px;
+  margin-right: 10px;
+}
+
+.field-complete__icon--bad {
+  color: #ff3b30;
+}
+
+.field-complete__icon--good {
+  color: #2bd66f;
+}
+
+.field-complete__text {
+  text-align: center;
+}
+
+.field-complete .accent {
+  color: #ff7505;
+}
+
+@media (max-width: 1100px) {
+  .field-complete__cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .field-complete__card,
+  .field-complete__card--right {
+    width: min(92%, 520px);
+  }
+}
+
+@media (max-width: 720px) {
+  .field-complete {
+    padding: 24px 20px 50px;
+  }
+
+  .field-complete__title {
+    font-size: 24px;
+  }
+
+  .field-complete__mid-title {
+    font-size: 22px;
+  }
+
+  .field-complete__card,
+  .field-complete__card--right {
+    min-height: auto;
+  }
+
+  .field-complete__item {
+    font-size: 12.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .field-complete {
+    padding: 24px 14px 0px;
+  }
+
+  .field-complete__title {
+    font-size: 20px;
+  }
+
+  .field-complete__sub {
+    font-size: 13px;
+  }
+
+  .field-complete__mid-title {
+    font-size: 18px;
+  }
+
+  .field-complete__mid-sub {
+    font-size: 13px;
+  }
+
+  .field-complete__card,
+  .field-complete__card--right {
+    padding: 14px 14px 16px;
+  }
+
+  .field-complete__item {
+    font-size: 12px;
+  }
+
+  .field-complete__knife {
+    width: 44px;
+    top: -40px;
+  }
+}

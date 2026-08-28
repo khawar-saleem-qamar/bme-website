@@ -1,0 +1,246 @@
+/* Your Tutoring Choices — summary page */
+
+.tutorChoicesMain {
+    width: 100%;
+    min-height: 100dvh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.tutorChoicesPage {
+    flex: 1;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 48px 24px 40px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.tutorChoicesHeading {
+    margin: 0 0 20px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 28px;
+    font-style: normal;
+    color: #fff;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.tutorChoicesHeading span {
+    color: var(--secondColor);
+}
+
+.tutorChoicesStatus {
+    width: 100%;
+    margin: 24px 0;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+    opacity: 0.85;
+}
+
+.tutorChoicesList {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* —— Block wrapper + category label —— */
+
+.tutorChoicesBlockWrap {
+    width: 100%;
+    padding-top: 14px;
+}
+
+.tutorChoicesBlockWrap.hasReviewNote {
+    padding-top: 36px;
+}
+
+.tutorChoicesReviewNote {
+    top: 0;
+    left: 0;
+    max-width: 220px;
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.88);
+    line-height: 1.35;
+    text-align: left;
+}
+
+.tutorChoicesBlockLabel {
+    top: 0;
+    right: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 18px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1;
+    display: flex;
+    justify-content: end;
+}
+
+.tutorChoicesBlockWrap.hasReviewNote .tutorChoicesBlockLabel {
+    top: 22px;
+}
+
+.tutorChoicesBlock {
+    width: 100%;
+    box-sizing: border-box;
+    background: #041d32;
+    border: 3px solid #016efd;
+    padding: 10px 10px;
+    text-align: center;
+}
+
+.tutorChoicesBlockTitle {
+    margin: 0 0 15px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 22px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.25;
+    padding: 0 8px;
+}
+
+.tutorChoicesBlockTitle span {
+    color: var(--secondColor);
+}
+
+/* —— Schedule row (two days side by side) —— */
+
+.tutorChoicesScheduleRow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px 28px;
+}
+
+.tutorChoicesScheduleSlot {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+}
+
+.tutorChoicesDay {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 13px;
+    font-style: normal;
+    color: #fff;
+    background: transparent;
+    border: 3px solid var(--secondColor);
+    padding: 2px 12px;
+    line-height: 1.2;
+}
+
+.tutorChoicesTimes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px 8px;
+}
+
+.tutorChoicesTimePill {
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    font-style: italic;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    padding: 2px 20px;
+    line-height: 1.2;
+}
+
+.tutorChoicesTimeTo {
+    font-family: Shrikhand, cursive;
+    font-size: 14px;
+    font-weight: 300;
+    color: #fff;
+    font-style: normal;
+}
+
+.tutorChoicesUtc {
+    font-family: Shrikhand, cursive;
+    font-size: 15px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.9);
+    font-style: normal;
+}
+
+/* —— Submit (double border) —— */
+
+.tutorChoicesSubmitWrap {
+    margin-top: 44px;
+    padding: 3px;
+    border: 3px solid var(--secondColor);
+    border-radius: 22px;
+    background: transparent;
+}
+
+.tutorChoicesSubmit {
+    display: block;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 16px;
+    font-style: normal;
+    color: #fff;
+    background-color: #041d32;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    padding: 6px 40px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+
+@media (max-width: 768px) {
+    .tutorChoicesHeading {
+        font-size: 24px;
+    }
+
+    .tutorChoicesBlockTitle {
+        font-size: 19px;
+    }
+
+    .tutorChoicesScheduleRow {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tutorChoicesReviewNote {
+        position: static;
+        max-width: none;
+        margin-bottom: 8px;
+        text-align: center;
+    }
+
+    .tutorChoicesBlockWrap.hasReviewNote {
+        padding-top: 14px;
+    }
+
+    .tutorChoicesBlockWrap.hasReviewNote .tutorChoicesBlockLabel {
+        top: 0;
+    }
+}

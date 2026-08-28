@@ -1,0 +1,67 @@
+.professional-experience{
+    padding:30px;
+    border-radius: 20px;
+    background-color:#00213A ;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+    color:white;
+    font-family: poppins;
+}
+
+
+
+.professional-experience-section{
+    padding:10px;
+}
+
+.professional-experience-heading h3{
+    font-size: 1.8rem;
+    font-family:Shrikhand;
+    font-weight: 300;     
+}
+
+.professional-experience-list{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.professional-experience-img img{
+    border-radius: 20px;
+}
+
+.professional-experience-img{
+    background-color: #D9D9D9;
+    height: 61px;
+    width: 61px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.professional-experience-img span{
+    font-size: 24px;
+    color: #DB5C00;
+    font-weight: 700;
+    font-family: jost;
+}
+
+.professional-experience-info p{
+    margin:0;
+    font-family: poppins;
+    font-size:0.9rem;     
+}
+
+.semi{
+    color: rgba(219, 92, 0, 1);
+}
+
+.more-button{
+    color: rgba(219, 92, 0, 1);
+}
+
+@media (max-width: 768px) {
+  .professional-experience {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,127 @@
+.companionLeftMain {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.companionLeftHeading{
+    width: 80%;
+}
+.companionLeftHeading p {
+    font-family: Shrikhand;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 35px;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--heading);
+    margin: 0;
+    margin-bottom: 21px;
+}
+
+.companionLeftHeading p span {
+    color: var(--secondColor);
+}
+
+.companionLeftPoints ul li {
+    font-family: Poppins;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 31.51px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin: 0;
+    margin-bottom: 8px;
+}
+.companionLeftPoints ul li::marker{
+    color: var(--secondColor);
+    font-size: 28px;
+}
+
+@media (max-width: 1010px) {
+    .companionLeftHeading p{
+        font-size: 20px !important;
+        line-height: 25px;
+    }
+    .companionLeftPoints ul li {
+        font-size: 17px !important;
+        line-height: 25px;
+    }
+}
+
+@media (max-width:1170px) {
+    .companionLeftHeading p{
+        font-size: 20px;
+    }
+    .companionLeftPoints ul li{
+        font-size: 18px;
+    }
+}
+@media (max-width:970px) {
+    .companionLeftMain {
+        width: 90%;
+    }
+    .companionLeftPoints ul li{
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 890px) {
+    .companionLeftHeading p{
+        font-size: 25px !important;
+    }
+}
+
+@media (max-width: 774px) {
+    .companionLeftPoints ul li:nth-child(3) {
+        display: none;
+    }
+  
+}
+@media (max-width: 520px) {
+    .companionLeftHeading p{
+        font-size: 20px !important;
+    }
+}
+
+@media (max-width: 525px) {
+    .companionLeftPoints ul li:nth-child(3) {
+        display: list-item;
+    }
+  
+}
+@media (max-width: 455px) {
+    .companionLeftPoints ul li:nth-child(3) {
+        display: none;
+    }
+  
+}
+
+@media (max-width: 525px) {
+     .companionLeftPoints ul li:nth-child(3) {
+        display: none;
+    }
+}
+@media (max-width: 449px) {
+     .companionLeftPoints ul li:nth-child(2) {
+        display: none;
+    }
+}
+@media (max-width: 430px) {
+    .companionLeftHeading p{
+        font-size: 15px !important;
+        line-height: 20px;
+    }
+    .companionLeftPoints ul li {
+        font-size: 15px !important;
+    }
+}
+
+
+

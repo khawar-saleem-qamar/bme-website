@@ -1,0 +1,161 @@
+/* My Cohorts — tutor dashboard (shimmer placeholders) */
+
+.cohortShimmer {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.06) 0%,
+        rgba(255, 255, 255, 0.18) 50%,
+        rgba(255, 255, 255, 0.06) 100%
+    );
+    background-size: 200% 100%;
+    animation: cohortShimmerAnim 1.4s linear infinite;
+    border-radius: 10px;
+}
+
+@keyframes cohortShimmerAnim {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+.cohortShimmer--cardTopTitle {
+    width: 150px;
+    height: 24px;
+    border-radius: 8px;
+    margin: 0 auto 16px;
+}
+
+.cohortShimmer--courseImg {
+    width: 90px;
+    height: 90px;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.cohortShimmer--courseName {
+    flex: 1;
+    height: 24px;
+    border-radius: 6px;
+    max-width: 220px;
+}
+
+.cohortShimmer--specialistIcon {
+    width: 40px;
+    height: 28px;
+    border-radius: 6px;
+}
+
+.cohortShimmer--specialistText {
+    width: 100px;
+    height: 14px;
+    border-radius: 6px;
+}
+
+.cohortShimmer--scheduleLine {
+    width: 80%;
+    height: 14px;
+    border-radius: 6px;
+    margin: 8px auto;
+}
+
+.cohortShimmer--scheduleLine.cohortShimmer--scheduleLineShort {
+    width: 55%;
+}
+
+.cohortShimmer--button {
+    width: 170px;
+    height: 34px;
+    border-radius: 30px;
+}
+
+.cohortShimmer--title {
+    width: 260px;
+    height: 36px;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+.cohortShimmer--lead {
+    width: 60%;
+    max-width: 560px;
+    height: 22px;
+    border-radius: 8px;
+    margin: 10px auto 0;
+}
+
+.cohortShimmer--upcomingTitle {
+    width: 240px;
+    height: 28px;
+    border-radius: 8px;
+    margin: 20px auto 0;
+}
+
+.cohortShimmer--statusTitle {
+    width: 80%;
+    max-width: 260px;
+    height: 24px;
+    border-radius: 8px;
+}
+
+.cohortShimmer--statusLine {
+    width: 100%;
+    height: 14px;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.cohortShimmer--statusLine.cohortShimmer--statusLineShort {
+    width: 70%;
+}
+
+.cohortShimmer--pendingText {
+    width: 90%;
+    max-width: 460px;
+    height: 18px;
+    border-radius: 6px;
+}
+
+.cohortShimmer--confirmBtn {
+    width: 200px;
+    height: 34px;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .cohortShimmer--courseImg {
+        width: 76px;
+        height: 76px;
+    }
+
+    .cohortShimmer--button {
+        width: 150px;
+        height: 32px;
+    }
+
+    .cohortShimmer--title {
+        width: 220px;
+        height: 32px;
+    }
+
+    .cohortShimmer--lead {
+        width: 80%;
+        height: 18px;
+    }
+
+    .cohortShimmer--upcomingTitle {
+        width: 200px;
+        height: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cohortShimmer--courseImg {
+        width: 68px;
+        height: 68px;
+    }
+}

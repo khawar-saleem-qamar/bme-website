@@ -1,0 +1,352 @@
+.friend-list-container {
+  background-color: #00213a;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 0;
+  border-radius: 20px;
+  max-height: 650px;
+  width: 288px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.9);
+  overflow: scroll;
+}
+
+.friend-list-container::-webkit-scrollbar {
+  width: 0px;
+}
+.friend-description {
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+.friend-container:hover {
+  cursor: pointer;
+  background-color: #023156;
+  border-radius: 20px;
+}
+
+.profileImageChat {
+  border-radius: 50%;
+}
+
+.friend-list-heading h3 {
+  color: #fff;
+  font-size: 16px;
+  padding-left: 6px;
+  font-weight: 600;
+  font-family: jost;
+}
+
+.friend-search {
+  padding: 10px;
+  background-color: #660066;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  border-radius: 16px;
+  top: 0;
+}
+.friend-search input {
+  background-color: transparent;
+  width: 100%;
+  border: none;
+  outline: none;
+  font-family: jost;
+  font-weight: 600;
+  font-size: 1rem;
+  color: white;
+}
+
+.friend-search input::placeholder {
+  color: #fff;
+  font-family: poppins;
+  font-weight: 600;
+  font-size: 12px;
+}
+.friend-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 5px;
+  font-family: poppins;
+  color: white;
+}
+
+.friends {
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+}
+
+.main:has(.chats) .friends {
+  height: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.main:has(.chats) .friend-list-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.friend-details p {
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.friend-details h3 {
+  margin: 0;
+}
+
+.friend-name {
+  font-family: poppins;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.friends-info {
+  width: 100%;
+}
+
+.friends-info p {
+  margin: 0;
+}
+
+.chatProfileIcn {
+  border-radius: 50%;
+  border: 1px solid #0090f2;
+}
+
+.friend-details {
+  display: flex;
+  justify-content: space-between;
+}
+
+.friend-description {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.day_date {
+  display: flex;
+  gap: 10px;
+}
+
+.day_date p {
+  font-size: 10px;
+}
+
+@media (max-width: 1130px) {
+  .friend-list-container {
+    width: 86%;
+  }
+}
+@media (max-width: 1024px) {
+  .friend-list-container {
+    width: 98%;
+  }
+  .friend-list-heading h3 {
+    font-size: 15px;
+  }
+  .chatSearchIcn {
+    width: 22px;
+    height: 22px;
+  }
+  .chatProfileIcn {
+    width: 44px;
+    height: 44px;
+  }
+  .friend-name {
+    font-size: 14px;
+  }
+  .day_date p {
+    font-size: 9px;
+  }
+}
+@media (max-width: 768px) {
+  .friend-list-container {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    max-height: none;
+    margin-left: 0;
+    margin-right: 0;
+    /* Equal padding on both sides */
+    padding-left: 12px;
+    padding-right: 12px;
+    overflow-x: hidden;
+  }
+
+  /* Rows must not spill past the right edge (avatar + fixed-width info) */
+  .friend-container {
+    box-sizing: border-box;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  .friend-image {
+    flex: 0 0 auto;
+  }
+
+  .friends-info {
+    width: auto;
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .friend-details {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .friend-name {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .day_date {
+    flex: 0 0 auto;
+    gap: 6px;
+  }
+
+  /* Loading shimmer: fluid widths so it stays inside the pane */
+  .shimmer-friend-container {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .shimmer-name {
+    width: 45%;
+    max-width: 140px;
+  }
+
+  .shimmer-description {
+    width: 70%;
+    max-width: 100%;
+  }
+
+  .shimmer-day {
+    width: 26px;
+    margin-right: 4px;
+  }
+
+  .shimmer-date {
+    width: 42px;
+  }
+}
+@media (max-width: 550px) {
+  .friend-list-container {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+@media (max-width: 425px) {
+  .friend-list-container {
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .shimmer-name {
+    width: 40%;
+  }
+
+  .shimmer-description {
+    width: 65%;
+  }
+}
+
+/* Shimmer effect styles with unique class names */
+.shimmer-friend-container {
+  pointer-events: none; /* Disable interactions during loading */
+  box-sizing: border-box;
+  overflow: hidden;
+  opacity: 0.9; /* Slightly transparent for a softer look */
+}
+
+.shimmer-effect {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer-animation 1.5s infinite;
+  border-radius: 4px;
+}
+
+.shimmer-circle {
+  border-radius: 50%;
+}
+
+.shimmer-profile-img {
+  width: 50px;
+  height: 50px;
+}
+
+.shimmer-name {
+  width: 120px;
+  height: 16px;
+  margin-bottom: 8px;
+}
+
+.shimmer-day {
+  width: 30px;
+  height: 12px;
+  margin-right: 8px;
+}
+
+.shimmer-date {
+  width: 50px;
+  height: 12px;
+}
+
+.shimmer-description {
+  width: 180px;
+  height: 12px;
+  margin-top: 6px;
+}
+
+@keyframes shimmer-animation {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Ensure shimmer components match the layout of friend-container */
+.shimmer-friend-container .friend-image,
+.shimmer-friend-container .friends-info,
+.shimmer-friend-container .friend-details,
+.shimmer-friend-container .day_date {
+  display: flex;
+  align-items: center;
+}
+
+/* Optional: Add subtle fade-in for shimmer container */
+.shimmer-friend-container {
+  animation: fade-in 0.3s ease-in;
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0.9;
+  }
+}

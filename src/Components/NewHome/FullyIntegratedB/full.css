@@ -1,0 +1,168 @@
+.fully-integrated-b {
+  position: relative;
+  color: #ffffff;
+  font-family: var(--popins);
+  padding: 20px 0;
+  background-color: #05233c;
+  margin-bottom: 50px;
+  border-radius: 20px;
+}
+
+.fully-integrated-b__inner {
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.fully-integrated-b__title {
+  font-family: shrikhand;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 22px;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+
+.fully-integrated-b__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+  margin-bottom: 18px;
+}
+
+.fully-integrated-b__card {
+  background: rgba(5, 35, 60, 0.75);
+  border: 3px solid #0a2c49;
+  border-radius: 16px;
+  padding: 6px;
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.fully-integrated-b__card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 12px !important;
+  object-fit: fill !important;
+}
+.fully-integrated-b__footer {
+  font-size: 17px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1.5;
+  margin: 0;
+  text-shadow: 0 2px 0 rgba(5, 35, 60, 0.55);
+}
+
+.fully-integrated-b .accent {
+  color: #ff7505;
+}
+
+@media (max-width: 1100px) {
+  .fully-integrated-b__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 800px) {
+  .fully-integrated-b {
+    padding: 24px 0 40px;
+    margin-bottom: 30px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .fully-integrated-b__inner {
+    padding: 0 16px;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .fully-integrated-b__title {
+    font-size: clamp(18px, 5.2vw, 22px);
+    line-height: 1.25;
+    margin: 0 0 16px;
+    padding: 0 4px;
+    position: relative;
+    z-index: 2;
+    overflow-wrap: anywhere;
+  }
+
+  .fully-integrated-b__grid {
+    gap: 14px;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 14px;
+  }
+
+  /* Kill leftover GSAP x/rotate layers that stack/overlap on iOS Safari */
+  .fully-integrated-b__card {
+    padding: 8px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    height: auto !important;
+    transform: none !important;
+    -webkit-transform: none !important;
+    translate: none;
+    rotate: none;
+    scale: none;
+    opacity: 1 !important;
+    visibility: visible !important;
+    position: relative;
+    z-index: 1;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .fully-integrated-b__card img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: fill !important;
+    display: block;
+    transform: none !important;
+    -webkit-transform: none !important;
+  }
+
+  .fully-integrated-b__footer {
+    font-size: 14px;
+    line-height: 1.45;
+    padding: 0 4px;
+    position: relative;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 480px) {
+  .fully-integrated-b {
+    margin-bottom: 24px;
+    border-radius: 14px;
+  }
+
+  .fully-integrated-b__inner {
+    padding: 0 12px;
+  }
+
+  .fully-integrated-b__title {
+    font-size: 17px;
+  }
+
+  .fully-integrated-b__card {
+    padding: 6px;
+    border-width: 2px;
+    border-radius: 14px;
+  }
+
+  .fully-integrated-b__footer {
+    font-size: 12.5px;
+  }
+}

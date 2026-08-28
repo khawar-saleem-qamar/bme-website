@@ -1,0 +1,435 @@
+.helpAndSupportBox {
+    width: 100%;
+    height: 82vh;
+    background: linear-gradient(61.09deg,
+            #134064 0%,
+            #00213a 34.33%,
+            #001220 69.31%);
+    box-shadow: 0px 0px 4px 2px #4460fff7;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.helpAndSupportBoxLocked .helpAndSupportChatInput input:disabled,
+.helpAndSupportBoxLocked .helpAndSupportChatInput button:disabled,
+.helpAndSupportBoxLocked .emailComposeButton:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.helpAndSupportBoxLocked .helpAndSupportDisabled {
+    cursor: not-allowed;
+    opacity: 0.75;
+    pointer-events: none;
+}
+
+.helpAndSupportHeader {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.helpAndSupportLogo {
+    width: 100px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.helpAndSupportHeader h2 {
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 20px;
+    color: white;
+    margin: 0;
+}
+
+.helpAndSupportEmailBox {
+    flex-grow: 1;
+    padding: 22px;
+    box-sizing: border-box;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.helpAndSupportEmailInfo {
+    background-color: #001221;
+    padding: 15px;
+    border-radius: 10px;
+    color: var(--secondColor);
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Updated Email Content Styles */
+.helpAndSupportEmailContent {
+    background-color: #001221;
+    padding: 30px 25px;
+    border-radius: 10px;
+    color: var(--secondColor);
+
+    font-family: Poppins;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    margin: auto 0;
+}
+
+.emailSectionHeading {
+    font-family: Poppins;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--secondColor);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.emailDirectHeading {
+    font-size: 18px;
+    color: var(--secondColor);
+
+    margin-top: 25px;
+    font-weight: 600;
+}
+
+.emailAddress {
+    color: #0398e5;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.emailSectionText {
+    font-family: Poppins;
+    font-size: 15px;
+    font-weight: 400;
+     color: white;
+
+    margin: 0;
+    line-height: 1.6;
+}
+
+.emailSectionFooter {
+    font-family: shrikhand;
+    font-size: 20px;
+    font-weight: 500;
+    color: #0398e5;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-style: italic;
+}
+
+.emailComposeButton {
+    background: linear-gradient(90deg, #027fbd 0%, #0398e5 100%);
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 25px;
+    font-family: Poppins;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 15px auto 0;
+    width: fit-content;
+    box-shadow: 0px 4px 15px rgba(2, 127, 189, 0.4);
+}
+
+.emailComposeButton:hover {
+    background: linear-gradient(90deg, #0398e5 0%, #027fbd 100%);
+    transform: translateY(-2px);
+    box-shadow: 0px 6px 20px rgba(3, 152, 229, 0.5);
+}
+
+.emailComposeButton:active {
+    transform: translateY(0);
+}
+
+.helpAndSupportChatBox {
+    width: 100%;
+    flex-grow: 1;
+    padding: 22px;
+    box-sizing: border-box;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+}
+
+.helpAndSupportChatBox::-webkit-scrollbar,
+.helpAndSupportEmailBox::-webkit-scrollbar {
+    width: 5px;
+}
+
+.helpAndSupportChatBox::-webkit-scrollbar-track,
+.helpAndSupportEmailBox::-webkit-scrollbar-track {
+    background-color: #001220;
+    box-shadow: inset 0 0 5px transparent;
+}
+
+.helpAndSupportChatBox::-webkit-scrollbar-thumb,
+.helpAndSupportEmailBox::-webkit-scrollbar-thumb {
+    border: 1px solid rgba(0, 111, 255, 1);
+    border-radius: 10px;
+    background-color: rgba(0, 13, 25, 1);
+    box-shadow: 0px 0px 4px 2px rgba(0, 183, 255, 0.71);
+}
+
+.helpAndSupportChatInput {
+    width: 100%;
+    background: #00213ae5;
+    backdrop-filter: blur(21.1200008392334px);
+    height: 76px;
+    display: flex;
+    justify-content: space-between;
+    padding: 11px 24px;
+    align-items: center;
+    box-sizing: border-box;
+    border-radius: 0 0 10px 10px;
+}
+
+.helpAndSupportChatInput input {
+    width: 94%;
+    height: 53px;
+    background-color: white;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 25.6px;
+    letter-spacing: 0.19px;
+    color: #00104c;
+    padding: 0 15px;
+    box-sizing: border-box;
+    border-radius: 30px;
+}
+
+.helpAndSupportChatInput button {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    border: none;
+    cursor: pointer;
+}
+
+.helpAndSupportToggle {
+    text-align: center;
+    padding: 10px;
+    background: #001221;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.helpAndSupportToggle button {
+    background-color: #027fbd;
+    color: white;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.helpAndSupportToggle button:hover {
+    background-color: #0398e5;
+}
+
+.helpAndSupportChatMessageTeamBox {
+    display: flex;
+    align-items: start;
+    gap: 8px;
+}
+
+.helpAndSupportTeamMessageChatImg {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #001221;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    box-sizing: border-box;
+}
+
+.helpAndSupportTeamMessageChatImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.helpAndSupportTeamMessageChatMessage {
+    width: fit-content;
+    height: fit-content;
+    max-width: 406px;
+    padding: 11px;
+    font-family: Poppins;
+    font-weight: 600;
+    font-size: 13.27px;
+    line-height: 21.24px;
+    letter-spacing: 0.19px;
+    color: white;
+    background-color: #001221;
+    border-radius: 20px;
+    backdrop-filter: blur(12.987767219543457px);
+    margin: 8px 0;
+    min-width: 50px;
+}
+
+.helpAndSupportChatMessageUserBox {
+    flex-direction: row-reverse;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.helpAndSupportChatMessageUserBox .helpAndSupportTeamMessageChatMessage {
+    background-color: #027fbd;
+    text-align: right;
+}
+
+@media (max-width: 1440px) {
+    .helpAndSupportBox {
+        height: 77vh;
+    }
+}
+
+@media (max-width: 1240px) {
+    .helpAndSupportBox {
+        height: 72vh !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .helpAndSupportChatInput input {
+        width: 94% !important;
+        height: 46px !important;
+        font-size: 14px !important;
+    }
+
+    .helpAndSupportChatInput button {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+    .helpAndSupportChatInput {
+        height: 76px;
+        padding: 10px 8px !important;
+    }
+
+    .helpAndSupportToggle button {
+        font-size: 12px;
+        padding: 8px 16px;
+    }
+
+    /* Responsive Email Content */
+    .helpAndSupportEmailContent {
+        padding: 20px 15px;
+        gap: 15px;
+    }
+
+    .emailSectionHeading {
+        font-size: 16px;
+    }
+
+    .emailDirectHeading {
+        font-size: 15px;
+        margin-top: 20px;
+    }
+
+    .emailSectionText {
+        font-size: 13px;
+    }
+
+    .emailSectionFooter {
+        font-size: 13px;
+        margin-top: 20px;
+    }
+
+    .emailComposeButton {
+        padding: 12px 30px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .helpAndSupportEmailContent {
+        padding: 15px 12px;
+        gap: 12px;
+    }
+
+    .emailSectionHeading {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    .emailDirectHeading {
+        font-size: 13px;
+        margin-top: 15px;
+    }
+
+    .emailSectionText {
+        font-size: 12px;
+    }
+
+    .emailSectionFooter {
+        font-size: 12px;
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .emailComposeButton {
+        padding: 10px 25px;
+        font-size: 12px;
+    }
+}
+
+/* Mobile: chat input flex:1 instead of width 94% */
+@media (max-width: 768px) {
+    .helpAndSupportBox {
+        height: auto;
+        min-height: 70vh;
+    }
+
+    .helpAndSupportChatInput {
+        gap: 8px;
+        padding: 10px 12px !important;
+    }
+
+    .helpAndSupportChatInput input {
+        width: auto !important;
+        flex: 1;
+        min-width: 0;
+    }
+
+    .helpAndSupportTeamMessageChatMessage {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .helpAndSupportHeader {
+        padding: 12px;
+    }
+
+    .helpAndSupportHeader h2 {
+        font-size: 16px;
+    }
+
+    .helpAndSupportChatInput input {
+        height: 42px !important;
+        font-size: 13px !important;
+        padding: 0 12px;
+    }
+}

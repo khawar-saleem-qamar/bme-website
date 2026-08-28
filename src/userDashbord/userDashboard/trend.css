@@ -1,0 +1,498 @@
+.Trend_main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.Trend_course {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 15px;
+  box-sizing: border-box;
+  /* background-color: red; */
+}
+
+.Trend_tutor_cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 12px 0 20px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: #041d32;
+  border: 1px solid rgba(255, 117, 5, 0.35);
+  box-sizing: border-box;
+}
+
+.Trend_tutor_cta p {
+  margin: 0;
+  font-family: Shrikhand, cursive;
+  font-size: 18px;
+  color: #fff;
+}
+
+.Trend_tutor_cta span {
+  display: block;
+  margin-top: 4px;
+  font-family: Poppins, sans-serif;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.Trend_tutor_cta button {
+  flex-shrink: 0;
+  border: 2px solid var(--secondColor);
+  background: #052342;
+  color: #fff;
+  font-family: Shrikhand, cursive;
+  font-size: 14px;
+  border-radius: 12px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.Trend_news {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0.19px;
+  color: white;
+}
+.slider-container{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.Trend_news-seat {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 30px;
+  line-height: 32px;
+  letter-spacing: 0.19px;
+  color: #dde1e2;
+  margin-bottom: 20px;
+}
+
+.slike_slider_main {
+  width: 30%;
+  height: 100%;
+  align-items: center;
+}
+
+.Trend_news_head {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 19.92px;
+  letter-spacing: 0px;
+  color: white;
+  margin: 10px 0 0 0;
+  /* background-color: red; */
+  min-height: 110px;
+}
+
+.Trend_course_pill {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #001221;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 0 10px;
+  box-sizing: border-box;
+  height: 100%;
+}
+
+.Trend_course_iamge {
+  width: 100%;
+  height: 300px;
+}
+
+.Trend_course_iamge img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.Trend_courseeddd {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.custom-slider-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+.custom-slider-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  will-change: transform;
+  align-items: stretch;
+}
+
+.custom-slider-slide {
+  flex: 0 0 auto;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.trend-news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  width: 100%;
+}
+
+.Trend_news_meta {
+  font-family: Poppins;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+  color: #9fb3c8;
+  margin-top: -8px;
+}
+
+.Trend_course_im {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.DetailedMain {
+  width: 100%;
+  height: 500px;
+}
+
+.DetailedMain img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.DetailedMain_section {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 40px;
+  line-height: 32px;
+  letter-spacing: 0.19px;
+  color: white;
+}
+
+.DetailedMain_fetch {
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0px;
+  color: white;
+}
+
+.DetailedMain_main {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.DetailedMain_tite {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 30px;
+  letter-spacing: 0px;
+  color: var(--secondColor);
+}
+
+.slick-slide .Trend_course_pill {
+  margin: 0 10px;
+  background-color: #001221;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 60px;
+}
+
+.slick-list {
+  margin: 0 -10px;
+}
+
+.slick-dots1.custom-dots1 {
+  display: flex !important;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.slick-dots1.custom-dots1 li {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+}
+
+.slick-dots1.custom-dots1 li button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: transparent;
+  opacity: 1;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.slick-dots1.custom-dots1 li.slick-active button {
+  background-color: transparent;
+}
+
+.hidden-dot {
+  display: none;
+}
+
+.colla {
+  width: 12px;
+  height: 12px;
+  background-color: #ccc;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.slick-active .colla {
+  background-color: #9d00ff;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .Trend_news {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .Trend_news-seat {
+    font-size: 26px;
+    line-height: 30px;
+  }
+
+  .Trend_news_head {
+    font-size: 18px;
+    line-height: 18px;
+  }
+
+  .Trend_course_iamge {
+    height: 250px;
+  }
+
+  .Trend_course_pill {
+    padding: 15px;
+    margin: 0 8px;
+  }
+
+  .slike_slider_main {
+    width: 45%;
+  }
+
+  .DetailedMain {
+    height: 400px;
+  }
+
+  .DetailedMain_section {
+    font-size: 32px;
+    line-height: 28px;
+  }
+
+  .DetailedMain_tite {
+    font-size: 26px;
+    line-height: 28px;
+  }
+
+  .DetailedMain_fetch {
+    font-size: 18px;
+    line-height: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .Trend_tutor_cta {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    gap: 12px;
+    padding: 14px 14px;
+  }
+
+  .Trend_tutor_cta button {
+    width: 100%;
+  }
+
+  .Trend_news {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .Trend_news-seat {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .Trend_news_head {
+    font-size: 16px;
+    line-height: 16px;
+  }
+
+  .Trend_course_iamge {
+    height: 200px;
+  }
+
+  .Trend_course_pill {
+    padding: 10px;
+    margin: 0 5px;
+  }
+
+  .Trend_course {
+    padding: 0 10px;
+  }
+
+  .slike_slider_main {
+    width: 100%;
+  }
+
+  .slick-dots1.custom-dots1 {
+    margin-top: 15px;
+  }
+
+  .slick-dots1.custom-dots1 li {
+    width: 10px;
+    height: 10px;
+  }
+
+  .slick-dots1.custom-dots1 li button {
+    width: 10px;
+    height: 10px;
+  }
+
+  .colla {
+    width: 10px;
+    height: 10px;
+  }
+
+  .DetailedMain {
+    height: 300px;
+  }
+
+  .DetailedMain_section {
+    font-size: 28px;
+    line-height: 26px;
+  }
+
+  .DetailedMain_tite {
+    font-size: 22px;
+    line-height: 24px;
+  }
+
+  .DetailedMain_fetch {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Trend_news {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .Trend_news-seat {
+    font-size: 20px;
+    line-height: 24px;
+  }
+
+  .Trend_news_head {
+    font-size: 14px;
+    line-height: 14px;
+  }
+
+  .Trend_course_iamge {
+    height: 150px;
+  }
+
+  .Trend_course_pill {
+    padding: 8px;
+    margin: 0 3px;
+  }
+
+  .Trend_course {
+    padding: 0 5px;
+  }
+
+  .DetailedMain {
+    height: 250px;
+  }
+
+  .DetailedMain_section {
+    font-size: 24px;
+    line-height: 24px;
+  }
+
+  .DetailedMain_tite {
+    font-size: 20px;
+    line-height: 22px;
+  }
+
+  .DetailedMain_fetch {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .Trend_course_im {
+    gap: 0;
+    margin-top: 0;
+  }
+}
+.overall_dived {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+  position: relative;
+}
+.overall_dived img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.overall_divs {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-top: -26px;
+  z-index: 1;
+  display: none;
+}
+
+.trend-image-placeholder {
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+  background: #112334;
+  color: #dde1e2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}

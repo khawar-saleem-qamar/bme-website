@@ -1,0 +1,319 @@
+.customer-help-container{
+    background-color: #fff;
+    margin-top:10px;
+    width: 749px;
+    border-radius: 30px;
+
+}
+
+.customer-help-container-nav{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.right-side{
+    display: flex;
+    background-color: rgba(0, 33, 58, 0.9);
+    align-items: center;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 0px 0px;
+    width: 562px;
+    border-top-right-radius: 25px;
+    height:127px;
+    border-bottom-left-radius: 100px;;
+}
+
+.right-side span{
+    font-family: Shrikhand;
+    color: #DB5C00;
+    font-size: 26px;
+}
+
+.right-side h3{
+    font-family: Shrikhand;
+    color: white;
+    font-size: 26px;
+}
+
+.send-message-customer-help{
+    background-color: white;
+}
+
+.customer-help-container-message{
+    background-color: rgba(0, 33, 58, 0.9);
+}
+
+.dots{
+    background-color: white;
+    padding: 16px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.circles img{
+    border-top-left-radius: 30px;;
+}
+
+.customer-help-container-chat{
+    /* height: 400px;
+    width: 100%;
+    display: flex;
+    margin-bottom: 30px;
+    gap:10px;
+    flex-direction: column; */
+
+    height: 400px;
+    display: flex;
+    margin-bottom: 30px;
+    gap: 10px;
+    flex-direction: column;
+    overflow-y: auto; /* Enables scrolling */
+    scrollbar-width: thin; /* Makes scrollbar less intrusive */
+    scrollbar-color: transparent transparent;
+}
+
+
+
+.customer-help-container-chat p{
+font-family: poppins;
+font-weight: 500;
+
+}
+
+.chat-messages {
+    flex-grow: 1; /* Allows it to expand */
+    display: flex;
+    gap:10px;
+    flex-direction: column;
+    overflow: hidden;
+    word-break: break-all;
+    overflow-y: auto; /* Enables scrolling */
+}
+
+.chat-message-container-community-help{
+    background-color: #0CC0DF;
+    font-family: poppins;
+    font-size: 13px;
+    display: flex;
+    border-radius: 24px;
+    padding: 10px;
+    margin-right: 10px;
+    word-wrap: break-word; /* Ensures long messages don't overflow */
+    max-width: 75%; /* Prevents messages from stretching too wide */
+    align-self: flex-end; /* Keeps user messages on the right */
+}
+
+.reply_messages{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin-left:30px
+}
+
+.reply_message{
+    display: flex;
+    align-items: flex-start;
+    max-width: 80%;
+    margin-left: 15px;
+    
+}
+
+.chat-reply-image-faq{
+    background-color: #3DAAFF;
+    height: 37.92px;
+    width: 37.92px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+}
+
+.chat-reply-container-community-help{
+    background-color: #3DAAFF;
+    font-family: poppins;
+    font-size: 13px;
+    display: flex;
+    max-width: 60%;
+    flex-direction: column;
+    justify-content: start;
+    border-radius: 24px;
+    padding: 14px;
+    margin-left: 10px;
+    align-self: flex-start;
+}
+
+
+.chat-reply-container-community-help p{
+    margin:0;
+    padding:2px;
+}
+
+.customer-help-container-message{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-color: none;
+    border-bottom-right-radius: 26px;
+    border-bottom-left-radius: 27px;
+
+    gap:10px
+}
+
+.user_messages{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    gap:10px;
+}
+
+.message-box{
+    background-color: white;
+    width: 90%;
+    border-radius: 40px;
+    padding: 20px;
+}
+
+.message-box input{
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    margin:0;
+    font-size: 16px;
+    font-family: poppins;
+    font-weight: 500;
+}
+
+.message-box input::placeholder{
+    font-family: poppins;
+    font-size: 16px;
+    color:#00104C;
+    font-weight: 600;
+}
+
+.send-message-customer-help{
+    padding: 10px;
+    border: none;
+    display: flex;
+    height: 38.4px;
+    width: 38.4px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+@media (max-width:1430px){
+    .customer-help-container{
+        background-color: #fff;
+        margin-top:10px;
+        width: 100% !important;
+        border-radius: 30px;
+    
+    }
+}
+@media (max-width:1280px) {
+    .dots{
+        background-color: white;
+        padding: 16px;
+        width: 14px;
+        height: 18px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 16px;
+    }
+    .dotsIcon{
+        width: 22px;
+
+    }
+    .right-side h3 {
+        
+        font-size: 22px;
+    }
+    .right-side span {
+        font-size: 22px;
+    }
+    .right-side {
+        width: 100%;
+        height: 127px;
+    }
+    .circles img {
+        width: 100%;
+    }
+}
+
+@media (max-width:768px){
+    .message-box input {
+        font-size: 14px;
+    }
+    .message-box input::placeholder {
+        font-size: 14px;
+    }
+    .message-box {
+        padding: 12px;
+    }
+    .send-message-customer-help {
+        padding: 10px;
+        height: 28.4px;
+        width: 28.4px;
+    }
+}
+
+@media (max-width:600px){
+    .right-side h3 {
+        font-size: 16px;
+    }
+    .right-side span {
+        font-size: 16px;
+    }
+    .dotsIcon {
+        width: 16px;
+    }
+    .dots {
+        background-color: white;
+        padding: 14px;
+        width: 6px;
+        height: 8px;
+        border-radius: 12px;
+    }
+    .rightSideImgfaq{
+width: 60px;
+    }
+
+}
+@media (max-width:600px){
+    .right-side h3 {
+        font-size: 14px;
+    }
+    .right-side span {
+        font-size: 14px;
+    }
+    .dotsIcon {
+        width: 14px;
+    }
+    .dots {
+        background-color: white;
+        padding: 12px;
+        width: 6px;
+        height: 8px;
+        border-radius: 12px;
+    }
+    .rightSideImgfaq{
+width: 50px;
+    }
+    .right-side {
+        width: 100%;
+        height: 105px;
+    }
+    .customer-help-container-chat {
+        height: 340px;
+    }
+}

@@ -1,0 +1,188 @@
+/* Standalone outside subjects page (teaching step 2/2) */
+
+.specialistOutsideSubjectsMain {
+    width: 100%;
+    min-height: 100dvh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.specialistOutsideSubjects {
+    flex: 1;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 48px 20px 32px;
+    box-sizing: border-box;
+}
+
+.specialistAboutSection3Outside {
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.specialistAboutOutsideSectionTag {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 22px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.specialistAboutOutsideSectionTag span {
+    color: var(--secondColor);
+}
+
+.specialistAboutOutsideHeading {
+    margin: 1px 0 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 22px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.specialistAboutOutsideHeading span {
+    color: var(--secondColor);
+}
+
+.specialistAboutOutsideQuestion {
+    margin: 48px 0 0;
+    max-width: 720px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 22px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.35;
+}
+.specialistAboutOutsideQuestion span{
+    color: var(--secondColor);
+}
+
+.specialistAboutOutsideActions {
+    margin-top: 48px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px 28px;
+}
+
+.specialistAboutOutsideBtn {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 16px;
+    font-style: normal;
+    color: #fff;
+    background: #041d32;
+    border-radius: 10px;
+    border-width: 3px;
+    border-style: solid;
+    padding: 5px 38px;
+    min-width: 120px;
+    cursor: pointer;
+    transition:
+        background-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.15s ease;
+}
+
+.specialistAboutOutsideBtn--yes {
+    border-color: #3dff6e;
+}
+
+
+
+.specialistAboutOutsideBtn--no {
+    border-color: #ff3d3d;
+}
+
+
+
+.specialistAboutOutsideBtn.selected {
+    transform: scale(1.03);
+}
+
+.specialistOutsideSubjectsFooter {
+    width: 100%;
+    margin-top: 56px;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 16px;
+}
+
+.specialistOutsideSubjectsSubmitWrap {
+    padding: 3px;
+    border: 3px solid var(--secondColor);
+    border-radius: 25px;
+    background-color: transparent;
+}
+
+.specialistOutsideSubjectsSubmit {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 15px;
+    font-style: italic;
+    color: #fff;
+    background-color: #041d32;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    padding: 7px 24px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.specialistOutsideSubjectsSubmit:hover:not(:disabled) {
+    background-color: rgba(255, 117, 5, 0.1);
+}
+
+.specialistOutsideSubjectsSubmit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .specialistAboutOutsideSectionTag,
+    .specialistAboutOutsideHeading,
+    .specialistAboutOutsideQuestion {
+        font-size: 19px;
+    }
+
+    .specialistAboutOutsideActions {
+        margin-top: 36px;
+        gap: 16px;
+    }
+
+    .specialistAboutOutsideBtn {
+        font-size: 14px;
+        padding: 10px 40px;
+        min-width: 100px;
+    }
+}
+
+@media (max-width: 480px) {
+    .specialistAboutOutsideActions {
+        flex-direction: column;
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .specialistAboutOutsideBtn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,98 @@
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding: 16px 16px 11px 16px;
+  border-radius: 10px;
+}
+
+.experience-card-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  background-color: #e5e7eb;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.logo span {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff6600;
+}
+.experience-section {
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  border-bottom: 1px solid #ffffff80;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.content-stuff {
+  flex: 1;
+  font-family: poppins;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.content .title {
+  color: white;
+  font-family: poppins;
+  font-weight: 500;
+  font-size: 12px;
+  margin: 0;
+  line-height: 10px;
+}
+
+.content p {
+  font-family: poppins;
+  font-weight: 400;
+  font-size: 10px;
+  margin: 0;
+  line-height: 10px;
+  width: 100%;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.position,
+.duration,
+.location {
+  color: #fefefe;
+  font-size: 16px;
+}
+
+.description {
+  color: #ffffff;
+  font-family: jost;
+  font-size: 12px;
+  line-height: 20px;
+  margin: 0;
+  margin-top: 7px;
+}
+
+.experienceSectionLine {
+  width: 70%;
+  height: 1px;
+  background-color: #ffffff80;
+}
+.experienceSectionLine:last-child {
+  display: none;
+}

@@ -1,0 +1,468 @@
+.paymentCardsMain {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 40px;
+    min-height: 100vh;
+    min-height: 100dvh;
+    height: auto;
+    box-sizing: border-box;
+}
+
+.paymentCards {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.paymentCards p {
+    margin: 0;
+}
+
+.freePlanCard {
+    width: 100%;
+    height: fit-content;
+    background-color: #05233c;
+    border: 2px solid #4ca626;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 10px;
+}
+
+.freePlanCard h1,
+.monthlyCard h1,
+.quarterlyCard h1 {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    font-family: Shrikhand;
+    font-weight: 400;
+    color: white;
+    font-size: 25px;
+}
+
+.freePlanCard span {
+    color: var(--secondColor);
+}
+
+.freePlanCard h1 p {
+    color: #4ca626;
+    font-size: 25px;
+    padding-left: 5px;
+}
+
+.paymentSpan {
+    padding-left: 5px;
+}
+
+.freePlanCard p,
+.monthlyCard p,
+.quarterlyCard p,
+ul li {
+    color: white;
+    font-family: Poppins;
+    font-weight: 500;
+    font-style: italic;
+    font-size: 13px;
+}
+
+.PyementWorking {
+    font-family: Shrikhand !important;
+    font-style: normal !important;
+    margin: 10px 0 !important;
+}
+
+.freeTrialHighlight {
+    width: fit-content;
+    border: 1px solid #4ca626;
+    border-radius: 20px;
+    padding: 5px 8px;
+}
+
+.freeTrialHighlight span {
+    color: #4ca626;
+}
+
+.freeTrialHighlight p {
+    font-family: Shrikhand;
+    font-style: normal;
+    font-size: 15px;
+
+}
+
+.paymentPoints ul li {
+    margin-bottom: 15px;
+}
+
+.freeTrialHighlight2 {
+    padding: 5px 25px;
+    text-align: center;
+    max-width: 85%;
+}
+
+.planButton {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.planButton button {
+    border: 3px solid #4ca626;
+    background-color: #05233c;
+    padding: 5px 20px;
+    font-family: Shrikhand;
+    font-size: 20px;
+    color: white;
+    border-radius: 30px;
+}
+
+.paymentFooter {
+    width: 100%;
+    display: flex;
+    justify-content: start;
+}
+
+
+.monthlyCardsMain {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 24px;
+    width: 100%;
+    align-items: center;
+    /* background-color: yellow; */
+}
+
+.monthlyCardMain2 {
+    width: 100%;
+    /* background: red; */
+}
+
+.monthlyCard {
+    background-color: #05233c;
+    border: 2px solid #006efd;
+    padding: 10px 8px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.monthlyCard span {
+    color: #006efd;
+    margin-right: 7px;
+}
+
+.quarterlyCard span {
+    color: #ff7505;
+    margin-right: 7px;
+}
+
+.quarterlyCard {
+    width: 100%;
+    border: 2px solid #ff7505;
+    border-radius: 10px;
+    background-color: #05233c;
+    padding: 10px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+}
+
+.monthlyCardPrice {
+    font-size: 30px !important;
+    display: flex;
+    align-items: end !important;
+}
+
+.monthlyCardPrice p {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.PyementWorking2 {
+    margin-bottom: 0 !important;
+}
+
+.freeTrialHighlightMonth {
+    border: 1px solid #006efd;
+    text-align: center;
+}
+
+.freeTrialHighlightMonth p {
+    font-size: 14px;
+}
+
+.paymentError {
+    background-color: #ff4444;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+}
+
+.planButtonCard {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.paymentCardBtn {
+    border: 2px solid transparent !important;
+    padding: 8px 24px !important;
+    font-size: 16px !important;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.paymentCardBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.monthlyBtn {
+    background-color: #006efd !important;
+    color: white !important;
+}
+
+.quarterlyBtn {
+    background-color: #ff7505 !important;
+    color: white !important;
+}
+
+.middle {
+    font-family: Shrikhand;
+    font-size: 25px;
+    color: white;
+    /* margin: 0 !important; */
+    justify-self: center;
+    /* background-color: red; */
+    padding-left: 13px;
+    padding-bottom: 20px;
+}
+
+.paymentCardBtn {
+    background-color: #05233c !important;
+
+
+}
+
+.quarterlyBtn {
+    border: 3px solid var(--secondColor) !important;
+}
+
+.monthlyBtn {
+    border: 3px solid #006efd !important;
+}
+
+.freeTrialHighlightQuar {
+    border: 2px solid #ff7505;
+}
+
+.yearlyCard {
+    border-color: #8a098a;
+}
+
+.paymentLogo {
+    width: 35px;
+    margin-bottom: -20px;
+    /* height: 30px; */
+    rotate: calc(-20deg);
+}
+
+.monthlyCardPrice p {
+    font-family: Shrikhand !important;
+    font-size: 15px !important;
+}
+
+.yearlyCardPrice p {
+    color: white !important;
+    padding: 0 !important;
+}
+.yearlyHighlight{
+    border-color: #8a098a !important;
+}
+.planButtonYearly button{
+    border-color: #8a098a;
+}
+
+.dynamicFooterPaymentCards{
+    width: 100%;
+    margin-top: auto;
+}
+.dynamicFooterPaymentCards .privacy_policy_auth_mained_outed{
+    position: relative !important;
+}
+
+@media (max-width: 1024px) {
+    .paymentCardsMain {
+        padding: 24px 12px 24px;
+        box-sizing: border-box;
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        justify-content: flex-start;
+        overflow: visible;
+    }
+
+    .paymentCards {
+        max-width: 100%;
+    }
+
+    .monthlyCardsMain {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+    }
+
+    .middle {
+        padding: 0;
+        margin: 0 auto;
+    }
+
+    .freePlanCard h1,
+    .monthlyCard h1,
+    .quarterlyCard h1 {
+        font-size: 22px;
+        line-height: 1.3;
+        text-align: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .monthlyCardPrice {
+        font-size: 26px !important;
+    }
+
+    .paymentPoints ul {
+        padding-left: 18px;
+    }
+
+    .paymentPoints ul li {
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .paymentCardsMain {
+        height: auto;
+        min-height: 100vh;
+        min-height: 100dvh;
+        justify-content: flex-start;
+        align-items: stretch;
+        overflow: visible;
+        padding: 16px 10px 28px;
+        box-sizing: border-box;
+    }
+
+    .paymentCards {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    .freePlanCard,
+    .monthlyCard,
+    .quarterlyCard {
+        padding: 14px 10px;
+        border-radius: 12px;
+        width: 94%;
+    }
+
+    .freePlanCard h1,
+    .monthlyCard h1,
+    .quarterlyCard h1 {
+        font-size: 19px;
+    }
+
+    .monthlyCardPrice {
+        font-size: 23px !important;
+    }
+
+    .monthlyCardPrice p {
+        font-size: 13px !important;
+        margin-bottom: 3px;
+    }
+
+    .freePlanCard p,
+    .monthlyCard p,
+    .quarterlyCard p,
+    ul li {
+        font-size: 14px;
+        line-height: 1.45;
+        text-align: center;
+    }
+
+    .freeTrialHighlight {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 12px;
+        box-sizing: border-box;
+    }
+
+    .freeTrialHighlight2 {
+        max-width: 100%;
+        padding: 8px 10px;
+    }
+
+    .planButton button,
+    .paymentCardBtn {
+        width: 100%;
+        max-width: 520px;
+        box-sizing: border-box;
+    }
+
+    .planButton button {
+        font-size: 18px;
+        padding: 8px 14px;
+    }
+
+    .paymentCardBtn {
+        font-size: 15px !important;
+        padding: 9px 12px !important;
+    }
+
+    .paymentLogo {
+        width: 28px;
+        margin-bottom: -10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .paymentCardsMain {
+        padding: 16px 8px 0;
+    }
+
+    .freePlanCard h1,
+    .monthlyCard h1,
+    .quarterlyCard h1 {
+        font-size: 17px;
+    }
+
+    .monthlyCardPrice {
+        font-size: 20px !important;
+    }
+
+    .freePlanCard p,
+    .monthlyCard p,
+    .quarterlyCard p,
+    ul li {
+        font-size: 13px;
+    }
+
+    .planButton button,
+    .paymentCardBtn {
+        font-size: 14px !important;
+    }
+
+    .middle {
+        font-size: 18px;
+    }
+}

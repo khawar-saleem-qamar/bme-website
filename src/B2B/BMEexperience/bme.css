@@ -1,0 +1,479 @@
+.bme_experience_text {
+  color: #ff7505;
+  font-family: shrikhand;
+  font-size: calc(35px * var(--scale, 1));
+  line-height: calc(30px * var(--scale, 1));
+  font-weight: 500;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_steppings_text {
+  font-size: calc(28px * var(--scale, 1));
+  font-weight: 600;
+  color: white;
+  font-family: var(--popins);
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  font-style: italic;
+  line-height: calc(35px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  margin-top: calc(5px * var(--scale, 1));
+}
+.bme_steppings_text span {
+  color: #ff7505;
+}
+.bme_no_card {
+  color: #ff7505;
+  font-family: shrikhand;
+  font-size: calc(18.522px * var(--scale, 1));
+  font-weight: 500;
+  align-items: end;
+  width: 100%;
+  text-align: end;
+}
+.bme_no_card_risk {
+  font-family: shrikhand;
+  color: white;
+  font-size: calc(30px * var(--scale, 1));
+  font-weight: 500;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_no_card_risk span {
+  color: #5ce1e6;
+}
+.bme_explore_text_mania {
+  font-size: calc(25px * var(--scale, 1));
+  font-family: var(--popins);
+  font-weight: 600;
+  color: white;
+  width: 100%;
+  max-width: 100%;
+  line-height: calc(30px * var(--scale, 1));
+  text-align: center;
+  font-style: italic;
+}
+.bme_explore_text_mania span {
+  color: #ff7505;
+}
+.bme_start_seven_day button {
+  font-family: shrikhand;
+  color: white;
+  background-color: #05233c;
+  border: none;
+  outline: none;
+  padding: calc(3px * var(--scale, 1)) calc(60px * var(--scale, 1));
+  border-radius: calc(61.74px * var(--scale, 1));
+  border: calc(5px * var(--scale, 1)) solid #5ce1e6;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: calc(23px * var(--scale, 1));
+}
+
+.bme_start_seven_day button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+      rgba(92, 225, 230, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(92, 225, 230, 0.2);
+  border-color: #5ce1e6;
+}
+.bme_no_credit_Card {
+  width: calc(1000px * var(--scale, 1));
+  max-width: 100%;
+  background-color: #05233c;
+  padding: calc(6.174px * var(--scale, 1)) calc(12.348px * var(--scale, 1))
+    calc(15px * var(--scale, 1)) calc(12.348px * var(--scale, 1));
+  border-radius: calc(18.522px * var(--scale, 1));
+  border: calc(5px * var(--scale, 1)) solid #5ce1e6;
+  display: flex;
+  flex-direction: column;
+  gap: calc(24.696px * var(--scale, 1));
+  text-align: center;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bme_no_credit_Card:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1))
+      rgba(92, 225, 230, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(92, 225, 230, 0.2);
+  border-color: #5ce1e6;
+}
+.bme_card_miles {
+  color: #8a098a;
+  font-family: shrikhand;
+  font-size: calc(60px * var(--scale, 1));
+  position: absolute;
+  top: 0;
+  left: calc(18.522px * var(--scale, 1));
+}
+.bme_experience_text_colume {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.bme_experience_page_root {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  height: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.bme_experience_text_colume_screen {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  justify-content: center;
+  gap: calc(12.348px * var(--scale, 1));
+  align-items: center;
+}
+.bme_or_middle {
+  font-family: shrikhand;
+  font-size: calc(40px * var(--scale, 1));
+  color: #ff7505;
+  line-height: calc(30px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_yearly_assistance {
+  font-family: shrikhand;
+  font-size: calc(25px * var(--scale, 1));
+  line-height: calc(25px * var(--scale, 1));
+  color: white;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+}
+.bme_yearly_assistance span {
+  color: #ff7505;
+}
+.bme_yearly_img {
+  width: calc(25px * var(--scale, 1));
+  height: fit-content;
+  transform: rotate(-20deg);
+}
+.bme_yearly_img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.bme_yearly_img_mained {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+.bme_yealry_master_pine {
+  font-family: shrikhand;
+  color: #5ce1e6;
+  font-size: calc(23px * var(--scale, 1));
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  line-height: calc(24.696px * var(--scale, 1));
+  margin-top: calc(-11px * var(--scale, 1));
+}
+.bme_yealry_master_pine span {
+  color: white;
+}
+.bme_yearlu_jonathan {
+  font-family: var(--popins);
+  font-style: italic;
+  font-size: calc(18px * var(--scale, 1));
+  color: white;
+  font-weight: 600;
+  text-shadow: 0 calc(4.9392px * var(--scale, 1))
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.45);
+  line-height: calc(18.522px * var(--scale, 1));
+}
+.bme_yealry_button_text_clime button {
+  color: white;
+  font-family: shrikhand;
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid #8a098a;
+  border-radius: calc(61.74px * var(--scale, 1));
+  padding: 0 calc(37.044px * var(--scale, 1));
+  margin-top: calc(17.2872px * var(--scale, 1));
+  font-size: calc(20px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.bme_yealry_button_text_clime button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+      rgba(138, 9, 138, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(138, 9, 138, 0.2);
+  border-color: #8a098a !important;
+}
+.bme_yearly_img_mained_climb {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(6.174px * var(--scale, 1));
+  border: calc(12px * var(--scale, 1)) solid #8a098a;
+  border-radius: calc(24.696px * var(--scale, 1));
+  padding: calc(12.348px * var(--scale, 1)) calc(12.348px * var(--scale, 1))
+    calc(6.174px * var(--scale, 1)) calc(12.348px * var(--scale, 1));
+  width: calc(543.312px * var(--scale, 1));
+  max-width: 100%;
+  text-align: center;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.bme_yearly_img_mained_climb:hover {
+  transform: translateY(calc(-5px * var(--scale, 1))) scale(1.02);
+  box-shadow:
+    0 calc(10px * var(--scale, 1)) calc(25px * var(--scale, 1))
+      rgba(138, 9, 138, 0.3),
+    0 0 calc(20px * var(--scale, 1)) rgba(138, 9, 138, 0.2);
+  border-color: #8a098a !important;
+}
+.bme_star_point_text {
+  position: absolute;
+  top: calc(-2.4696px * var(--scale, 1));
+  left: calc(6.174px * var(--scale, 1));
+  color: #8a098a;
+  font-family: shrikhand;
+  font-weight: 500;
+  font-size: calc(40px * var(--scale, 1));
+  text-shadow: calc(4.9392px * var(--scale, 1)) 0
+    calc(7.4088px * var(--scale, 1)) rgba(0, 0, 0, 0.35);
+}
+.bme_star_point_text:hover {
+  border-color: #8a098a;
+}
+
+.bme_whole_community {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  bottom: calc(12.348px * var(--scale, 1));
+}
+.privacy_term_text_blue_link {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 0 calc(20px * var(--scale, 1));
+  box-sizing: border-box;
+  /* background-color: red; */
+}
+.explore_bme_client_option button {
+  color: white;
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  background-color: #05233c;
+  padding: calc(1px * var(--scale, 1)) calc(14px * var(--scale, 1));
+  font-family: shrikhand;
+  font-size: calc(21px * var(--scale, 1));
+  border-radius: calc(20px * var(--scale, 1));
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.explore_bme_client_option button:hover {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1))
+      rgba(255, 117, 5, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.2);
+  border-color: #ff7505;
+}
+
+.explore_bme_client_option_geen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(12px * var(--scale, 1));
+}
+
+@media (max-width: 800px) {
+  .bme_experience_page_root {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .bme_experience_text_colume_screen {
+    justify-content: flex-start;
+    padding: 16px 12px 20px;
+    box-sizing: border-box;
+    gap: 12px;
+  }
+
+  .bme_experience_text {
+    font-size: 22px;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .bme_steppings_text {
+    font-size: 15px;
+    line-height: 1.35;
+    text-align: center;
+    margin-top: 4px;
+  }
+
+  .bme_no_credit_Card,
+  .bme_yearly_img_mained_climb {
+    width: 100%;
+    max-width: 640px;
+    border-width: 3px;
+    border-radius: 14px;
+    padding: 10px 10px 12px;
+    box-sizing: border-box;
+    gap: 12px;
+  }
+
+  .bme_card_miles,
+  .bme_star_point_text {
+    font-size: 30px;
+    left: 8px;
+  }
+
+  .bme_no_card {
+    font-size: 14px;
+    text-align: end;
+  }
+
+  .bme_no_card_risk,
+  .bme_yearly_assistance {
+    font-size: 17px;
+    line-height: 1.2;
+  }
+
+  .bme_explore_text_mania,
+  .bme_yearlu_jonathan {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .bme_or_middle {
+    font-size: 28px;
+    line-height: 1.2;
+  }
+
+  .bme_yearly_img_mained {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .bme_yearly_img {
+    width: 24px;
+    flex: 0 0 24px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-20deg);
+  }
+
+  .bme_yearly_img img {
+    width: 24px;
+    max-width: 24px;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .bme_yealry_master_pine {
+    font-size: 17px;
+    line-height: 1.3;
+    margin-top: 0;
+  }
+
+  .bme_start_seven_day button,
+  .bme_yealry_button_text_clime button,
+  .explore_bme_client_option button {
+    font-size: 14px;
+    border-width: 2px;
+    border-radius: 18px;
+    padding: 4px 14px;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .privacy_term_text_blue_link {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 0;
+  }
+
+  .privacy_term_text {
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .bme_experience_text_colume_screen {
+    padding: 12px 10px 16px;
+    gap: 10px;
+  }
+
+  .bme_experience_text {
+    font-size: 19px;
+  }
+
+  .bme_steppings_text {
+    font-size: 13px;
+  }
+
+  .bme_no_credit_Card,
+  .bme_yearly_img_mained_climb {
+    border-radius: 12px;
+    padding: 8px 8px 10px;
+    gap: 10px;
+  }
+
+  .bme_card_miles,
+  .bme_star_point_text {
+    font-size: 24px;
+  }
+
+  .bme_no_card_risk,
+  .bme_yearly_assistance,
+  .bme_yealry_master_pine {
+    font-size: 15px;
+  }
+
+  .bme_explore_text_mania,
+  .bme_yearlu_jonathan {
+    font-size: 12px;
+  }
+
+  .bme_yearly_img {
+    width: 20px;
+    flex-basis: 20px;
+  }
+
+  .bme_yearly_img img {
+    width: 20px;
+    max-width: 20px;
+  }
+
+  .bme_start_seven_day button,
+  .bme_yealry_button_text_clime button,
+  .explore_bme_client_option button {
+    font-size: 13px;
+    max-width: 280px;
+  }
+}

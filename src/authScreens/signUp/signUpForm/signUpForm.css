@@ -1,0 +1,725 @@
+.signUpForm {
+  width: 100%;
+  /* height: 50vh; */
+  padding-left: 5rem;
+  box-sizing: border-box;
+}
+
+.signupFormHeading {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+}
+.signupFormHeading p {
+  margin: 0;
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 49.89px;
+  letter-spacing: 3%;
+  text-align: center;
+  color: white;
+}
+.signupFormHeading p span {
+  color: var(--secondColor);
+}
+.signupFormHeading p:nth-child(2) {
+  font-family: Reddit Sans;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.signupFormImg {
+  display: flex;
+  align-items: end;
+  gap: 16px;
+}
+.signupFormImgCont {
+  width: 130px;
+  height: 150px;
+  border-radius: 80px 15px 15px 15px;
+  box-shadow: 0px 4px 4px var(--sds-size-depth-025) #0000008a;
+  background-color: #e6f4ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.signupFormImgCont img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 80px 15px 15px 15px;
+}
+.signupFormImgCont p {
+  color: var(--inputText);
+  /* display: flex; */
+  font-weight: 700;
+  font-family: Reddit Sans;
+  margin: 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1rem;
+}
+.signupFormImgCont p img {
+  width: 3rem;
+  border-radius: 1px;
+}
+
+.signupFormImgCont p svg {
+}
+
+.signupFormUploadImgButton button {
+  width: 170px;
+  height: 45px;
+  border-radius: 15px;
+  border: 1px solid #000000;
+  background-color: #0090ff;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 21.01px;
+  letter-spacing: -2%;
+  text-align: center;
+  color: white;
+}
+
+.signUpFormInputsGroups {
+  display: flex;
+  gap: 10px;
+}
+.signUpFormInputGroup {
+  width: 100%;
+  margin-top: 15px;
+}
+.signUpFormInputGroup p {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: white;
+  margin: 0;
+  margin-bottom: 15px;
+}
+.signUpFormInputGroup input,
+.signUpFormInputGroup textarea,
+.signUpFormInputGroup .react-tel-input .form-control {
+  border-radius: 10px;
+  background-color: #e6f4ff;
+  width: 100%;
+  height: 55px;
+  border: none;
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: #001a2e;
+  padding-left: 15px;
+  box-sizing: border-box;
+}
+
+.signUpFormInputGroup .react-tel-input .form-control {
+  padding-left: 3rem;
+}
+.react-tel-input .selected-flag {
+  background-color: #e6f4ff;
+}
+.signUpForm .react-tel-input .country-list .country,
+.signUpForm .react-tel-input .country-list .country .country-name,
+.signUpForm .react-tel-input .country-list .country .dial-code {
+  color: #001a2e;
+}
+.signUpFormInputGroup textarea {
+  padding-top: 8px;
+}
+.signUpFormInputGroup input:focus,
+.signUpFormInputGroup textarea:focus {
+  border: none;
+  outline: none;
+}
+.signUpFormInputGroup input::placeholder,
+.signUpFormInputGroup textarea::placeholder {
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: #001a2e;
+}
+
+.signUpFormInputGroup {
+  position: relative;
+  width: 100%;
+}
+
+.signUpFormInputGroup select {
+  border-radius: 10px;
+  background-color: #e6f4ff;
+  width: 100%;
+  height: 55px;
+  border: none;
+  font-family: Plus Jakarta Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: #001a2e;
+  padding-left: 15px;
+  padding-right: 40px; /* Space for the arrow */
+  box-sizing: border-box;
+  appearance: none; /* Removes default dropdown arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  cursor: pointer;
+}
+.signUpFormInputGroup select:focus {
+  outline: none;
+}
+
+/* Custom dropdown arrow */
+.signUpFormInputGroup .selectArrow {
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  width: 18px; /* Adjust based on your SVG size */
+  height: 18px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50%;
+}
+
+.signUpFormInputIcons {
+  display: flex;
+  background-color: #e6f4ff;
+  padding: 0 15px;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+.signUpFormInputIcons1 {
+  display: flex;
+  background-color: #e6f4ff;
+  padding: 0 15px 0 0;
+  box-sizing: border-box;
+  border-radius: 10px;
+}
+
+.signupMainButton {
+  margin-top: 38px;
+}
+
+.signUpAlready p {
+  margin: 0;
+  font-family: Plus Jakarta Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  color: white;
+  margin-top: 30px;
+  cursor: pointer;
+}
+.signUpAlready p span {
+  color: var(--secondColor);
+}
+
+@media (max-width: 1100px) {
+  .signUpForm {
+    padding-left: 0rem;
+  }
+  .signupFormHeading p {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (max-width: 1024px) {
+  .signupFormHeading p {
+    font-size: 32px;
+    width: 450px;
+  }
+  .signupFormHeading {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    align-items: center;
+  }
+  .signupFormImgCont p img {
+    width: 2rem;
+  }
+  .signUpFormInputGroup textarea::placeholder {
+    font-size: 15px;
+  }
+}
+@media (max-width: 768px) {
+  .signupFormHeading p {
+    font-size: 28px;
+    width: 400px;
+  }
+  .signupFormHeading {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%;
+    align-items: center;
+  }
+  .signupFormImgCont p img {
+    width: 2rem;
+  }
+  .signupFormImgCont {
+    width: 110px;
+    height: 126px;
+  }
+  .signupFormImgCont p {
+    font-size: 14px;
+    margin-top: 0.7rem;
+  }
+  .signupFormUploadImgButton button {
+    width: 138px;
+    height: 40px;
+    font-size: 14px;
+  }
+  .signUpFormInputGroup textarea::placeholder {
+    font-size: 14px;
+  }
+}
+@media (max-width: 550px) {
+  .signupFormHeading p {
+    font-size: 24px;
+    line-height: 38px;
+    width: 320px;
+  }
+  .signupFormImgCont p img {
+    width: 1.8rem;
+  }
+  .signupFormImgCont {
+    width: 100px;
+    height: 110px;
+  }
+  .signupFormImgCont p {
+    font-size: 13px;
+    margin-top: 0.8rem;
+  }
+  .signupFormUploadImgButton button {
+    width: 120px;
+    height: 38px;
+    font-size: 13px;
+  }
+  .signUpFormInputGroup textarea::placeholder {
+    font-size: 14px;
+  }
+  .signUpFormInputGroup textarea::placeholder {
+    font-size: 13px;
+  }
+  .SignUpiconInput {
+    width: 15px;
+  }
+  .passwordToggleIcon {
+    width: 15px;
+  }
+}
+.otpModalButtons {
+  display: flex;
+  justify-content: space-around;
+}
+
+.otpModalButtons button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.otpModalButtons button:first-child {
+  background-color: #007bff;
+  color: white;
+}
+
+.otpModalButtons button:last-child {
+  background-color: #dc3545;
+  color: white;
+}
+.forgetContent h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #333;
+}
+
+.forgetContent p {
+  margin-bottom: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.forgetContent input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+.enter_h22 {
+  font-size: 20px !important;
+  color: white !important;
+}
+
+/* ========== Claim signup (7 Days Free) — right-side form only ========== */
+.signUpForm.claimSignup {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 12px 12px 24px 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.claimSignup__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 10px;
+  border: 2px solid #ff6600;
+  border-radius: 999px;
+  font-family: Poppins, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  margin-bottom: 22px;
+}
+
+.claimSignup__title {
+  margin: 0;
+  font-family: Shrikhand;
+  font-weight: 300;
+  font-size: clamp(1.55rem, 2.8vw, 2.1rem);
+  line-height: 1.15;
+  color: #ffffff;
+}
+
+.claimSignup__title span {
+  display: inline-block;
+  font-family: Shrikhand, Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #ff6600;
+}
+
+.claimSignup__sub {
+  margin: 12px 0 28px;
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.claimSignup__field {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.claimSignup__field label {
+  display: block;
+  margin: 0 0 8px;
+  font-family: Poppins, system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #ffffff;
+}
+
+.claimSignup__field input,
+.claimSignup__passwordWrap input {
+  width: 100%;
+  height: 45px;
+  box-sizing: border-box;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 2px solid #ff6600;
+  background: #00223e;
+  color: #ffffff;
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.claimSignup__field input::placeholder,
+.claimSignup__passwordWrap input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.claimSignup__field input:focus,
+.claimSignup__passwordWrap input:focus {
+  border-color: #ff8533;
+  box-shadow: 0 0 0 1px rgba(255, 102, 0, 0.35);
+}
+
+.claimSignup__passwordWrap {
+  position: relative;
+  width: 100%;
+}
+
+.claimSignup__passwordWrap input {
+  padding-right: 48px;
+}
+
+.claimSignup__eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.claimSignup__eye img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+  opacity: 0.85;
+}
+
+.claimSignup__cta {
+  margin-top: 14px;
+  width: 100%;
+  max-width: 300px;
+  min-height: 40px;
+  padding: 0px 28px;
+  border-radius: 999px;
+  border: 2.5px solid #ff6600;
+  background: #00223e;
+  color: #ff6600;
+  font-family: Shrikhand, Georgia, serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.claimSignup__cta:hover:not(:disabled) {
+  background: rgba(255, 102, 0, 0.12);
+}
+
+.claimSignup__cta:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.claimSignup__nocard {
+  margin: 12px 0 0;
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+}
+
+.claimSignup__login {
+  margin: 24px 0 0;
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 0.95rem;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.claimSignup__login span {
+  color: #ff6600;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.claimSignup__login span:hover {
+  text-decoration: underline;
+}
+
+/* Legal / copyright live in AuthFooter — hide duplicates on split layout */
+.claimSignup__legal,
+.claimSignup__copy {
+  display: none;
+}
+
+/* OTP modal on claim form */
+.claimOtpModal.forgetModal {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(11, 45, 72, 0.82);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+  box-sizing: border-box;
+  padding: 16px;
+}
+
+.claimOtpModal .forgetContent {
+  width: 100%;
+  max-width: 420px;
+  background: #0b2d48;
+  border: 2px solid #ff6600;
+  border-radius: 16px;
+  padding: 20px 24px 24px;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.claimOtpModal .forgetContent h2,
+.claimOtpModal .forgetContent p,
+.claimOtpModal .enter_h22 {
+  color: #ffffff !important;
+}
+
+.claimOtpModal .forgetContent input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 48px;
+  border-radius: 10px;
+  border: 2px solid #ff6600;
+  background: transparent;
+  color: #fff;
+  padding: 0 14px;
+  margin-bottom: 16px;
+}
+
+.claimOtpModal .otpModalButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.claimOtpModal .otpModalButtons button:first-child {
+  background: transparent;
+  border: 2px solid #ff6600;
+  color: #ff6600;
+  font-family: Shrikhand, Georgia, serif;
+  font-style: italic;
+  font-size: 1.1rem;
+  border-radius: 999px;
+  padding: 12px 18px;
+}
+
+.claimOtpModal .otpModalButtons button:last-child {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #fff;
+  border-radius: 999px;
+  padding: 10px 18px;
+}
+
+@media (max-width: 1100px) {
+  .signUpForm.claimSignup {
+    padding: 12px 0 24px;
+  }
+
+  .claimSignup__legal,
+  .claimSignup__copy {
+    display: none;
+  }
+
+  .claimSignup__copy {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .claimSignup__badge {
+    font-size: 0.75rem;
+    padding: 7px 14px;
+  }
+
+  .claimSignup__legal {
+    gap: 12px 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+/* ========== Mobile-only overrides (append) ========== */
+@media (max-width: 768px) {
+  .signupFormHeading p {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .signUpFormInputsGroups {
+    flex-direction: column;
+    gap: 0;
+  }
+  .signupFormImg {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+  .signUpForm.claimSignup {
+    padding-left: 0;
+    padding-right: 0;
+    max-width: 100%;
+  }
+  .claimSignup__cta {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .signupFormHeading p {
+    font-size: 22px;
+    line-height: 1.25;
+    width: 100%;
+  }
+  .signupFormImgCont {
+    width: 88px;
+    height: 100px;
+  }
+  .signupFormUploadImgButton button {
+    width: 100%;
+    max-width: 200px;
+  }
+  .signUpFormInputGroup input,
+  .signUpFormInputGroup textarea,
+  .signUpFormInputGroup select,
+  .signUpFormInputGroup .react-tel-input .form-control {
+    height: 48px;
+    font-size: 16px; /* iOS zoom guard */
+  }
+  .claimSignup__title {
+    font-size: 1.4rem;
+  }
+  .claimSignup__sub {
+    font-size: 0.9rem;
+    margin: 10px 0 20px;
+  }
+  .claimOtpModal .forgetContent {
+    padding: 16px;
+  }
+}

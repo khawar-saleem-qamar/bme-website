@@ -1,0 +1,203 @@
+/* Math Equation Styles - Only affects math equations, preserves existing colors */
+
+/* Hide KaTeX error messages completely */
+.katex .katex-error {
+  display: none !important;
+  visibility: hidden !important;
+  color: transparent !important;
+}
+
+/* Ensure math equations render properly - only target math equation elements */
+.math-equation-rendered,
+.math-equation-rendered.katex-rendered {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 2px;
+  line-height: normal;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  word-wrap: break-word;
+}
+
+/* Display mode equations (with fractions) - render on their own line with proper spacing */
+.math-equation-block {
+  display: block !important;
+  margin: 1.5em auto !important;
+  padding: 0.5em 0 !important;
+  text-align: center !important;
+  clear: both;
+  width: 100% !important;
+  max-width: 100% !important;
+}
+
+/* Force block display for Δθ equations specifically */
+.math-equation-block[data-math-type="display"] {
+  display: block !important;
+  width: 100% !important;
+}
+
+/* Ensure parent elements don't force inline display for block equations */
+p .math-equation-block,
+strong .math-equation-block,
+div .math-equation-block,
+span .math-equation-block {
+  display: block !important;
+  width: 100% !important;
+  margin: 1.5em auto !important;
+}
+
+/* Force MathJax display mode rendering inside block equations */
+.math-equation-block MathJax,
+.math-equation-block .MathJax {
+  display: block !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+/* Ensure MathJax mjx-container in display mode */
+.math-equation-block mjx-container[display="true"],
+.math-equation-block .MathJax[display="true"] {
+  display: block !important;
+  margin: 0 auto !important;
+  text-align: center !important;
+}
+
+.math-equation-block .katex-display,
+.math-equation-block .katex {
+  display: inline-block !important;
+  text-align: center !important;
+  margin: 0 !important;
+  font-size: 1.15em !important;
+}
+
+/* Force display mode styling even for inline katex when it has fractions */
+.math-equation-block .katex {
+  font-size: 1.2em !important;
+}
+
+/* Ensure fractions render vertically with proper sizing */
+.katex .frac-line {
+  border-bottom-width: 0.04em !important;
+  border-bottom-style: solid !important;
+  width: 100% !important;
+}
+
+.katex .frac {
+  vertical-align: 0.5em !important;
+}
+
+/* Ensure numerator is on top */
+.katex .frac .vlist-t {
+  display: inline-table !important;
+  vertical-align: middle !important;
+}
+
+/* Proper vertical stacking for fractions */
+.katex .mfrac {
+  display: inline-block !important;
+  vertical-align: middle !important;
+  text-align: center !important;
+}
+
+/* Make fraction line visible and centered */
+.katex .frac .frac-line {
+  display: block !important;
+  width: 100% !important;
+  border-bottom-width: 0.04em !important;
+}
+
+/* Ensure proper spacing around fractions */
+.katex .mord.frac {
+  display: inline-block !important;
+  vertical-align: -0.5em !important;
+}
+
+/* Scaling brackets around fractions */
+.katex .delimsizing,
+.katex .delim-size4 {
+  vertical-align: -0.95em !important;
+}
+
+/* Force color inheritance on KaTeX elements - use parent color */
+.katex-rendered .katex,
+.katex-rendered .katex *,
+.katex-rendered .katex svg,
+.katex-rendered .katex path {
+  color: inherit !important;
+  fill: currentColor !important;
+  stroke: currentColor !important;
+}
+
+/* Style for failed renders - inherit parent color */
+.math-render-failed {
+  /* font-family: 'Times New Roman', serif; */
+  /* font-style: italic; */
+  color: inherit !important;
+}
+
+/* KaTeX rendered equations - inherit color */
+.katex-rendered {
+  font-size: 1.1em;
+  color: inherit !important;
+}
+
+.katex-rendered .katex {
+  font-size: 1em;
+  color: inherit !important;
+}
+
+/* Ensure proper spacing - allow wrapping for long equations */
+.math-equation {
+  white-space: normal;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  max-width: 100%;
+  color: inherit !important;
+  display: inline-block;
+}
+
+/* Prevent red error colors - inherit instead of forcing white */
+.katex .katex-error,
+.katex-error {
+  color: inherit !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Math equation container - inherit parent color and prevent overflow */
+.courseDetailsDesignBLeftDesc .math-equation-rendered,
+.courseDetailsDesignBLeftDesc .math-equation {
+  display: inline-block;
+  margin: 2px 0;
+  color: inherit !important;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  word-wrap: break-word;
+}
+
+/* Only target math equation data attributes - inherit color */
+.courseDetailsDesignBLeftDesc [data-latex].math-equation {
+  color: inherit !important;
+  max-width: 80%;
+  overflow-x: auto;
+}
+
+/* Prevent KaTeX from causing horizontal overflow */
+.courseDetailsDesignBLeftDesc .katex {
+  max-width: 10%;
+  /* word-break: break-all !important; */
+  /* white-space: wrap; */
+  box-sizing: border-box;
+  /* word-wrap: break-word; */
+  overflow: visible;
+}
+
+.courseDetailsDesignBLeftDesc .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  /* word-break: break-all; */
+  word-wrap: break-word;
+}

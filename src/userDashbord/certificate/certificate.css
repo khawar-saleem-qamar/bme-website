@@ -1,0 +1,273 @@
+.resourcesDashboard {
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.certificateOrgBranding {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+  background: rgba(68, 96, 255, 0.1);
+  border: 1px solid rgba(68, 96, 255, 0.3);
+  border-radius: 10px;
+}
+
+.certificateOrgBranding__logo {
+  max-height: 40px;
+  max-width: 120px;
+  object-fit: contain;
+}
+
+.certificateOrgBranding__name {
+  font-weight: 600;
+  color: var(--secondColor, #4460ff);
+  font-size: 1.1rem;
+}
+
+.dashboardTitle {
+  text-align: center;
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+.noCertificates {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #e74c3c;
+}
+
+.certificateGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.certificateCard {
+  background: linear-gradient(
+    61.09deg,
+    #134064 0%,
+    #00213a 34.33%,
+    #001220 69.31%
+  );
+  box-shadow: 0px 0px 4px 4px #4460ff;
+  border-radius: 10px;
+  padding: 15px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.certificateCard:hover {
+  transform: translateY(-5px);
+}
+
+.certificatePreview {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.pdfPreview {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.courseTitle {
+  font-size: 1.2rem;
+  color: var(--secondColor);
+  margin: 10px 0;
+  text-align: center;
+  font-family: Poppins;
+}
+
+.appliedDate,
+.status {
+  font-size: 0.9rem;
+  color: #fffafa;
+  text-align: center;
+  margin: 5px 0;
+  font-family: Poppins;
+}
+
+.dialogOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.815);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.dialogBox {
+  background: #001221;
+  border-radius: 10px;
+  box-shadow: 0px 0px 4px 4px #0090ff;
+  padding: 20px;
+  width: 90%;
+  max-width: 800px;
+  position: relative;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.closeButton:hover {
+  background: #c0392b;
+}
+
+.dialogTitle {
+  font-size: 1.8rem;
+  color: var(--secondColor);
+  font-family: Poppins;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.pdfViewer {
+  width: 100%;
+  height: 500px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.dialogActions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.downloadButton {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.downloadButton:hover {
+  background: #2980b9;
+}
+
+.noCertificatess {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.noCertificates {
+  font-family: Poppins;
+  color: white;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+
+@media (max-width: 768px) {
+  .resourcesDashboard {
+    padding: 12px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  .dashboardTitle {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    color: #fff;
+  }
+
+  .loading {
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #a8b3c7;
+  }
+
+  .loading::after {
+    content: "Loading certificates…";
+    font-family: Poppins, sans-serif;
+    font-size: 0.95rem;
+  }
+
+  .noCertificates {
+    font-size: 1.05rem;
+    padding: 24px 12px;
+    color: #fff;
+  }
+
+  .certificateGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .certificateCard {
+    max-width: 100%;
+  }
+
+  .pdfViewer {
+    height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .resourcesDashboard {
+    padding: 8px;
+  }
+
+  .dashboardTitle {
+    font-size: 1.35rem;
+  }
+
+  .certificatePreview {
+    height: 160px;
+  }
+
+  .dialogBox {
+    width: 96%;
+    padding: 14px;
+    max-height: 90vh;
+  }
+
+  .dialogTitle {
+    font-size: 1.25rem;
+  }
+
+  .pdfViewer {
+    height: 240px;
+  }
+
+  .downloadButton {
+    width: 100%;
+  }
+}

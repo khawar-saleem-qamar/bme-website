@@ -1,0 +1,150 @@
+.last_bme_insititue {
+  font-family: var(--popins);
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(22px * var(--scale, 1));
+  font-weight: 600;
+  font-style: italic;
+  color: white;
+  text-align: center;
+}
+.last_bme_insititue_mained {
+  display: flex;
+  flex-direction: column;
+  gap: calc(24.696px * var(--scale, 1));
+}
+.last_bme_insitittue_textarea_mained {
+  width: 100%;
+  height: calc(320px * var(--scale, 1));
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(25px * var(--scale, 1));
+  font-family: var(--popins);
+  font-size: calc(20px * var(--scale, 1));
+  padding: calc(18px * var(--scale, 1));
+  color: white;
+  box-sizing: border-box;
+}
+.institue_fourth_Section_filmed {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(24.696px * var(--scale, 1));
+}
+.layput_bme_insititute_column {
+  display: flex;
+  flex-direction: column;
+  gap: calc(8.6436px * var(--scale, 1));
+}
+.custom_jine {
+  gap: calc(12.348px * var(--scale, 1));
+  /* background-color: lime; */
+  padding-right: 0;
+}
+.institue_fourth_Section_iron {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(37.044px * var(--scale, 1));
+  /* background-color: red; */
+}
+.institute_tolly_cars {
+  width: fit-content;
+  height: fit-content;
+  border: calc(3px * var(--scale, 1)) solid #ff7505;
+  padding: calc(5px * var(--scale, 1)) calc(6px * var(--scale, 1));
+  border-radius: calc(25px * var(--scale, 1));
+  background-color: #05233c;
+}
+.institute_tolly_cars button {
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(26px * var(--scale, 1));
+  color: white;
+  font-family: shrikhand;
+  font-size: calc(27px * var(--scale, 1));
+  padding: calc(6.174px * var(--scale, 1)) calc(12.348px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.institute_tolly_cars button:hover:not(:disabled) {
+  transform: translateY(calc(-3px * var(--scale, 1))) scale(1.05);
+  box-shadow:
+    0 calc(8px * var(--scale, 1)) calc(20px * var(--scale, 1)) rgba(255, 117, 5, 0.3),
+    0 0 calc(15px * var(--scale, 1)) rgba(255, 117, 5, 0.2);
+  border-color: #ff7505;
+}
+
+.institute_tolly_cars button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.institute_height_line_white {
+  width: calc(2.4696px * var(--scale, 1));
+  height: calc(370.44px * var(--scale, 1));
+  background-color: white;
+  color: white;
+}
+.institue_fourth_color_white {
+  display: flex;
+  align-items: center;
+  gap: calc(74.088px * var(--scale, 1));
+}
+
+.institute_step6_save_wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: calc(16px * var(--scale, 1));
+}
+
+@media screen and (max-width: 800px) {
+  .institue_fourth_color_white {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .institute_height_line_white {
+    display: none;
+  }
+
+  .institue_fourth_Section_filmed,
+  .institue_fourth_Section_iron {
+    width: 100%;
+    gap: 16px;
+  }
+
+  .last_bme_insititue {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
+  .last_bme_insitittue_textarea_mained {
+    height: 220px;
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .institute_tolly_cars button {
+    font-size: 20px;
+    padding: 8px 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .last_bme_insititue {
+    font-size: 14px;
+  }
+
+  .last_bme_insitittue_textarea_mained {
+    height: 190px;
+    font-size: 14px;
+  }
+
+  .institute_tolly_cars button {
+    font-size: 17px;
+  }
+}

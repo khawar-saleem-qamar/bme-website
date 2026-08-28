@@ -1,0 +1,53 @@
+.bme-trunc-hover {
+  cursor: default;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .bme-trunc-hover--has-tip {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Used when lines={N} — parent may also set clamp; this is a safe fallback */
+.bme-trunc-hover--lines {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+}
+
+.bme-trunc-hover--lines-2 {
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.bme-trunc-hover-tip {
+  position: fixed;
+  z-index: 100000;
+  max-width: min(360px, calc(100vw - 24px));
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #001221;
+  color: #fff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 2px 2px #4460ff;
+  font-family: Poppins, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.45;
+  text-align: left;
+  white-space: normal;
+  pointer-events: none;
+}
+
+/* Near top / start of screen — open below the text */
+.bme-trunc-hover-tip--below {
+  transform: translateX(-50%);
+}
+
+/* Near bottom / end of screen — open above the text */
+.bme-trunc-hover-tip--above {
+  transform: translate(-50%, -100%);
+}

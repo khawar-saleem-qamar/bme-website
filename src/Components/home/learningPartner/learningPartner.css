@@ -1,0 +1,113 @@
+.learningpartnerMain {
+  width: 98%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.learningPartner {
+  width: 100%;
+  max-width: 1360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.learningPartnerHeading {
+  width: 100%;
+  max-width: 760px;
+}
+
+.learningPartnerHeading p {
+  font-family: Shrikhand;
+  font-size: 28px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 37px;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: var(--heading);
+  margin: 0;
+  margin-bottom: 37px;
+}
+.learningPartnerHeading p span {
+  color: var(--secondColor);
+}
+
+.learningPartnerDescTop {
+  width: 90%;
+  /* max-width: 615px; */
+}
+
+.learningPartnerDescTop p {
+  font-family: Poppins;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 39.84px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .learningPartnerHeading p {
+    font-size: 26px;
+    line-height: 35px;
+    margin-bottom: 34px;
+  }
+  .learningPartnerDescTop p {
+    font-size: 22px;
+    line-height: 37.84px;
+  }
+}
+@media (max-width: 480px) {
+  .learningPartnerHeading p {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 34px;
+  }
+  .learningPartnerDescTop p {
+    font-size: 15px;
+    line-height: 28.84px;
+  }
+  .learningPartnerDesc ul li {
+    font-size: 17px !important;
+  }
+  .learningPartnerDesc ul li::marker {
+    font-size: 20px !important;
+  }
+  .learningPartnerDesc ul li p {
+    font-size: 14px !important;
+  }
+}
+
+@media (max-width: 390px) {
+  .learningPartnerHeading p {
+    font-size: 21.5px;
+    line-height: 33px;
+    margin-bottom: 32px;
+  }
+  .learningPartnerDescTop p {
+    font-size: 17px;
+    line-height: 35.84px;
+  }
+}
+@media (max-width: 365px) {
+  .learningPartnerHeading p {
+    font-size: 18px;
+  }
+}
+@media (max-width: 1300px) {
+  .learningpartnerMain,
+  .learningParnetPointsMain {
+    padding: 0 20px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}

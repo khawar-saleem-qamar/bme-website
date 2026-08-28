@@ -1,0 +1,225 @@
+.specialistFormMain {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.specialistForm {
+   width: 100%;
+    max-width: 1280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    padding: 40px 24px 32px;
+    box-sizing: border-box;
+}
+
+.specialistForm h1 {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 35px;
+    color: #fff;
+    line-height: 1.2;
+    font-style: italic;
+    text-align: center;
+}
+
+.specialistForm h1 > span:first-of-type {
+    color: var(--secondColor);
+}
+
+.specialistForm h1 > span:last-of-type {
+    color: var(--secondColor);
+}
+
+.specialistFormSubtitle {
+    margin: 20px 0 0;
+    max-width: 1000px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 18px;
+    line-height: 1.45;
+    color: #fff;
+    text-align: center;
+}
+
+.specialistFormFields {
+    width: 100%;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+}
+
+.specialistFormRow {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 24px 32px;
+    width: 100%;
+}
+
+.specialistFormRow--top {
+    max-width: 900px;
+}
+
+.specialistFormRow--bottom {
+    max-width: 650px;
+}
+
+.specialistFormField {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    text-align: left;
+}
+
+.specialistFormField--name {
+    flex: 0 1 280px;
+    width: 100%;
+    max-width: 300px;
+}
+
+.specialistFormField--email {
+    flex: 1 1 360px;
+    min-width: 260px;
+    max-width: 520px;
+}
+
+.specialistFormField--password {
+    flex: 1 1 300px;
+    min-width: 240px;
+    max-width: 340px;
+}
+
+.specialistFormLabel {
+    font-family: Poppins, sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 16px;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.specialistFormInput {
+    width: 100%;
+    box-sizing: border-box;
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    background-color: transparent;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: 15px;
+    padding: 3px 15px;
+    outline: none;
+    background-color: #05233c;
+}
+
+.specialistFormInput::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.specialistFormInput:focus {
+    border-color: var(--secondColor);
+    box-shadow: 0 0 0 1px rgba(255, 117, 5, 0.35);
+}
+
+.specialistFormSubmit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.specialistFormSubmitWrap {
+    margin-top: 40px;
+    padding: 5px;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    background-color: transparent;
+    background-color: #05233c;
+}
+
+.specialistFormSubmit {
+    display: block;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 20px;
+    font-style: italic;
+    color: #fff;
+    background-color: transparent;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    padding: 8px 48px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+
+
+.specialistFormLegal {
+    margin: 36px 0 0;
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .specialistFormMain {
+        padding: 32px 16px 28px;
+    }
+
+    .specialistForm h1 {
+        font-size: 28px;
+    }
+
+    .specialistFormSubtitle {
+        font-size: 16px;
+    }
+
+    .specialistFormRow {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .specialistFormField--name,
+    .specialistFormField--email,
+    .specialistFormField--password {
+        flex: 1 1 100%;
+        max-width: 100%;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .specialistFormSubmit {
+        font-size: 20px;
+        padding: 10px 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .specialistForm h1 {
+        font-size: 24px;
+    }
+
+    .specialistFormSubtitle {
+        font-size: 14px;
+    }
+
+    .specialistFormLabel {
+        font-size: 15px;
+    }
+}

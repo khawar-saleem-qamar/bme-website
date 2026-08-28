@@ -1,0 +1,923 @@
+.myStackMain {
+  width: 100%;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.myStack {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.myStackLoading,
+.myStackError {
+  width: 100%;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+  font-family: Poppins, sans-serif;
+}
+
+.myStackLoading p,
+.myStackError p {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+}
+
+.myStackSkeleton {
+  opacity: 1;
+}
+
+/* Keep loading cards at the same visual footprint as real boxes */
+.myStackSkeleton .mtStackProgressBox {
+  width: 100%;
+  max-width: 390px;
+  min-height: 188px;
+  box-sizing: border-box;
+}
+
+.myStackSkeleton .mtStackProgressBox3 {
+  min-height: 196px;
+}
+
+.myStackSkelLine,
+.myStackSkelBar,
+.myStackSkelInput,
+.myStackSkelCard,
+.myStackSkelButton {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.myStackSkelLine::after,
+.myStackSkelBar::after,
+.myStackSkelInput::after,
+.myStackSkelCard::after,
+.myStackSkelButton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    #05233c52 0%,
+    #0a3a5c27 20%,
+    #05233c4f 40%,
+    #e4e4e400 100%
+  );
+  animation: myStackShimmer 1.4s infinite ease-in-out;
+}
+
+@keyframes myStackShimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.myStackSkelLine {
+  height: 14px;
+  border-radius: 999px;
+  margin: 8px auto;
+}
+
+.myStackSkelLine.w35 {
+  width: 35%;
+}
+.myStackSkelLine.w45 {
+  width: 45%;
+}
+.myStackSkelLine.w50 {
+  width: 50%;
+}
+.myStackSkelLine.w55 {
+  width: 55%;
+}
+.myStackSkelLine.w60 {
+  width: 60%;
+}
+.myStackSkelLine.w65 {
+  width: 65%;
+}
+.myStackSkelLine.w70 {
+  width: 70%;
+}
+.myStackSkelLine.w75 {
+  width: 75%;
+}
+.myStackSkelLine.w80 {
+  width: 80%;
+}
+.myStackSkelLine.w85 {
+  width: 85%;
+}
+.myStackSkelLine.w90 {
+  width: 90%;
+}
+
+.myStackSkelBar {
+  width: 350px;
+  max-width: 100%;
+  height: 30px;
+  border-radius: 14px;
+  margin: 10px auto 14px auto;
+  border: 2px solid rgba(92, 225, 230, 0.45);
+}
+
+.myStackSkeletonYearly .myStackSkelBar {
+  border-color: rgba(138, 9, 138, 0.45);
+}
+
+.myStackSkelInput {
+  width: 100%;
+  height: 34px;
+  border-radius: 10px;
+  border: 3px solid rgba(138, 9, 138, 0.4);
+}
+
+.myStackRightScrollSkeleton {
+  border-right-color: rgba(92, 225, 230, 0.45);
+}
+
+.myStackSkeletonYearly .myStackRightScrollSkeleton {
+  border-right-color: rgba(138, 9, 138, 0.45);
+}
+
+.myStackSkelCard {
+  padding: 14px 16px;
+  border-radius: 18px;
+}
+
+.myStackSkelButton {
+  width: 230px;
+  height: 42px;
+  border-radius: 20px;
+  border: 3px solid rgba(92, 225, 230, 0.45);
+}
+
+.myStackSkeletonYearly + .myStackLearningCont .myStackSkelButton,
+.myStackLearningCont3 .myStackSkelButton {
+  border-color: rgba(138, 9, 138, 0.45);
+}
+
+.myStackError button {
+  background: transparent;
+  border: 2px solid var(--secondColor);
+  color: var(--secondColor);
+  font-family: Shrikhand, sans-serif;
+  padding: 10px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.myStackError button:hover {
+  background: rgba(92, 225, 230, 0.15);
+}
+
+.myStackExpiredRebuild {
+  width: 100%;
+  text-align: center;
+  padding: 40px 20px;
+  color: white;
+  font-family: Poppins, sans-serif;
+}
+
+.myStackExpiredRebuild p {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+}
+
+.myStackExpiredRebuild button {
+  background: transparent;
+  border: 2px solid var(--secondColor);
+  color: var(--secondColor);
+  font-family: Shrikhand, sans-serif;
+  padding: 10px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.myStackExpiredRebuild button:hover {
+  background: rgba(92, 225, 230, 0.15);
+}
+
+.myStackHeading {
+  margin-top: 20px !important;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.myStackHeading h1 {
+  font-size: 35px;
+  font-family: Shrikhand;
+  color: white;
+  font-weight: 400;
+}
+
+.myStackHeading h1 span {
+  color: var(--secondColor);
+}
+
+.myStackParent {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: space-between;
+}
+
+.myStackLeft {
+  width: 42%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+.myStackRight {
+  width: 50%;
+}
+
+/* Outer wrapper for custom scrollbar – fixed height so content scrolls, track aligns */
+.myStackRightScroll-outer {
+  width: calc(80% + 18px);
+  margin: 0 auto;
+  height: 420px;
+  max-height: 420px;
+  position: relative;
+}
+.myStackRightScroll-outer .myStackRightScroll {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  min-height: 0;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.myStackRightScroll-outer .myStackRightScroll::-webkit-scrollbar {
+  width: 0 !important;
+  display: none !important;
+}
+
+/* Scrollable wrapper for stack boxes with custom orange scrollbar INSIDE the stack border */
+.myStackRightScroll {
+  width: calc(80% + 18px);
+  box-sizing: border-box;
+  border-right: 4px solid #5ce1e6;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+  margin: 0 auto;
+  max-height: 420px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #ff7505 #05233c;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.myStackRightScroll:has(.stackFirstBox3) {
+  border-right-color: #8a098a;
+}
+.myStackRightScroll::-webkit-scrollbar {
+  width: 6px;
+  background: transparent;
+}
+.myStackRightScroll::-webkit-scrollbar-button,
+.myStackRightScroll::-webkit-scrollbar-button:start,
+.myStackRightScroll::-webkit-scrollbar-button:end,
+.myStackRightScroll::-webkit-scrollbar-button:vertical,
+.myStackRightScroll::-webkit-scrollbar-button:horizontal,
+.myStackRightScroll::-webkit-scrollbar-button:vertical:decrement,
+.myStackRightScroll::-webkit-scrollbar-button:vertical:increment,
+.myStackRightScroll::-webkit-scrollbar-button:start:decrement,
+.myStackRightScroll::-webkit-scrollbar-button:end:increment,
+.myStackRightScroll::-webkit-scrollbar-button:start:increment,
+.myStackRightScroll::-webkit-scrollbar-button:end:decrement {
+  display: none !important;
+  height: 0 !important;
+  width: 0 !important;
+  min-height: 0 !important;
+  min-width: 0 !important;
+  background: transparent !important;
+  border: none !important;
+
+}
+.myStackRightScroll::-webkit-scrollbar-track {
+  background: transparent;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+.myStackRightScroll::-webkit-scrollbar-thumb {
+  background-color: #ff7505;
+  border-radius: 10px;
+}
+.myStackRightScroll::-webkit-scrollbar-thumb:hover {
+  background-color: #e56a04;
+}
+.myStackRightScroll .stackFirstBox {
+  width: 100%;
+  box-sizing: border-box;
+  border-right: none !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
+/* When 4th box exists, 3rd box has no bottom border/radius */
+.myStackRightScroll .stackThiirdBox:not(.stackFourthBox) {
+  border-bottom: none;
+  border-radius: 0;
+}
+
+.stackFourthBox {
+  margin-top: 15px;
+  border-top: none;
+  border-bottom: 3px solid var(--secondColor);
+  border-radius: 0 0 20px 20px;
+}
+.stackFourthBoxPenultimate {
+  border-bottom: none !important;
+  border-radius: 0 !important;
+}
+.stackFourthBox3 {
+  border-bottom: 4px solid #8a098a;
+}
+
+.mtStackProgressBoxprogressbar {
+  width: 350px;
+}
+
+.mtStackProgressBox {
+  background-color: #05233c;
+  border: 2px solid #041d32;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.mtStackProgressBox3 {
+  border: 4px solid #041d32;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  background-color: #05233c;
+}
+
+.mtStackProgressBox:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow:
+    0 8px 20px rgba(4, 29, 50, 0.4),
+    0 0 15px rgba(4, 29, 50, 0.3);
+  border-color: #041d32;
+}
+
+.mtStackProgressBoxprogressbar .liquid-progress-wrapper {
+  border: 2px solid var(--secondColor);
+  color: var(--secondColor);
+  background-color: transparent !important;
+}
+.mtStackProgressBoxprogressbar3 .liquid-progress-wrapper {
+  border: 2px solid #8a098a;
+  color: #8a098a;
+  background-color: transparent !important;
+}
+
+.mtStackProgressBoxprogressbar .liquid-bar {
+  background-color: transparent !important;
+}
+
+.mtStackProgressBoxprogressbar .progress-text {
+  color: var(--secondColor);
+}
+.mtStackProgressBoxprogressbar3 .progress-text {
+  color: #8a098a;
+  font-weight: 600;
+  font-family: Shrikhand;
+}
+
+.stackProgressHeading p {
+  color: white;
+  padding: 0;
+  margin: 0;
+  font-family: Shrikhand;
+  font-size: 20px;
+  text-align: center;
+}
+.stackProgressHeading p span {
+  color: var(--secondColor);
+}
+
+.stackprogressCourses {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 15px;
+  gap: 5px;
+}
+
+.stackprogressCourses p {
+  margin: 0;
+  color: white;
+  font-family: Shrikhand;
+  font-size: 17px;
+}
+.stackprogressCourses p span {
+  color: #ff7505;
+}
+.stackLeftInput {
+  width: 70%;
+}
+
+.stackLeftName .custom-input {
+  border: 3px solid #8a098a;
+  width: 100%;
+  margin: 0 !important;
+  font-size: 18px;
+  font-weight: 600;
+  font-family: Poppins;
+}
+
+.stackLeftName {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  gap: 5px;
+  margin-top: 20px;
+  padding-right: 40px;
+  box-sizing: border-box;
+}
+
+.stackLeftName p {
+  margin: 0;
+  color: white;
+  font-family: Poppins;
+  font-size: 15px;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.stackLeftName p span {
+  color: var(--secondColor);
+}
+
+.stackLearningCycle p {
+  margin: 0;
+  color: white;
+  font-family: Shrikhand;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 10px;
+  text-align: center;
+}
+.stackLearningCycle p:nth-child(2) {
+  margin-top: 1px;
+}
+
+.stackLearningCycle p span {
+  color: var(--secondColor);
+}
+
+.stackLeftLearning {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.stackLeftLearning p {
+  margin: 0;
+  font-size: 15px;
+  font-family: Shrikhand;
+  color: white;
+}
+.stackLeftLearning p span {
+  color: var(--secondColor);
+}
+
+.myStackRightHeading {
+  font-family: Shrikhand;
+}
+
+.stackRightButton {
+  display: flex;
+  width: 85%;
+  justify-content: center;
+  margin-top: 15px;
+}
+.stackRightButton button {
+  color: white;
+  font-family: Shrikhand;
+  background-color: #041d32;
+  border: 2px solid #8a098a;
+  border-radius: 15px;
+  padding: 2px 10px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.stackRightButton button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow:
+    0 8px 20px rgba(138, 9, 138, 0.3),
+    0 0 15px rgba(138, 9, 138, 0.2);
+  border-color: #8a098a;
+}
+
+.myStackLearningCont {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+}
+.myStackLearningCont button {
+  color: white;
+  font-family: Shrikhand;
+  font-size: 20px;
+  background-color: #041d32;
+  border: 3px solid var(--secondColor);
+  padding: 3px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.myStackLearningCont button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow:
+    0 8px 20px rgba(219, 92, 0, 0.3),
+    0 0 15px rgba(219, 92, 0, 0.2);
+  border-color: var(--secondColor);
+}
+
+.footImgbox img {
+  position: absolute;
+  bottom: 0;
+  width: 45px;
+  z-index: -1;
+  opacity: 0.5;
+}
+.footImgbox {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.customstackFooter {
+  margin-top: 20px;
+  max-width: none;
+  flex: 1;
+  position: absolute;
+  bottom: 10px;
+}
+
+.customstackFooter span {
+  cursor: pointer;
+}
+
+.homeHead img {
+  width: 40px;
+  height: 66px;
+  rotate: calc(-20deg);
+  margin-top: 20px;
+}
+
+.stackprogressCoursesBox2 span {
+  color: var(--secondColor);
+}
+.focusWindow p {
+  font-family: Shrikhand;
+  color: white;
+  margin: 0;
+  font-size: 18px;
+}
+.focusWindow span {
+  color: var(--secondColor);
+}
+.focusWindow button {
+  background-color: #05233c;
+  border: 4px solid #041d32;
+  font-family: Shrikhand;
+  color: white;
+  font-size: 16px;
+  padding: 3px 15px;
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.focusWindow button:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow:
+    0 8px 20px rgba(4, 29, 50, 0.4),
+    0 0 15px rgba(4, 29, 50, 0.3);
+  border-color: #041d32;
+}
+.myStackRight .stackFirstBox3 {
+  border: 4px solid #8a098a !important;
+  border-bottom: none !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.myStackRight .stackFirstBox3:hover {
+  box-shadow:
+    0 8px 20px rgba(138, 9, 138, 0.25),
+    0 0 15px rgba(138, 9, 138, 0.2);
+  border-color: #8a098a !important;
+}
+.stackSecondBox3 {
+  border: 4px solid #8a098a;
+  border-top: none;
+  border-bottom: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.stackSecondBox3:hover {
+  box-shadow:
+    0 8px 20px rgba(138, 9, 138, 0.25),
+    0 0 15px rgba(138, 9, 138, 0.2);
+  border-color: #8a098a;
+}
+.stackThiirdBox3 {
+  border: 4px solid #8a098a;
+  border-top: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.stackThiirdBox3:hover {
+  box-shadow:
+    0 8px 20px rgba(138, 9, 138, 0.25),
+    0 0 15px rgba(138, 9, 138, 0.2);
+  border-color: #8a098a;
+}
+.stackRightButton3 {
+  display: flex;
+  justify-content: center;
+  width: 85%;
+  margin-top: 15px;
+}
+.stackRightButton3 button {
+  background-color: #05233c;
+  border: 4px solid #041d32;
+  font-family: Shrikhand;
+  color: white;
+  font-size: 16px;
+  padding: 3px 15px;
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.myStackLearningCont3 button {
+  border: 4px solid #8a098a;
+}
+.stackRightButton3 button:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow:
+    0 8px 20px rgba(4, 29, 50, 0.4),
+    0 0 15px rgba(4, 29, 50, 0.3);
+  border-color: #041d32;
+}
+.myStackLearningCont3 button:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow:
+    0 8px 20px rgba(138, 9, 138, 0.3),
+    0 0 15px rgba(138, 9, 138, 0.2);
+  border-color: #8a098a;
+}
+.myStackLearningCont3{
+  display: flex;
+  justify-content: center !important;
+  width: 90%;
+}
+.focusWindowButon button{
+  background-color: #05233c;
+  border: 4px solid #8a098a;
+  font-family: Shrikhand;
+  color: white;
+  font-size: 20px;
+  padding: 3px 15px;
+  border-radius: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 1250px) {
+  .myStack {
+    max-width: 100%;
+    padding: 0 12px;
+    box-sizing: border-box;
+    margin: 14px 0;
+  }
+
+  .myStackParent {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .myStackLeft,
+  .myStackRight {
+    width: 100%;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .myStackLeft {
+    padding: 8px 4px;
+    gap: 12px;
+  }
+
+  .mtStackProgressBox {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+  }
+
+  .mtStackProgressBoxprogressbar {
+    width: 100%;
+  }
+
+  .stackLeftName {
+    margin-top: 12px;
+    padding-right: 0;
+  }
+
+  .stackLeftInput {
+    width: 100%;
+    max-width: 460px;
+  }
+
+  .stackLeftName .custom-input {
+    font-size: 16px;
+  }
+
+  .stackLearningCycle p,
+  .focusWindow p {
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  .stackLeftLearning {
+    margin-top: 10px;
+  }
+
+  .stackLeftLearning p {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  .myStackRightScroll-outer,
+  .myStackRightScroll {
+    width: 100%;
+    max-height: 430px;
+    height: 430px;
+  }
+
+  .myStackRight .stackFirstBox,
+  .myStackRight .stackFirstBox3 {
+    border-width: 3px !important;
+    border-radius: 14px 14px 0 0 !important;
+  }
+
+  .stackSecondBox3,
+  .stackThiirdBox3 {
+    border-width: 3px;
+  }
+
+  .stackFourthBox,
+  .stackFourthBox3 {
+    border-bottom-width: 3px !important;
+    border-radius: 0 0 14px 14px;
+  }
+
+  .stackProgressHeading p {
+    font-size: 18px;
+  }
+
+  .stackprogressCourses p {
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  .myStackRightHeading {
+    font-size: 22px !important;
+    text-align: center;
+  }
+
+  .stackFirstBoxTitile h1 {
+    font-size: 18px;
+    text-align: center;
+    width: 100%;
+  }
+
+  .firstBoxList ul li,
+  .ThirdBoxList ul li {
+    font-size: 13px;
+    line-height: 1.35;
+  }
+
+  .thirdBoxMain {
+    gap: 10px;
+  }
+
+  .myStackLearningCont,
+  .myStackLearningCont3 {
+    margin-top: 14px;
+    width: 100%;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  .myStackLearningCont button,
+  .focusWindowButon button {
+    font-size: 16px;
+    border-width: 3px;
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .stackRightButton,
+  .stackRightButton3 {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .stackRightButton button,
+  .stackRightButton3 button,
+  .focusWindow button {
+    font-size: 14px;
+    border-width: 3px;
+  }
+
+  .homeHead img {
+    width: 34px;
+    height: 56px;
+    margin-top: 10px;
+  }
+
+  .customstackFooter {
+    position: static;
+    margin-top: auto;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .myStack {
+    padding: 0 10px;
+  }
+
+  .myStackRightScroll-outer,
+  .myStackRightScroll {
+    height: 390px;
+    max-height: 390px;
+  }
+
+  .stackProgressHeading p {
+    font-size: 16px;
+  }
+
+  .stackprogressCourses p,
+  .stackLearningCycle p,
+  .focusWindow p,
+  .stackLeftName p,
+  .stackLeftLearning p {
+    font-size: 13px;
+  }
+
+  .myStackRightHeading {
+    font-size: 19px !important;
+  }
+
+  .stackFirstBoxTitile h1 {
+    font-size: 16px;
+  }
+
+  .myStackLearningCont button,
+  .focusWindowButon button {
+    font-size: 14px;
+    max-width: 320px;
+  }
+
+  .mtStackProgressBoxprogressbar,
+  .myStackSkelBar {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .myStackSkelButton {
+    width: 100%;
+    max-width: 280px;
+  }
+}

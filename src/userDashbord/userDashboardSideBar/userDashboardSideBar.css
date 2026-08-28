@@ -1,0 +1,2057 @@
+.userDashboardSideBar {
+  display: flex;
+  /* justify-content: space-between; */
+  height: 100vh;
+  overflow-y: hidden;
+  padding-right: 1px;
+}
+
+.userDashboardSideBarLeft {
+  width: 20%;
+  background-color: #001221;
+  box-shadow: 1px 0px 4px 0px #4460ff;
+  border-radius: 10px;
+  display: flex;
+  overflow-y: scroll;
+  flex-direction: column;
+  /* background-color: red; */
+}
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* .userDashboardSideBarLeft2 {
+    width: 100%;
+    background-color: #001221;
+    box-shadow: 1px 0px 4px 0px #4460FF;
+    border-radius: 10px;
+    max-height: fit-content;
+} */
+
+.userDashboardLeftLogo {
+  padding: 20px 12%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.userDashboardLeftLogo img {
+  width: 120px;
+  height: 140px;
+  cursor: pointer;
+}
+
+.sidebar-referral-share-btn {
+  width: 100%;
+  max-width: 170px;
+  border: 1px solid #4460ff;
+  height: fit-content !important;
+  background: rgba(68, 96, 255, 0.12);
+  color: var(--secondColor) !important;
+  border-radius: 10px;
+  padding: 3px 10px !important;
+  font-family: Poppins !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+.sidebar-referral-share-btn:hover{
+  background-color: transparent !important;
+}
+
+
+
+.sidebar-referral-share-btn svg {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.userDashboardSideBarLeft button {
+  border: none;
+  background-color: transparent;
+  padding: 16px 0;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 26.26px;
+  letter-spacing: 5%;
+  color: white;
+  text-align: center;
+}
+
+.userDashboardSideBarLeft button:hover,
+.userDashboardSideBarLeft button.activeTab {
+  background-color: #4460ff;
+  color: white;
+  border-radius: 0px;
+}
+.userDashboardSideBarLeft2 button {
+  width: 100%;
+  border: none;
+  background-color: transparent;
+  padding: 16px 0;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 26.26px;
+  letter-spacing: 5%;
+  color: white;
+  text-align: left;
+  padding-left: 20%;
+}
+
+.userDashboardSideBarLeft2 button:hover,
+.userDashboardSideBarLeft2 button.activeTab {
+  background-color: #4460ff;
+  color: white;
+  border-radius: 0px;
+}
+
+.userDahsboardSideBarLeftIconsMain {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+.userDahsboardSideBarLeftIconsMainSec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: -8px;
+  gap: 0px;
+}
+.userDahsboardSideBarLeftIconsMainSec p {
+  color: white;
+  font-family: var(--popins);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 12px;
+  margin: 0;
+  margin-bottom: 10px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.userDahsboardSideBarLeftIconsMainLogout {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0 0;
+  margin-top: auto;
+  width: 100%;
+}
+.userDahsboardSideBarLeftIconsMainLogout button {
+  width: 93%;
+  height: fit-content;
+  font-family: Shrikhand;
+  display: flex;
+  justify-content: center;
+  background-color: var(--secondColor);
+  margin: 0;
+  padding: 6px 30px;
+  border-radius: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  border: 2px solid var(--secondColor);
+}
+.userDahsboardSideBarLeftIconsMainLogout button:hover {
+  background-color: transparent;
+  border: 2px solid var(--secondColor);
+  box-sizing: border-box;
+  color: var(--secondColor);
+  cursor: pointer;
+  border-radius: 10px;
+  transform: translateY(-3px);
+}
+
+.userDahsboardSideBarLeftIcons {
+  width: 100%;
+  max-width: 144px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  border: 1px solid #4460ff;
+  box-shadow: 0px 0px 4px 2px #4460ff;
+  border-radius: 10px;
+  padding: 5px 13px;
+  margin-bottom: 25px;
+}
+
+.userDahsboardSideBarLeftIcons img {
+  width: 30px;
+}
+
+.referral-spin-sidebar-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: #5ce1e6;
+  font-size: 26px;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+
+
+.referral-spin-badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: #db5c00;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border: 1px solid #001221;
+}
+
+.referral-spin-count-label {
+  margin: 6px 0 0;
+  text-align: center;
+  font-size: 11px;
+  color: white;
+  font-weight: 600;
+  position: absolute;
+  left: 40%;
+  display: none !important;
+}
+
+.userDashboardSideBarRight {
+  width: 79%;
+}
+
+.userDashboardSideBarRightSearchComp {
+  display: flex;
+  width: 97.7%;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: space-between;
+  height: 72px;
+  align-items: center;
+  background-color: #001221;
+  box-shadow: 0px 0px 4px 2px #4460ff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  box-sizing: border-box;
+  margin-top: 20px;
+}
+
+.sidebarToggleInNav {
+  display: none;
+}
+
+.userDashboardSideBarRightSearch {
+  display: flex;
+  width: 53%;
+  align-items: center;
+  height: 100%;
+  /* background-color: red; */
+  border-radius: 10px;
+}
+
+.userDashboardSideBarRightSearch input {
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  color: #c5c5c5;
+  padding-left: 30px;
+  font-family: Poppins;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 21.01px;
+  letter-spacing: 5%;
+  border-radius: 10px;
+}
+
+.userDashboardSideBarRightSearch input:focus {
+  border: none;
+  outline: none;
+}
+
+.userDashboardSideBarRightSearchProfile {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.userDashboardSideBarRightSearchProfile p {
+  /* background-color: red; */
+  width: 200px;
+}
+
+.userDashboardProfileImg {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.userDashboardProfileImg img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.userDashboardSideBarRightSearchProfile p {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 23.1px;
+  line-height: 30.04px;
+  letter-spacing: 0.19px;
+  color: white;
+}
+
+.userDashboardSideBarRightBody {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.userDashboardSidebarRIghtBodyRight {
+  width: 20%;
+}
+
+.userDashboardSidebarRIghtBodyRightSections {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #001220;
+  box-shadow: 0px 0px 4px 2px #4460ff;
+  border-radius: 10px;
+  padding-bottom: 22px;
+}
+
+.userDashboardSidebarRIghtBodyRightSections button {
+  width: 80%;
+  height: 37px;
+  background-color: #660066;
+  box-shadow: 0px 4px 4px 0px #00000040;
+  border: none;
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 12px;
+  line-height: 15.76px;
+  letter-spacing: -2%;
+  text-align: center;
+  color: white;
+  margin-top: 22px;
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+}
+.userDashboardSidebarRIghtBodyRightSections button:hover {
+  background-color: transparent;
+  border: 4px solid #660066;
+  box-sizing: border-box;
+}
+
+.userDashboardSidebarRIghtBodyRightSections button:nth-child(2n + 2) {
+  background-color: #027fbd;
+}
+.userDashboardSidebarRIghtBodyRightSections button:nth-child(2n + 2):hover {
+  background-color: transparent;
+  border: 4px solid #027fbd;
+  box-sizing: border-box;
+}
+
+.userDashboardSidebarRIghtBodyRightSections button:nth-child(3n + 3) {
+  background-color: #211a52;
+}
+.userDashboardSidebarRIghtBodyRightSections button:nth-child(3n + 3):hover {
+  background-color: transparent;
+  border: 4px solid #211a52;
+  box-sizing: border-box;
+}
+
+.userDashboardSidebarRIghtBodyRightSubscribe {
+  width: 100%;
+  background-color: #001220;
+  box-shadow: 0px 0px 4px 2px #4460ff;
+  border-radius: 10px;
+  padding: 8px;
+  box-sizing: border-box;
+  margin-top: 12px;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Custom stack: device of the day not on stack — still visible, locked */
+.userDashboardSidebarRIghtBodyRightSubscribe.device-of-day-locked {
+  cursor: not-allowed;
+}
+
+.userDashboardSidebarRIghtBodyRightSubscribe .device-of-day-lock-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 18, 32, 0.5);
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.userDashboardSidebarRIghtBodyRightSubscribe.device-of-day-locked
+  .explore-device-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.userDashboardSidebarRIghtBodyRightSubscribe button {
+  width: 100%;
+  height: 37px;
+  border-radius: 8px;
+  background-color: #660066;
+  font-family: Jost;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 0px;
+  color: white;
+  border: none;
+  margin-bottom: 5px;
+}
+.userDashboardSidebarRIghtBodyRightSubscribe button:nth-child(3) {
+  background-color: rgba(2, 127, 189, 1);
+}
+.userDashboardSidebarRIghtBodyRightSubscribe button:nth-child(4) {
+  background-color: rgba(219, 92, 0, 1);
+}
+
+.userDashboardSidebarRIghtBodyRightSubscribe p {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 14px;
+  line-height: 18.2px;
+  letter-spacing: 0.19px;
+  color: white;
+  margin: 0;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.userDashboardSidebarRIghtBodyRightDevice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.userDashboardSidebarRIghtBodyRightDevice img {
+  width: 90%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.userDashboardSidebarRIghtBodyRightDeviceCont {
+  width: 90%;
+}
+
+.userDashboardSidebarRIghtBodyRightDeviceCont p:nth-child(1) {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 14px;
+  line-height: 18.38px;
+  letter-spacing: -2%;
+  text-align: center;
+  color: white;
+  word-wrap: break-word;
+  margin: 0;
+  margin: 5px 0;
+}
+
+.userDashboardSidebarRIghtBodyRightDeviceCont p:nth-child(2) {
+  font-family: Poppins;
+  font-weight: 600;
+  font-size: 10px;
+  line-height: 14.44px;
+  letter-spacing: -2%;
+  color: white;
+  text-align: center;
+  margin: 0;
+}
+.userDashboardSidebarRIghtBodyRightSubscribeButton {
+  display: flex;
+  justify-content: center;
+}
+.userDashboardSidebarRIghtBodyRightSubscribeButton button {
+  margin-top: 10px;
+}
+
+.userDashboardSidebarRIghtBodyRight {
+  height: 85vh;
+  overflow-y: scroll;
+  padding: 5px;
+}
+.userDashboardSidebarRIghtBodyRight::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+.noPageFound {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+  box-sizing: border-box;
+}
+.noPageFound p {
+  font-family: Shrikhand;
+  font-weight: 400;
+  font-style: italic;
+  font-size: 40px;
+  line-height: 56px;
+  letter-spacing: 0.19px;
+  color: white;
+  text-align: center;
+}
+.noPageFound p span {
+  color: var(--secondColor);
+}
+
+@media (max-width: 768px) {
+  .noPageFound p {
+    font-size: 32px;
+    line-height: 40px;
+  }
+  .noPageFound {
+    padding: 2rem;
+  }
+}
+@media (max-width: 600px) {
+  .noPageFound p {
+    font-size: 26px;
+    line-height: 38px;
+  }
+}
+
+.userDashboardSideBarRightBodybody {
+  width: 78%;
+  overflow-y: scroll;
+  height: 83vh;
+  padding: 5px 10px;
+  margin-left: 4px;
+}
+.userDashboardSideBarRightBodybody::-webkit-scrollbar {
+  width: 0px;
+}
+
+/* Toggle Button */
+.sidebarToggle5 {
+  display: none;
+  position: absolute;
+  top: 116px;
+  left: 10px;
+  z-index: 10;
+  background-color: #00213a;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  font-size: 20px;
+  border-radius: 12px;
+}
+@media (max-width: 768px) {
+  .sidebarToggle5 {
+    top: 116px;
+    left: 10px;
+    padding: 4px 12px;
+    font-size: 15px;
+    border-radius: 8px;
+  }
+}
+/* Offcanvas Sidebar */
+.dashMobileDrawer {
+  display: none;
+}
+
+.dashHamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  width: 16px;
+  height: 14px;
+}
+
+.dashHamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  border-radius: 2px;
+  background: #ff7505;
+}
+
+.offcanvasSidebar5 {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  height: 100%;
+  width: 300px;
+  background-color: #00213a;
+  transition: left 0.3s ease-in-out;
+  z-index: 1000;
+  overflow-y: auto;
+  border-right: 2px solid #000;
+}
+
+.offcanvasSidebar5.open5 {
+  left: 0;
+}
+
+/* Close Button */
+.closeBtn5 {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Backdrop */
+.backdrop5 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* Main Static Sidebar */
+.userDashboardSideBarLeft2 {
+  width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #001221;
+  box-shadow: 1px 0px 4px 0px #4460ff;
+  border-radius: 10px;
+  height: 100%;
+  overflow-y: scroll;
+}
+
+/* Hide static sidebar on small screens */
+@media (max-width: 992.5px) {
+  .userDashboardSideBarLeft {
+    display: none;
+  }
+  .userDashboardSideBarLeft2 {
+    display: block;
+  }
+
+  .sidebarToggle5:not(.sidebarToggleInNav),
+  .sidebarToggle6:not(.sidebarToggleInNav) {
+    display: none !important;
+  }
+
+  .userDashboardSideBarRightSearchComp .sidebarToggleInNav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: static;
+    top: auto;
+    left: auto;
+    right: auto;
+    z-index: 2;
+    padding: 4px 10px;
+    font-size: 18px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    min-width: 36px;
+    height: 36px;
+  }
+  /* .userDashboardSideBarLeft {
+        width: 98%;
+        margin-left: auto;
+        margin-right: auto;
+    } */
+}
+
+/* Optional: make sure full width when sidebar open */
+@media (max-width: 992.5px) {
+  .offcanvasSidebar5 {
+    width: 240px;
+  }
+}
+
+.closeBtnmain5 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+/* Toggle Button */
+.sidebarToggle6 {
+  display: none;
+  position: absolute;
+  top: 116px;
+  right: 10px;
+  z-index: 10;
+  background-color: #00213a;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  font-size: 20px;
+  border-radius: 12px;
+}
+@media (max-width: 768px) {
+  .sidebarToggle6 {
+    top: 116px;
+    right: 10px;
+    padding: 4px 12px;
+    font-size: 15px;
+    border-radius: 8px;
+  }
+}
+/* Offcanvas Sidebar */
+.offcanvasSidebar6 {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  height: 100%;
+  width: 300px;
+  background-color: #00213a;
+  transition: right 0.3s ease-in-out;
+  z-index: 1000;
+  overflow-y: auto;
+  border-right: 2px solid #000;
+}
+
+.offcanvasSidebar6.open6 {
+  right: 0;
+}
+
+/* Close Button */
+.closeBtn6 {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* Backdrop */
+.backdrop6 {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* Main Static Sidebar */
+.userDashboardSidebarRIghtBodyRight2 {
+  width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #001221;
+  box-shadow: 1px 0px 4px 0px #4460ff;
+  border-radius: 10px;
+  height: 100%;
+  overflow-y: scroll;
+}
+
+/* Hide static sidebar on small screens */
+@media (max-width: 992.5px) {
+  .userDashboardSidebarRIghtBodyRight {
+    display: none;
+  }
+  .userDashboardSidebarRIghtBodyRight2 {
+    display: block;
+  }
+
+  .sidebarToggle6:not(.sidebarToggleInNav) {
+    display: none !important;
+  }
+  /* .userDashboardSideBarLeft {
+        width: 98%;
+        margin-left: auto;
+        margin-right: auto;
+    } */
+}
+
+/* Optional: make sure full width when sidebar open */
+@media (max-width: 992.5px) {
+  .offcanvasSidebar6 {
+    width: 220px;
+  }
+}
+
+.closeBtnmain6 {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+@media (max-width: 992.5px) {
+  .userDashboardSideBarLeft2 button {
+    padding: 12px 0;
+    font-size: 16px;
+    padding-left: 16%;
+  }
+  .userDashboardLeftLogo img {
+    width: 90px !important;
+    height: 100px !important;
+  }
+}
+
+@media (max-width: 1320px) {
+  .userDashboardSidebarRIghtBodyRightDevice img {
+    width: 42%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 1270px) {
+  .userDashboardTrendingCont p:nth-child(2) {
+    font-size: 11px !important;
+  }
+  .userDashboardTrendingCont p:nth-child(1) {
+    font-size: 18px !important;
+    margin-bottom: 5px !important;
+  }
+  .userDashboardTrending {
+    width: 50% !important;
+    height: auto !important;
+  }
+  .userDashbaordUpdatesBoxHeading p {
+    font-size: 12px !important;
+  }
+  .userDashbaordUpdatesBox {
+    height: auto !important;
+  }
+  .userDashbaordUpdatesBoxCompletedHead p {
+    font-size: 16px !important;
+    line-height: 21.63px !important;
+  }
+  .userDashbaordUpdatesBoxCompletedImg img {
+    height: 34px !important;
+  }
+  .userDashbaordUpdatesBoxCompletedNumb p {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 1110px) {
+  .userDashboardSavedDevicesBoxHeading p:nth-child(1) {
+    font-size: 20px !important;
+  }
+  .progressTrackingBoxHeadingLeft p {
+    font-size: 20px !important;
+  }
+  .progressTrackingBoxHeadingRight p {
+    font-size: 13px !important;
+  }
+  .progressTrackingBoxHeadingRight select {
+    padding: 5px !important;
+    font-size: 11px !important;
+  }
+  .userDashboardSavedDevicesBoxHeading p:nth-child(2) {
+    font-size: 9px !important;
+  }
+}
+@media (max-width: 768px) {
+  .userDashboardTrendingCont p:nth-child(2) {
+    font-size: 11px !important;
+  }
+  .userDashboardTrendingCont p:nth-child(1) {
+    font-size: 18px !important;
+    margin-bottom: 5px !important;
+  }
+  .userDashboardTrending {
+    width: 100% !important;
+    height: auto !important;
+    padding: 16px !important;
+    flex-direction: column;
+    gap: 12px;
+    box-sizing: border-box;
+  }
+
+  .userDashboardTrendingSlider {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .custom-dotdashboard {
+    width: 12px !important;
+    height: 12px !important;
+  }
+  .userDashboardTrendingNow {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 12px !important;
+    width: 100% !important;
+  }
+  .userDashbaordUpdatesBoxHeading p {
+    font-size: 12px !important;
+  }
+  .userDashboaordupdated {
+    width: 100% !important;
+    gap: 12px !important;
+    flex-direction: column !important;
+  }
+  .userDashbaordUpdatesBox {
+    height: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .userDashbaordUpdatesBoxImgs {
+    height: auto !important;
+  }
+  .userDashbaordUpdatesBoxCompletedHead p {
+    font-size: 16px !important;
+    line-height: 21.63px !important;
+  }
+  .userDashbaordUpdatesBoxCompletedImg img {
+    height: 34px !important;
+  }
+  .userDashbaordUpdatesBoxCompletedNumb p {
+    font-size: 18px !important;
+  }
+  .progressTrackingBoxHeadingLeft p {
+    font-size: 18px !important;
+  }
+  .progressTrackingBoxHeadingRight p {
+    font-size: 12px !important;
+  }
+  .progressTrackingBoxHeadingRight select {
+    padding: 4px !important;
+    font-size: 10px !important;
+  }
+  .progressTrackingBoxHeading {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+  .progressTrackingBoxHeadingRight {
+    gap: 18px !important;
+  }
+}
+@media (max-width: 500px) {
+  .progressTrackingBox {
+    padding: 10px !important;
+  }
+  .barcartLegend p {
+    font-size: 12px !important;
+  }
+  .css-172kpif-MuiResponsiveChart-container {
+    height: 240px !important;
+  }
+  .userDashboardTrending {
+    padding: 15px !important;
+  }
+  .slick-dots {
+    top: 114%;
+    width: 100% !important;
+  }
+  .custom-dotdashboard {
+    width: 8px !important;
+    height: 8px !important;
+  }
+  .slick-dots li {
+    width: 10px;
+  }
+  .userDashboardTrendingCont p:nth-child(1) {
+    font-size: 16px !important;
+  }
+  .userDashboardTrendingCont p:nth-child(2) {
+    font-size: 10px !important;
+    line-height: 17px !important;
+  }
+  .userDashboaordupdated {
+    width: 100% !important;
+    gap: 10px !important;
+    flex-direction: column;
+  }
+  .userDashbaordUpdatesBox {
+    height: auto !important;
+    width: 100% !important;
+  }
+  .userDashbaordUpdatesBoxCompletedHead p {
+    font-size: 14px !important;
+    line-height: 21.63px !important;
+  }
+  .userDashbaordUpdatesBoxImgs img {
+    height: 90px !important;
+  }
+  .userDashboardSavedDevicesBoxHeading p:nth-child(1) {
+    font-size: 16px !important;
+  }
+  .userDashboardSavedDevicesBoxCards {
+    width: 100% !important;
+  }
+}
+@media (max-width: 1200px) {
+  .userDashboardSavedDevicesBoxCardsCont {
+    max-width: 90% !important;
+  }
+  .userDashboardSavedDevicesBoxCardsCont p {
+    font-size: 15px !important;
+  }
+}
+@media (max-width: 500px) {
+  .userDashboardSavedDevicesBoxCardsCont {
+    max-width: 80% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: flex !important;
+  }
+  .userDashboardSavedDevicesBoxCardsCont p {
+    font-size: 15px !important;
+  }
+}
+@media (max-width: 768px) {
+  .userDashbpardSavedDevices {
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+  }
+  .userDashboardSavedDevicesBox {
+    width: 100% !important;
+  }
+}
+/* @media (max-width:500px){
+        .userDashboardSavedDevicesBoxCardsCont p {
+            font-size: 16px !important;
+        }
+    } */
+
+@media (max-width: 1260px) {
+  .userDashboardSidebarRIghtBodyRightDevice {
+    flex-direction: column;
+    align-items: center;
+  }
+  .userDashboardSidebarRIghtBodyRightDeviceCont {
+    width: 100%;
+  }
+  .userDashboardSidebarRIghtBodyRightDevice img {
+    width: 50%;
+  }
+  .userDashboardSidebarRIghtBodyRightDeviceCont p:nth-child(2) {
+    text-align: center;
+    padding: 5px;
+  }
+}
+@media (max-width: 1230px) {
+  .userDashboardSideBarLeft button {
+    font-size: 18px;
+    padding-left: 12%;
+  }
+  .userDashboardLeftLogo img {
+    width: 110px;
+    height: 120px;
+  }
+}
+
+@media (max-width: 992.5px) {
+  .userDashboardSideBarRightBody {
+    position: relative;
+    padding-top: 44px;
+  }
+
+  .userDashboardSideBarRight {
+    width: 99%;
+  }
+  .userDashboardSideBarRightBodybody {
+    width: 100%;
+    overflow-y: auto;
+    padding: 5px 10px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+
+  .sidebarToggle5:not(.sidebarToggleInNav),
+  .sidebarToggle6:not(.sidebarToggleInNav) {
+    display: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .userDashboardSideBarRightSearchProfile p {
+    font-size: 18px;
+  }
+  .userDashboardSideBarRightSearch input {
+    padding-left: 20px;
+    font-size: 14px;
+  }
+  .userDashboardSideBarRightSearch input::placeholder {
+    font-size: 14px;
+  }
+  .userDashboardSideBarRightSearchProfile {
+    width: 240px;
+  }
+  .userDashboardProfileImg img {
+    width: 40px;
+    height: 40px;
+  }
+  .userDashboardProfileImg {
+    width: 40px;
+    height: 40px;
+  }
+}
+@media (max-width: 500px) {
+  .userDashboardSideBarRightSearchProfile p {
+    font-size: 14px;
+  }
+  .userDashboardSideBarRightSearch input {
+    padding-left: 8px;
+    font-size: 11px;
+  }
+  .userDashboardSideBarRightSearch input::placeholder {
+    font-size: 11px;
+  }
+  .userDashboardSideBarRightSearchProfile {
+    width: 180px;
+  }
+  .userDashboardProfileImg img {
+    width: 38px;
+    height: 38px;
+  }
+  .userDashboardProfileImg {
+    width: 38px;
+    height: 38px;
+  }
+}
+@media (max-width: 600px) {
+  .userDashboardSideBarRightBodybody {
+    width: 100%;
+    overflow-y: visible;
+    padding: 5px 10px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+@media (max-width: 440px) {
+  .userDashboardSideBarRightBodybody {
+    width: 100%;
+    overflow-y: visible;
+    padding: 5px 10px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .sidebarToggle5:not(.sidebarToggleInNav) {
+    display: none !important;
+    top: 112px;
+    left: 10px;
+    padding: 2px 8px;
+    font-size: 13px;
+    border-radius: 6px;
+  }
+
+  .sidebarToggle6 {
+    top: 112px;
+    right: 10px;
+    padding: 2px 8px;
+    font-size: 13px;
+    border-radius: 6px;
+  }
+}
+
+/* Existing styles remain unchanged, only modal styles are updated with unique class names */
+
+/* Modal container */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 18, 33, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  backdrop-filter: blur(6px);
+}
+
+/* Modal content */
+.modalContent {
+  background: #001833;
+  border-radius: 1.2rem;
+  padding: 2rem;
+  width: 90%;
+  max-width: 50rem;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow:
+    0 10px 40px rgba(0, 144, 255, 0.4),
+    0 0 10px rgba(0, 144, 255, 0.6);
+  border: 2px solid #00aaff;
+}
+
+/* Modal header */
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #00aaff;
+}
+
+/* Modal title */
+.modalTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #e0e6eb;
+  font-family: "Shrikhand", cursive;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 10px rgba(0, 144, 255, 0.7);
+}
+
+/* Close button */
+.modalCloseBtn {
+  color: #ff6666;
+  background: transparent;
+  border: none;
+  font-size: 1.5rem;
+  font-weight: 700;
+  transition:
+    color 0.3s ease,
+    rotate 0.3s ease;
+}
+
+.modalCloseBtn:hover {
+  color: #ff9999;
+  rotate: 90deg;
+}
+
+/* Section title */
+.modalSectionTitle {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #00ccff;
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Result list */
+.modalResultList {
+  margin-top: 1rem;
+}
+
+/* Result item */
+.modalResultItem {
+  padding: 1.2rem;
+  border-radius: 0.6rem;
+  background: rgba(0, 24, 51, 0.9);
+  margin-bottom: 0.75rem;
+  transition:
+    background 0.3s ease,
+    transform 0.2s ease,
+    box-shadow 0.3s ease;
+}
+
+.modalResultItem:hover {
+  background: rgba(0, 36, 76, 0.9);
+  transform: translateX(5px);
+  box-shadow: 0 0 15px rgba(0, 144, 255, 0.5);
+  cursor: pointer;
+}
+
+/* Result title */
+.modalResultTitle {
+  font-weight: 700;
+  color: #e0e6eb;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.15rem;
+}
+
+/* Result subtitle */
+.modalResultSubtitle {
+  font-size: 0.95rem;
+  color: #00ccff;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  opacity: 0.85;
+  margin-top: 0.25rem;
+}
+
+/* Loading search message */
+.loadingSearch {
+  font-family: "Poppins", sans-serif;
+  color: #e0e6eb;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 0 12px rgba(0, 144, 255, 0.6);
+}
+
+/* Result snippet */
+.modalResultSnippet {
+  color: #ccd6dd;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-top: 0.75rem;
+}
+
+/* See more button */
+.seemoreButtonSearch {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.75rem;
+}
+
+.seemoreButtonSearch button {
+  background: var(--secondColor);
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 2rem;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.seemoreButtonSearch button:hover {
+  background: #0077cc;
+  box-shadow: 0 0 10px rgba(0, 144, 255, 0.7);
+  text-decoration: none;
+}
+@media screen and (max-width: 450px) {
+  .userDashboardSideBarRightSearchProfile p {
+    display: none;
+  }
+  .userDashboardSideBarRightSearchProfile {
+    width: fit-content;
+    display: flex;
+    gap: 10px;
+  }
+}
+
+/* From Uiverse.io by R5Program */
+/* Container for loader */
+.loaderSearch {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  height: 60px;
+}
+
+/* Individual squares */
+.loader-square {
+  width: 22px;
+  height: 22px;
+  background-color: var(--secondColor);
+  border-radius: 4px;
+  box-shadow: 0 0 12px var(--secondColor);
+  animation: scaleBounce 1.2s infinite ease-in-out;
+  position: relative;
+}
+
+/* Splash effect */
+.loader-square::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--secondColor);
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(1);
+  animation: splash 1.2s infinite ease-in-out;
+}
+
+/* Animations for each square */
+.loader-square:nth-child(1) {
+  animation-delay: -0.4s;
+}
+.loader-square:nth-child(2) {
+  animation-delay: -0.2s;
+}
+.loader-square:nth-child(3) {
+  animation-delay: 0s;
+}
+@keyframes scaleBounce {
+  0%,
+  80%,
+  100% {
+    transform: scale(0.5);
+    opacity: 0.6;
+  }
+  40% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+@keyframes splash {
+  0% {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0;
+    transform: scale(2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(2.5);
+  }
+}
+
+@media (max-width: 768px) {
+  .userDashboardLeftLogo {
+    padding: 12px 8%;
+  }
+
+  .userDashboardSideBarRightSearchProfile {
+    width: auto;
+    max-width: 46%;
+    min-width: 0;
+  }
+
+  .userDashboardSideBarRightSearchProfile p {
+    width: auto;
+    font-size: 16px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
+/* Mobile-only: unlock page scroll + search flex shrink, offcanvas width, modal sizing */
+@media (max-width: 768px) {
+  /* ROOT CAUSE FIX: parent was height:100vh + overflow-y:hidden while
+     body pane became height:auto → content clipped with no scroll. */
+  .userDashboardSideBar {
+    height: auto;
+    min-height: 100dvh;
+    max-height: none;
+    overflow-x: clip;
+    overflow-y: visible;
+    box-sizing: border-box;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .userDashboardSideBarRight,
+  .userDashboardSideBarRightBody {
+    max-width: 100%;
+    overflow-x: clip;
+    overflow-y: visible;
+    box-sizing: border-box;
+    height: auto;
+    max-height: none;
+  }
+
+  .userDashboardSideBarRightBodybody {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    width: 100%;
+    padding: 4px 0 24px;
+    overflow-x: clip;
+    overflow-y: visible !important;
+    box-sizing: border-box;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .userDashboardSideBarRightSearchComp {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    min-height: 52px;
+    margin-top: 12px;
+    padding: 8px 0;
+    gap: 8px;
+    box-sizing: border-box;
+  }
+
+  .userDashboardSideBarRightSearch {
+    flex: 1;
+    min-width: 0;
+    width: auto;
+  }
+
+  .userDashboardSideBarRightSearch input {
+    min-width: 0;
+    width: 100%;
+    padding-left: 8px;
+    font-size: 13px;
+    letter-spacing: 0;
+  }
+
+  .userDashboardSideBarRightSearchProfile {
+    width: auto !important;
+    max-width: none;
+    flex-shrink: 0;
+    gap: 8px;
+  }
+
+  .userDashboardSideBarRightSearchProfile p {
+    display: none;
+  }
+
+  .userDashboardProfileImg,
+  .userDashboardProfileImg img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .offcanvasSidebar5,
+  .offcanvasSidebar6 {
+    width: min(280px, 86vw);
+    max-width: 86vw;
+    box-sizing: border-box;
+  }
+
+  .offcanvasSidebar5.open5,
+  .offcanvasSidebar6.open6 {
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.45);
+  }
+
+  .sidebarToggle5:not(.sidebarToggleInNav),
+  .sidebarToggle6:not(.sidebarToggleInNav) {
+    display: none !important;
+  }
+
+  .userDashboardSideBarRightSearchComp .sidebarToggleInNav {
+    display: flex;
+    position: static;
+    top: auto;
+    left: auto;
+    right: auto;
+    z-index: 2;
+    padding: 4px 8px;
+    font-size: 16px;
+    min-width: 34px;
+    height: 34px;
+  }
+
+  .userDashboardSideBarRightBody {
+    padding-top: 8px;
+  }
+
+  .userDashboardSidebarRIghtBodyRight {
+    height: auto;
+    max-height: none;
+    overflow-x: clip;
+  }
+
+  .userDashboardLeftLogo img {
+    width: 96px;
+  }
+
+  .offcanvasSidebar6 .userDashboardSidebarRIghtBodyRight2 {
+    height: auto;
+    min-height: calc(100% - 48px);
+    padding-bottom: 16px;
+    box-sizing: border-box;
+  }
+
+  .offcanvasSidebar6 .userDashboardSidebarRIghtBodyRightSubscribe {
+    margin-top: 14px;
+    padding: 10px 8px 12px;
+  }
+
+  .offcanvasSidebar6 .userDashboardSidebarRIghtBodyRightSubscribe p {
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+
+  .offcanvasSidebar6 .userDashboardSidebarRIghtBodyRightDevice img {
+    width: 72%;
+    max-width: 160px;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .offcanvasSidebar6 .userDashboardSidebarRIghtBodyRightDeviceCont p:nth-child(1) {
+    font-size: 13px;
+    line-height: 1.25;
+  }
+
+  .offcanvasSidebar6 .userDashboardSidebarRIghtBodyRightDeviceCont p:nth-child(2) {
+    font-size: 10px;
+    line-height: 1.35;
+  }
+
+  .sidebar-referral-share-btn {
+    max-width: 100%;
+    font-size: 12px !important;
+  }
+
+  .noPageFound p {
+    font-size: 22px;
+    line-height: 32px;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 768px) {
+  .userDashboardSideBarRightSearchComp {
+    width: calc(100% - 16px);
+    margin: 10px auto 0;
+    min-height: 54px;
+    height: 54px;
+    padding: 6px 8px;
+    gap: 8px;
+    background: #050910;
+    border-radius: 16px;
+    box-shadow: 0 0 0 1px #1b6dff;
+    box-sizing: border-box;
+  }
+
+  .userDashboardSideBarRightSearchComp .sidebarToggleInNav {
+    min-width: 36px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 8px;
+    background: #050910;
+    color: #ff7505;
+    border: 1px solid #1b6dff;
+    box-shadow: none;
+  }
+
+  .userDashboardSideBarRightSearch {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+  }
+
+  .userDashboardSideBarRightSearch img {
+    width: 18px;
+    height: 18px;
+    opacity: 0.7;
+    filter: grayscale(1);
+  }
+
+  .userDashboardSideBarRightSearch input {
+    padding-left: 8px;
+    font-size: 14px;
+    letter-spacing: 0;
+    color: #fff;
+  }
+
+  .userDashboardSideBarRightSearch input::placeholder {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 13px;
+  }
+
+  .userDashboardSideBarRightSearchProfile {
+    gap: 8px;
+  }
+
+  .userDashboardProfileImg,
+  .userDashboardProfileImg img {
+    width: 28px;
+    height: 28px;
+    border: none !important;
+  }
+
+  .userDashboardProfileImg img:nth-child(2) {
+    display: none;
+  }
+
+  .userDashboardProfileNotificationIcon img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .offcanvasSidebar5 {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    height: 100dvh;
+    background: #05192d;
+    border-right: none;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-y: auto;
+  }
+
+  .offcanvasSidebar5 .closeBtnmain5,
+  .offcanvasSidebar5 .userDashboardLeftLogo,
+  .offcanvasSidebar5 .userDahsboardSideBarLeftIconsMainSec,
+  .offcanvasSidebar5 #userDashboardSideBarLeftButtons,
+  .offcanvasSidebar5 .userDahsboardSideBarLeftIconsMain,
+  .offcanvasSidebar5 .userDahsboardSideBarLeftIconsMainLogout {
+    display: none !important;
+  }
+
+  .offcanvasSidebar5 .userDashboardSideBarLeft2 {
+    width: 100%;
+    height: auto;
+    min-height: 100%;
+    background: #05192d;
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .dashMobileDrawer {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    padding: max(14px, env(safe-area-inset-top, 0px)) 18px
+      max(16px, env(safe-area-inset-bottom, 0px));
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+    background: #05192d;
+  }
+
+  .dashMobileDrawer button {
+    font-family: Poppins, sans-serif !important;
+  }
+
+  .dashMobileDrawer button {
+    width: auto !important;
+    max-width: none;
+    padding-left: 0 !important;
+    text-align: left;
+  }
+
+  .dashMobileDrawerTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 0 0 18px;
+    position: relative;
+    padding-right: 40px;
+  }
+
+  .dashMobileDrawerBrand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    background: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0;
+    text-align: left;
+  }
+
+  .dashMobileDrawerBrand img {
+    width: 72px;
+    height: auto;
+    object-fit: contain;
+    image-rendering: auto;
+    image-rendering: high-quality;
+    flex-shrink: 0;
+    transform: none;
+    -webkit-transform: none;
+  }
+
+  .dashMobileDrawerBrandRule {
+    width: 1px;
+    height: 22px;
+    background: rgba(255, 255, 255, 0.85);
+    flex-shrink: 0;
+  }
+
+  .dashMobileDrawerBrand p {
+    margin: 0;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+    font-style: italic;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .dashMobileDrawerBrand span {
+    color: #f57c00;
+  }
+
+  .dashMobileDrawerDot {
+    color: #f57c00 !important;
+  }
+
+  .dashMobileDrawerClose {
+    position: absolute;
+    top: 0;
+    right: 0;
+    flex-shrink: 0;
+    width: 36px !important;
+    height: 36px;
+    background: none !important;
+    border: none !important;
+    color: #fff !important;
+    font-size: 24px;
+    line-height: 36px;
+    text-align: center !important;
+    padding: 0 !important;
+    z-index: 3;
+  }
+
+  .dashMobileDrawerFoot {
+    margin-top: auto;
+    padding-top: 20px;
+  }
+
+  .dashMobileDrawerAccount {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100% !important;
+    background: none;
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0 0 16px;
+    margin-bottom: 20px;
+    text-align: left;
+  }
+
+  .dashMobileDrawerAvatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #0b2a44;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .dashMobileDrawerAvatar::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #f57c00;
+    transform: translate(-50%, -50%);
+  }
+
+  .dashMobileDrawerAccountText {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .dashMobileDrawerAccountLabel {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .dashMobileDrawerAccountStatus {
+    color: #f57c00;
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .dashMobileDrawerGroup {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    margin-bottom: 18px;
+  }
+
+  .dashMobileDrawerGroup > p {
+    margin: 0 0 6px;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  .dashMobileDrawerGroup button {
+    width: 100%;
+    background: none !important;
+    border: none !important;
+    padding: 9px 14px !important;
+    color: #fff;
+    font-size: 16px !important;
+    font-weight: 500;
+    line-height: 1.2;
+    text-align: left;
+    border-radius: 8px;
+    box-shadow: none;
+  }
+
+  .dashMobileDrawerGroup button.is-active {
+    color: #f57c00;
+    font-weight: 700;
+    background: #1a2b3c;
+    box-shadow: inset 3px 0 0 #f57c00;
+  }
+
+  .dashMobileDrawerStores {
+    display: flex;
+    gap: 10px;
+    margin: 0 0 14px;
+  }
+
+  .dashMobileDrawerStores div {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    border: none;
+    border-radius: 8px;
+    background: #1a3348;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .dashMobileDrawerLegal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 2px 0 16px;
+  }
+
+  .dashMobileDrawerLegal button,
+  .dashMobileDrawerLegal span {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    font-size: 12px;
+    padding: 0;
+  }
+
+  .userDashboardSideBarLeft2 .dashMobileDrawerLogout {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 48px;
+    margin: 0;
+    padding: 0 !important;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: transparent !important;
+    border: 1.5px solid #f57c00 !important;
+    color: #f57c00 !important;
+    font-family: Poppins, sans-serif !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+    letter-spacing: 0 !important;
+    text-align: center !important;
+    box-shadow: none !important;
+  }
+
+  .dashMobileDrawerCopy {
+    margin: 12px 0 0;
+    text-align: center;
+    color: #64748b;
+    font-size: 11px;
+  }
+
+  .dashMobileBackdrop {
+    display: block;
+    background: rgba(1, 8, 18, 0.55);
+    cursor: pointer;
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .offcanvasSidebar5 {
+    width: 100vw !important;
+    max-width: 100vw !important;
+  }
+
+  .offcanvasSidebar6 {
+    width: min(280px, 86vw);
+  }
+
+  .userDashboardSideBarRightSearchComp {
+    padding: 5px 8px;
+    margin-top: 10px;
+  }
+
+  .userDashboardSideBarRightSearch input {
+    font-size: 12px;
+  }
+
+  .userDashboardSideBarRightSearch input::placeholder {
+    font-size: 11px;
+  }
+
+  .modalContent {
+    width: 94%;
+    max-width: 100%;
+    padding: 1.25rem;
+    max-height: 85vh;
+    box-sizing: border-box;
+  }
+
+  .modalTitle {
+    font-size: 1.25rem;
+  }
+
+  .modalSectionTitle {
+    font-size: 1.05rem;
+  }
+
+  .modalResultItem {
+    padding: 0.9rem;
+  }
+
+  .modalResultTitle {
+    font-size: 1rem;
+  }
+
+  .modalResultSubtitle {
+    font-size: 0.85rem;
+  }
+
+  .modalResultSnippet {
+    font-size: 0.9rem;
+  }
+
+  .loadingSearch {
+    font-size: 1.2rem;
+  }
+}

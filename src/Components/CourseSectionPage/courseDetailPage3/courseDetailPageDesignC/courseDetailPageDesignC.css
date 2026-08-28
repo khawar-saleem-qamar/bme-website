@@ -1,0 +1,226 @@
+.courseDetailPageDesignCMain {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  overflow-x: hidden;
+}
+
+.courseDetailPageDesignC {
+  width: 96%;
+  max-width: 1320px;
+  display: flex;
+  overflow-x: hidden;
+}
+
+.courseDetailPageDesignC h2 {
+  font-family: Poppins;
+  color:rgb(190, 245, 255) ;
+}
+.courseDetailPageDesignCRight {
+  width: 60%;
+  margin-left: 20px;
+  padding-right: 10px;
+  box-sizing: border-box;
+  max-height: 740px;
+  margin-bottom: 40px;
+  flex-grow: 1;
+  overflow-x: hidden;
+  overflow-y: visible;
+  max-width: 100%;
+}
+
+.overflowContent {
+  width: 100%; /* Full width for overflowed content */
+  max-width: 1320px;
+  box-sizing: border-box;
+}
+
+.courseDetailPageDesignCLeft {
+  display: flex;
+  justify-content: space-between;
+  width: 50%;
+}
+
+.courseDetailPageDesignCRight {
+  width: 47%;
+  margin-left: 20px;
+  padding-right: 10px;
+  box-sizing: border-box;
+  max-height: 750px;
+  overflow-y: scroll;
+}
+
+.courseDetailCQuizMain {
+  width: 40%;
+  overflow: visible;
+  position: relative;
+  z-index: 5;
+}
+
+.courseDetailCQuizMain .courseDesignBQuizQuestionMain {
+  background-image: url(../../../../assets/question2ndQuiz.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.courseDetailCQuizMain .courseDesignBQuizQuestionMain p {
+  padding: 10px 0;
+}
+
+.courseDetailCQuizMain .courseDesignBQuizOptionsMain {
+  gap: 10px;
+}
+
+.courseDetailCQuizMain .courseDesignBQuizOptions {
+  width: 47%;
+  padding-left: 30px;
+}
+
+.courseDetailCQuizMain .courseDesignBQuizOptions:nth-child(2n + 2) {
+  padding-right: 55px;
+}
+
+.courseDetailCQuizMain .courseDesignBQuizOptions {
+  font-size: 12px;
+}
+
+.courseDetailCQuizMain .correctAnswer img {
+  width: 115px;
+}
+.courseDetailCQuizMain .correctAnswer {
+  padding-right: 3px;
+}
+.courseDetailCQuizMain .courseDesignBQuizMain {
+  height: auto;
+}
+@media (max-width: 992px) {
+  .courseDetailPageDesignCRight {
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .courseDetailPageDesignC {
+    flex-direction: column;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  .courseDetailPageDesignCRight {
+    width: 100%;
+    margin-left: 0;
+    padding-right: 0;
+    box-sizing: border-box;
+    max-height: none;
+    overflow: visible;
+  }
+  .courseDetailPageDesignCLeft {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+  .courseDetailsDesignCSliderMain {
+    width: 100%;
+    max-width: 100% !important;
+  }
+}
+
+.courseDetailPageDesignCContent {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: flex-start;
+  width: 100%;
+}
+
+.courseDetailPageDesignCContent.reversed {
+  flex-direction: row-reverse;
+}
+
+@media (max-width: 1100px) {
+  .courseDetailPageDesignC {
+    width: 95%;
+    gap: 14px;
+  }
+
+  .courseDetailPageDesignCLeft {
+    width: 52%;
+  }
+
+  .courseDetailPageDesignCRight {
+    width: 48%;
+    margin-left: 0;
+    padding-right: 0;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 768px) {
+  .courseDetailPageDesignCMain {
+    margin-top: 16px;
+    overflow-x: clip;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .courseDetailPageDesignC {
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+
+  .courseDetailPageDesignCLeft,
+  .courseDetailPageDesignCRight,
+  .courseDetailCQuizMain,
+  .courseDetailPageDesignCContent,
+  .overflowContent {
+    width: 100% !important;
+    max-width: 100%;
+    margin-left: 0 !important;
+    padding-right: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    box-sizing: border-box;
+  }
+
+  .courseDetailPageDesignCContent,
+  .courseDetailPageDesignCContent.reversed {
+    flex-direction: column-reverse;
+    gap: 14px;
+  }
+
+  .courseDetailCQuizMain .courseDesignBQuizOptions {
+    width: calc(50% - 8px);
+    max-width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+    box-sizing: border-box;
+    white-space: normal;
+  }
+
+  .courseDetailCQuizMain .courseDesignBQuizOptions:nth-child(2n + 2) {
+    padding-right: 12px;
+  }
+
+  .courseDetailCQuizMain .courseDesignBQuizOptionsMain {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .courseDetailPageDesignC {
+    width: 100%;
+    padding: 0 8px;
+  }
+
+  .courseDetailCQuizMain .courseDesignBQuizOptions {
+    width: min(100%, 260px);
+  }
+}

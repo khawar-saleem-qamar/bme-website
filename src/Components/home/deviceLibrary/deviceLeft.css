@@ -1,0 +1,199 @@
+.deviceLeftMain {
+    width: 655px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 40rem;
+
+}
+
+.deviceLeftHeading p {
+    font-family: Shrikhand;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 36px;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--heading);
+    width: 90%;
+}
+
+.deviceLeftHeading p span {
+    color: var(--secondColor);
+}
+
+.deviceLeftDesc ul li {
+    font-family: Poppins;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 31.51px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+}
+.deviceLeftDesc ul li::marker{
+    color: var(--secondColor);
+    font-size: 28px;
+}
+
+@media (max-width:1360px) {
+    .deviceLeftMain{
+        width: 43%;
+    }
+    .deviceLeftHeading p{
+        width: 100%;
+    }
+}
+@media (max-width:1170px) {
+    .deviceLeftHeading p{
+        font-size: 30px;
+    }
+    .deviceLeftMainDec p{
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+    .deviceLeftDesc ul li{
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+    .deviceLeftDesc ul li::marker{
+        font-size: 24px;
+    }
+}
+@media (max-width:1020px) {
+    .deviceLeftHeading p{
+        font-size: 27px;
+    }
+    .deviceLeftMainDec p{
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+    .deviceLeftDesc ul li{
+        font-size: 17px;
+        margin-bottom: 14px;
+    }
+    .deviceLeftDesc ul li::marker{
+        font-size: 20px;
+    }
+}
+@media (max-width:900px) {
+    .deviceLeftHeading p{
+        font-size: 23px;
+    }
+    .deviceLeftMainDec p{
+        font-size: 14px;
+        margin-bottom: 7px;
+    }
+    .deviceLeftDesc ul li{
+        font-size: 14px;
+        margin-bottom: 7px;
+    }
+    .deviceLeftDesc ul li::marker{
+        font-size: 16px;
+    }
+}
+@media (max-width:890px) {
+    .deviceLeftMain{
+        width: 100%;
+        height: fit-content;
+        margin-top: 1rem;
+    }
+    .deviceLeftHeading p{
+        font-size: 30px;
+        text-align: center;
+    }
+    .deviceLeftMainDec p{
+        font-size: 20px;
+        margin-bottom: 7px;
+        text-align: center;
+    }
+    .deviceLeftDesc ul li{
+        font-size: 20px;
+        margin-bottom: 7px;
+    }
+    .deviceLeftDesc ul li::marker{
+        font-size: 22px;
+    }
+}
+@media (max-width:470px) {
+    .deviceLeftHeading p{
+        font-size: 25px;
+        text-align: center;
+    }
+    .deviceLeftMainDec p{
+        font-size: 14px;
+        margin-bottom: 4px;
+        text-align: center;
+    }
+    .deviceLeftDesc ul li{
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+    .deviceLeftDesc ul li::marker{
+        font-size: 22px;
+    }
+}
+@media (max-width:380px) {
+    .deviceLeftHeading p{
+        font-size: 20px;
+        text-align: center;
+        line-height: 25px;
+    }
+    .deviceLeftHeading p span{
+        font-size: 20px;
+        text-align: center;
+        line-height: 10px;
+    }
+    .deviceLeftMainDec p{
+        font-size: 10px;
+        margin-bottom: 0px;
+        text-align: center;
+        line-height: 20px;
+    }
+    .deviceLeftMainDec p span{
+        font-size: 10px;
+        margin-bottom: 0px;
+        text-align: center;
+        line-height: 20px;
+        
+    }
+    .deviceLeftDesc ul li{
+        font-size: 10px;
+        margin-bottom: 0px;
+    }
+    .deviceLeftDesc ul li::marker{
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 680px) {
+    .deviceLeftHeading p{
+        font-size: 23px;
+    }
+    .deviceLeftDesc p{
+        font-size: 17px;
+        background-color: red;
+    }
+    .deviceLeftDesc ul li {
+        font-size: 17px;
+    }
+}
+@media (max-width: 480px) {
+    .deviceLeftHeading p{
+        font-size: 17px;
+        margin-bottom: 1px;
+    }
+    .deviceLeftDesc p{
+        font-size: 15px;
+        line-height: 24px;
+    }
+    .deviceLeftDesc ul li {
+        font-size: 15px;
+        margin-top: 1px;
+    }
+}

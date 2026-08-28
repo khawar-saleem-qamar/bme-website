@@ -1,0 +1,101 @@
+.education-experience{
+    padding:20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+    background-color:#00213A ;
+    color:white;
+    font-family: poppins;
+}
+
+.education-experience-section{
+    padding:10px;
+}
+
+.education-experience-heading h3{
+    font-size: 20px;
+    font-family:Shrikhand;
+    font-weight: 400;   
+}
+
+.education-experience-list{
+    display: flex;
+    align-items: center;
+    gap:20px
+}
+
+.education-experience-img img{
+    border-radius: 20px;
+}
+
+.education-experience-img{
+    background-color: #D9D9D9;
+    height: 61px;
+    width: 61px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.education-experience-img span{
+    font-size: 24px;
+    color: #DB5C00;
+    font-weight: 700;
+    font-family: jost;
+}
+
+.education-experience-info p{
+    margin:0;
+    font-weight: 400;
+    font-size: 12px;;
+}
+
+.education-experience-info{
+    margin:0;
+    font-family: poppins;
+    font-size:0.9rem  
+}
+
+.show-more{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: 400;
+    font-family: poppins;
+    color:white;
+}
+
+.show-more p{
+    margin:0;
+}
+
+.semi{
+    color: rgba(219, 92, 0, 1);
+}
+
+
+@media (max-width:992.5px){
+    .education-experience-heading h3 {
+        font-size: 18px;
+    }
+    .education-experience-img {
+        height: 50px;
+        width: 50px;
+    }
+    .education-experience-img span {
+        font-size: 18px;
+    }
+}
+@media (max-width:550px){
+    .education-experience-heading h3 {
+        font-size: 16px;
+    }
+    .education-experience-img {
+        height: 40px;
+        width: 40px;
+    }
+    .education-experience-img span {
+        font-size: 16px;
+    }
+}

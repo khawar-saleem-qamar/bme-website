@@ -1,0 +1,31 @@
+.userDashboardMain {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.userDashboard {
+  width: 100%;
+  max-width: 1440px;
+}
+
+@media (max-width: 768px) {
+  .userDashboardMain,
+  .userDashboard {
+    max-width: 100%;
+    overflow-x: clip;
+    overflow-y: visible;
+    box-sizing: border-box;
+    height: auto;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .userDashboardMain,
+  .userDashboard {
+    max-width: 100%;
+    overflow-x: clip;
+    box-sizing: border-box;
+  }
+}

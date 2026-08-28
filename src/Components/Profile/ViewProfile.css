@@ -1,0 +1,101 @@
+.profiles-friend{
+padding:5px;
+display: flex;
+flex-direction: column;
+gap: 10px;
+
+}
+
+
+h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.friend-card-friend-profile{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #00213A;
+  padding:10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+  border:3px solid black;
+  border-radius: 20px;;
+  gap: 10px;
+}
+
+.friend-card-container-friend-profile{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  width: 100%;
+} 
+
+.friend-avatar-friend-profile{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.friend-info-profile {
+  display: flex;
+  flex-direction: column;
+  font:poppins;
+  color:white;
+  gap:0px;
+  flex-grow: 1;
+}
+
+.friend-info-profile h4 {
+  margin: 0;
+  font-size:15px;
+  font-weight: 700;
+  font-family: poppins;
+  color: white;
+}
+
+.friend-info-profile p {
+  margin: 0;
+  font-size:10px;
+  font-family: poppins;
+  font-weight: 600;
+
+}
+
+.view-profile-friend {
+  background: #660066; 
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-family: jost;
+  cursor: pointer;
+  font-weight: 400;
+  font-size:12px;
+}
+
+.add-friend-friend {
+  background: transparent;
+    border: 2px solid #0090FF; 
+    color: #0090FF;
+    font-size:12px;
+    padding: 4px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 10px;
+    width:70%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #00213A;
+}
+
+.friend-actions-profile{
+display:flex;
+flex-direction: column;
+gap:10px;
+}
+

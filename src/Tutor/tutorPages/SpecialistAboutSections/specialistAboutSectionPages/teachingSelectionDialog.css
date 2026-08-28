@@ -1,0 +1,413 @@
+/* Teaching pick dialog — two-panel layout (stack-style left + schedule right) */
+
+.teachingPickDialogOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.teachingPickDialog {
+    background-color: #05233c;
+    border: 4px solid #5ce1e6;
+    border-radius: 20px;
+    width: min(960px, 96vw);
+    max-height: 88vh;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 8px 32px rgba(92, 225, 230, 0.25);
+    overflow: hidden;
+}
+
+/* —— Left panel (matches stack choose dialog) —— */
+
+.teachingPickDialogLeft {
+    flex: 0 0 42%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    border-right: 2px solid rgba(92, 225, 230, 0.4);
+}
+
+.teachingPickDialogLeftHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 16px 18px;
+    border-bottom: 2px solid rgba(92, 225, 230, 0.4);
+}
+
+.teachingPickDialogLeftHeader h2 {
+    color: #fff;
+    font-family: Shrikhand, cursive;
+    font-size: 17px;
+    font-weight: 300;
+    margin: 0;
+    line-height: 1.25;
+}
+
+.teachingPickDialogClose {
+    background: none;
+    border: none;
+    color: var(--secondColor);
+    font-size: 28px;
+    cursor: pointer;
+    line-height: 1;
+    padding: 0 4px;
+    flex-shrink: 0;
+}
+
+.teachingPickDialogClose:hover {
+    color: #5ce1e6;
+}
+
+.teachingPickDialogLeftBody {
+    padding: 14px 18px 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+}
+
+.teachingPickDialogSearch {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+    font-size: 1rem;
+    background-color: rgba(92, 225, 230, 0.1);
+    border: 2px solid #5ce1e6;
+    border-radius: 12px;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+}
+
+.teachingPickDialogSearch::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.teachingPickDialogList {
+    flex: 1;
+    min-height: 200px;
+    max-height: 320px;
+    overflow-y: auto;
+    border: 2px solid rgba(92, 225, 230, 0.4);
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    scrollbar-width: thin;
+    scrollbar-color: #ff7505 transparent;
+}
+
+.teachingPickDialogList::-webkit-scrollbar {
+    width: 6px;
+}
+
+.teachingPickDialogListMessage {
+    margin: 16px 8px;
+    font-family: Poppins, sans-serif;
+    font-size: 13px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+.teachingPickDialogList::-webkit-scrollbar-thumb {
+    background-color: #ff7505;
+    border-radius: 10px;
+}
+
+.teachingPickDialogListItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 16px;
+    color: #fff;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+    border: none;
+    border-bottom: 1px solid rgba(92, 225, 230, 0.15);
+    background: transparent;
+    transition: background 0.2s;
+}
+
+.teachingPickDialogListItem:last-child {
+    border-bottom: none;
+}
+
+.teachingPickDialogListItem:hover {
+    background: rgba(92, 225, 230, 0.15);
+}
+
+.teachingPickDialogListItem.selected {
+    background: rgba(92, 225, 230, 0.2);
+    color: var(--secondColor);
+    font-weight: 600;
+}
+
+.teachingPickDialogListItem.active {
+    box-shadow: inset 3px 0 0 var(--secondColor);
+}
+
+.teachingPickDialogCheck {
+    color: var(--secondColor);
+    font-weight: 700;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.teachingPickDialogDone {
+    margin-top: 14px;
+    width: 100%;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 16px;
+    color: #fff;
+    background-color: #05233c;
+    border: 3px solid #8a098a;
+    border-radius: 999px;
+    padding: 2px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.teachingPickDialogDone:hover {
+    background-color: rgba(138, 9, 138, 0.15);
+}
+
+/* —— Right panel —— */
+
+.teachingPickDialogRight {
+    flex: 1;
+    min-width: 0;
+    padding: 20px 22px 22px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #ff7505 transparent;
+}
+
+.teachingPickDialogChosenTitle {
+    margin: 0 0 14px;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 22px;
+    color: #fff;
+}
+
+.teachingPickDialogSchedulePanel {
+    border: 3px solid var(--secondColor);
+    border-radius: 16px;
+    padding: 18px 20px 16px;
+    flex: 1;
+}
+
+.teachingPickDialogItemTitle {
+    margin: 0;
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 20px;
+    color: #fff;
+    line-height: 1.2;
+}
+
+.teachingPickDialogScheduleLead {
+    margin: 14px 0 0;
+    font-family: Shrikhand;
+    font-weight: 3700;
+    font-size: 14px;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.45;
+}
+
+.teachingPickDialogScheduleLead span {
+    color: var(--secondColor);
+    font-weight: 600;
+}
+
+.teachingPickDialogDayRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 18px;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.teachingPickDialogDayColumn {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.teachingPickDialogDayColumn.hasTimes .teachingPickDialogDayBtn {
+    border-color: var(--secondColor);
+    box-shadow: 0 0 12px rgba(219, 92, 0, 0.25);
+}
+
+.teachingPickDialogDayTimes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    width: 100%;
+    max-width: 88px;
+}
+
+.teachingPickDialogDayBtn {
+    font-family: Shrikhand;
+    font-size: 11px;
+    font-weight: 300;
+    font-style: normal !important;
+    color: #fff;
+    background: transparent;
+    border: 3px solid #fff;
+    border-radius: 999px;
+    padding: 3px 6px;
+    cursor: pointer;
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+    white-space: nowrap;
+    transition:
+        border-color 0.2s,
+        color 0.2s,
+        box-shadow 0.25s;
+}
+
+.teachingPickDialogDayBtn.selected {
+    border-color: var(--secondColor);
+    /* color: var(--secondColor); */
+}
+
+
+.teachingPickDialogTimePill {
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    font-style: italic;
+    background: transparent;
+    border: 3px solid var(--secondColor);
+    border-radius: 999px;
+    padding: 1px 10px;
+    cursor: pointer;
+    min-width: 72px;
+}
+
+.teachingPickDialogTimePill:hover {
+    background: rgba(255, 117, 5, 0.12);
+}
+
+.teachingPickDialogTimeTo {
+    font-family: Shrikhand;
+    font-size: 15px !important;
+    color: #fff;
+    font-style: normal;
+}
+
+.teachingPickDialogTimeUtc {
+    margin: 0;
+    font-family: Shrikhand;
+    font-size: 12px;
+    font-style: normal;
+    color: white;
+}
+
+.teachingPickDialogDayTimes .teachingPickDialogTimePill {
+    min-width: 64px;
+    font-size: 12px;
+    padding: 1px 6px;
+}
+
+.teachingPickDialogDayTimes .teachingPickDialogTimeTo {
+    font-size: 12px;
+}
+
+.teachingPickDialogScheduleNote {
+    margin: 20px 0 0;
+    font-family: Shrikhand;
+    font-size: 12px;
+    font-style: normal;
+    color: white;
+    line-height: 1.4;
+}
+
+.teachingPickDialogScheduleEmpty {
+    border: 2px dashed rgba(92, 225, 230, 0.35);
+    border-radius: 16px;
+    padding: 32px 20px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.teachingPickDialogScheduleEmpty p {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: 14px;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+}
+
+.teachingPickDialogConfirmWrap {
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+}
+
+.teachingPickDialogConfirm {
+    font-family: Shrikhand, cursive;
+    font-weight: 300;
+    font-size: 14px;
+    color: #fff;
+    background-color: #05233c;
+    border: 7px double var(--secondColor) !important;
+    border-radius: 999px;
+    padding: 2px 20px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.teachingPickDialogConfirm:hover:not(:disabled) {
+    background-color: rgba(255, 117, 5, 0.1);
+}
+
+.teachingPickDialogConfirm:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .teachingPickDialog {
+        flex-direction: column;
+        max-height: 92vh;
+        overflow-y: auto;
+    }
+
+    .teachingPickDialogLeft {
+        flex: none;
+        border-right: none;
+        border-bottom: 2px solid rgba(92, 225, 230, 0.4);
+    }
+
+    .teachingPickDialogList {
+        max-height: 220px;
+    }
+}

@@ -1,0 +1,27 @@
+.learningParnetPointsMain {
+  width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 71px;
+}
+.learningpartnerPoints {
+  width: 100%;
+  max-width: 1282px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 1200px) {
+  .learningpartnerPoints {
+    width: 100%;
+    /* max-width: 1282px; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .learningParnetPointsMain {
+    margin-top: 30px;
+  }
+}

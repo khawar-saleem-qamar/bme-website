@@ -1,0 +1,82 @@
+.liquid-progress-wrapper {
+  width: 100%;
+  height: 70px;
+  background: #134064;
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+}
+
+.liquid-bar {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #134064;
+  border-radius: 40px;
+  overflow: hidden;
+}
+
+.liquid {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #ff8c42 5%, #db5c00 99%);
+  border-radius: 40px;
+}
+
+/* Percentage text */
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-shadow: 0 3px 10px rgba(0, 0, 0, 0.9);
+  z-index: 10;
+  pointer-events: none;
+  font-family: Poppins;
+}
+.liquid-progress-wrapper {
+  width: 100%;
+  height: 70px;
+  background: #134064;
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+  display: block !important;
+  visibility: visible !important;
+  z-index: 5;
+}
+
+@media (max-width: 900px) {
+  .liquid-progress-wrapper {
+    height: 54px;
+    border-radius: 36px;
+  }
+
+  .liquid-bar,
+  .liquid {
+    border-radius: 36px;
+  }
+
+  .progress-text {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .liquid-progress-wrapper {
+    height: 46px;
+  }
+
+  .progress-text {
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+  }
+}

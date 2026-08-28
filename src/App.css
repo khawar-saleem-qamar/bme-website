@@ -1,0 +1,101 @@
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.announcement-content {
+  text-align: center;
+  width: 100%;
+}
+
+.announcement-content h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: white;
+  line-height: 3rem;
+  font-family: Shrikhand;
+  font-weight: 500;
+}
+
+.announcement-content p {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  line-height: 2rem;
+  color: white;
+  font-family: Poppins;
+  /* text-align: left; */
+}
+.announcement-content1 {
+  text-align: center;
+  width: 100%;  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.announcement-content1 h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: white;
+  line-height: 3rem;
+  font-family: Shrikhand;
+  font-weight: 500;
+}
+
+.announcement-content1 p {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  line-height: 2.2rem;
+  color: white;
+  font-family: Poppins;
+  /* text-align: left; */
+}
+.announcement-imageee {
+  width: 100% !important;
+  height: 300px !important;
+}
+.announcement-imageee img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: 0.5rem !important;
+}
+.custum_finner {
+  max-height: 70vh !important;
+  height: 70vh !important;
+  width: 60% !important;
+}
+
+/* Mobile only — desktop announcement size unchanged */
+@media (max-width: 768px) {
+  .custum_finner {
+    width: calc(100% - 24px) !important;
+    max-width: calc(100% - 24px) !important;
+    height: auto !important;
+    max-height: min(85dvh, 85vh) !important;
+    margin: 12px auto !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+    padding: 14px 12px !important;
+    box-sizing: border-box !important;
+  }
+
+  .announcement-imageee {
+    height: min(42vw, 180px) !important;
+    max-height: 180px !important;
+  }
+
+  .announcement-content h2 {
+    font-size: 1.35rem;
+    line-height: 1.85rem;
+  }
+
+  .announcement-content p {
+    font-size: 0.95rem;
+    line-height: 1.55rem;
+  }
+}

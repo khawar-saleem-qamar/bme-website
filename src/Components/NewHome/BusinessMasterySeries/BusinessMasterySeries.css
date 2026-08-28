@@ -1,0 +1,325 @@
+.business-mastery {
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: 80px;
+  color: #ffffff;
+  margin-bottom: 60px;
+}
+
+.business-mastery__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 22px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.business-mastery__headline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.assests_name{
+  color: #ff7505;
+}
+.business-mastery__title {
+  font-family: Shrikhand;
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.business-mastery__title--accent {
+  color: var(--secondColor);
+}
+
+.business-mastery__subtitle {
+  font-family: Poppins;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 600;
+  margin: 0;
+  max-width: 1190px;
+  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.business-mastery__series {
+  font-family: Shrikhand;
+  font-size: 22px;
+  font-weight: 400;
+  margin: 6px 0 0;  text-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.business-mastery__series span {
+  color: var(--secondColor);
+}
+
+.business-mastery__salary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  width: 70%;
+  max-width: 900px;
+  box-sizing: border-box;
+}
+
+.business-mastery__salary-card {
+  background: #05233c;
+  border: 3px solid var(--secondColor);
+  border-radius: 18px;
+  padding: 10px 22px 10px;
+  min-width: 260px;
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  max-width: 100%;
+  width: 100%;
+}
+
+.business-mastery__salary-card h4 {
+  font-family: Shrikhand;
+  font-size: 18px;
+  font-weight: 400;
+  /* font-style: italic; */
+  margin: 0 0 6px;
+}
+
+.business-mastery__salary-card p {
+  font-family: Poppins;
+  font-size: 13px;
+  font-weight: 600;
+  font-style: italic;
+  margin: 2px 0;
+}
+
+.business-mastery__salary-amount {
+  font-family: Shrikhand;
+  font-size: 34px;
+  font-weight: 400;
+  margin: 4px 0 2px;
+}
+
+.business-mastery__salary-amount--low {
+  color: #ff3131;
+}
+
+.business-mastery__salary-amount--high {
+  color: #2ecc71;
+}
+
+.business-mastery__arrow {
+  width: 80px;
+  height: 24px;
+  object-fit: contain;
+  margin-top: 6px;
+}
+
+.business-mastery__tracks {
+  width: 100%;
+  display: flex;
+  gap: 22px;
+  align-items: flex-end;
+  justify-content: center;
+  margin-top: 70px;
+  box-sizing: border-box;
+}
+
+.business-mastery__card {
+  background: #05233c;
+  border: 3px solid var(--secondColor);
+  border-radius: 18px;
+  padding: 18px 18px 20px;
+  min-width: 0;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 10px 0 rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+}
+
+.business-mastery__card--featured {
+  flex: 1.15;
+  max-width: 420px;
+  transform: translateY(-66px);
+}
+
+.business-mastery__card-title {
+  font-family: Shrikhand;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 8px 14px;
+  border-radius: 26px;
+  border: 2px solid #1b6dff;
+  background: #05233c;
+  display: inline-block;
+  align-self: center;
+  line-height: 1.2;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.business-mastery__media {
+  width: 100%;
+  border-radius: 14px;
+  box-sizing: border-box;
+  height: fit-content;
+}
+
+.business-mastery__media img {
+  width: 100%;
+  object-fit: contain;
+  border-radius: 10px;
+  display: block;
+}
+
+.business-mastery__card p {
+  font-family: Poppins;
+  font-size: 13px;
+  font-weight: 600;
+  font-style: italic;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.business-mastery__cta {
+  background: #05233c;
+  border: 3px solid #1b6dff;
+  color: #ffffff;
+  font-family: Shrikhand;
+  font-size: 22px;
+  font-weight: 400;
+  /* font-style: italic; */
+  padding: 8px 28px 10px;
+  border-radius: 28px;
+  margin-top: -60px;
+}
+
+@media (max-width: 1024px) {
+  .business-mastery {
+    padding: 0 24px;
+  }
+
+  .business-mastery__tracks {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .business-mastery__card,
+  .business-mastery__card--featured {
+    max-width: 520px;
+    width: 100%;
+    transform: none;
+  }
+  .business-mastery__cta {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 900px) {
+  .business-mastery__salary {
+    flex-direction: column;
+    width: 100%;
+    max-width: 480px;
+  }
+
+  .business-mastery__salary-card {
+    min-width: 0;
+  }
+
+  .business-mastery__arrow {
+    transform: rotate(90deg);
+  }
+}
+
+@media (max-width: 720px) {
+  .business-mastery {
+    margin-top: 60px;
+    margin-bottom: 50px;
+    padding: 0 16px;
+  }
+
+  .business-mastery__title {
+    font-size: 20px;
+  }
+
+  .business-mastery__subtitle {
+    font-size: 14px;
+  }
+
+  .business-mastery__series {
+    font-size: 18px;
+  }
+
+  .business-mastery__card-title {
+    font-size: 16px;
+  }
+
+  .business-mastery__cta {
+    font-size: 18px;
+  }
+
+  .business-mastery__salary-card {
+    width: 100%;
+    max-width: 420px;
+    min-width: 0;
+  }
+
+  .business-mastery__tracks {
+    margin-top: 32px;
+    gap: 18px;
+  }
+
+  .business-mastery__cta {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .business-mastery {
+    padding: 0 14px;
+  }
+
+  .business-mastery__salary-card {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .business-mastery__card {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .business-mastery__arrow {
+    width: 64px;
+  }
+
+  .business-mastery__card-title {
+    padding: 8px 10px;
+  }
+
+  .business-mastery__subtitle,
+  .business-mastery__card p {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 380px) {
+  .business-mastery {
+    padding: 0 12px;
+  }
+}
+
+
+
+
+
+
+
+

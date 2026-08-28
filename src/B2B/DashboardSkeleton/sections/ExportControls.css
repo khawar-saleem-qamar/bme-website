@@ -1,0 +1,64 @@
+/* Export controls – same theme as Seat control */
+
+.exportControls__hint {
+  font-size: 0.95rem;
+  color: var(--text-soft, #c9d6e8);
+  margin: 0 0 1.2em 0;
+  text-align: center;
+}
+
+.exportControls__selectAll {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(30, 58, 90, 0.4);
+}
+
+.exportControls__options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px 24px;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.exportControls__option {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  color: var(--text, #f0f4f8);
+  font-size: 0.95rem;
+}
+
+.exportControls__option input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--secondColor);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.exportControls__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.exportControls__actions .seatControl__generateBtn {
+  min-width: 160px;
+}
+
+.exportControls__pdfBtn {
+  background: rgba(0, 212, 255, 0.2) !important;
+  color: var(--secondColor) !important;
+  border: 1px solid rgba(0, 212, 255, 0.4) !important;
+}
+
+.exportControls__pdfBtn:hover:not(:disabled) {
+  background: rgba(0, 212, 255, 0.35) !important;
+  border-color: var(--secondColor) !important;
+}

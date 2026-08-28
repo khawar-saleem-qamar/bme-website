@@ -1,0 +1,723 @@
+.DeviceSectionCardsMain {
+  width: 98%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 20px;
+  margin-bottom: 3rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.deviceSectionCards {
+  width: 100%;
+  max-width: 1390px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.evendeviceSectionCards {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.fewerCards {
+  justify-content: flex-start;
+  gap: 60px;
+}
+
+.evenDeviceCardsLine {
+  width: 87px;
+  height: 2px;
+  background-color: white;
+}
+
+/* .deviceSecCardMain {
+    width: 220px;
+    height: 350px;
+    border: 3px solid black;
+    border-radius: 100px 20px 20px 20px;
+    background-color: var(--inputText);
+    box-sizing: border-box;
+    cursor: pointer;
+    color:red
+} */
+.deviceSecCardMain {
+  width: 220px !important;
+  border: 3px solid black !important;
+  border-radius: 100px 20px 20px 20px !important;
+  background-color: var(--inputText) !important;
+  box-sizing: border-box !important;
+  cursor: pointer !important;
+  padding-bottom: 10px;
+}
+
+.deviceSecCardMain.stack-choose-selected {
+  border-color: var(--secondColor) !important;
+  outline: 2px solid var(--secondColor);
+}
+
+.deviceSecCardMain:nth-child(3n + 2) {
+  box-shadow: 8px 8px 4px 3px #660066b2;
+}
+.deviceSecCardMain:nth-child(3n + 2) button {
+  background-color: #660066;
+}
+.deviceSecCardMain:nth-child(3n + 3) {
+  box-shadow: 8px 8px 4px 3px #027fbdb2;
+}
+.deviceSecCardMain:nth-child(3n + 3) button {
+  background-color: #027fbd;
+}
+.deviceSecCardMain:nth-child(3n + 4) {
+  box-shadow: 8px 8px 4px 3px #2c2371b2;
+}
+.deviceSecCardMain:nth-child(3n + 4) button {
+  background-color: #2c2371;
+}
+.deviceSecCardMain:nth-child(3n + 1) {
+  box-shadow: 8px 8px 4px 3px #2c2371b2;
+}
+.deviceSecCardMain:nth-child(3n + 1) button {
+  background-color: #2c2371;
+}
+.deviceSecCardMain.enrolled-device {
+  box-shadow: -8px 8px 4px 3px #009900; /* Green box shadow */
+}
+
+.deviceSecCardMain.enrolled-device button {
+  background-color: #009900; /* Green button */
+  color: white; /* Ensure text is readable */
+}
+.deviceSectionCardImg {
+  width: 100%;
+  height: 180px;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  border-radius: 100px 20px 0 0;
+  position: relative;
+  overflow: hidden;
+  background-color: #05233c;
+}
+
+.deviceSectionCardImg img,
+.deviceSectionCardImg .blur-up-image,
+.deviceSectionCardImg .blur-up-image__img {
+  width: 100%;
+  height: 100%;
+  border-radius: 100px 20px 0 0;
+  object-fit: cover;
+}
+
+.deviceSectionCardImg .blur-up-image {
+  position: absolute;
+  inset: 0;
+}
+
+.deviceSectionCardImgPlaceholder {
+  position: absolute;
+  inset: 0;
+  background-color: #05233c;
+  border-radius: 100px 20px 0 0;
+  pointer-events: none;
+}
+
+.deviceSectionCardHeading p {
+  font-family: Shrikhand;
+  font-size: 17px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 22.89px;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin: 0;
+  padding: 3px;
+  height: 48px;
+  margin-top: 5px;
+}
+
+.deviceSectionCardHeading p.longProductName {
+  font-size: 16px; /* Reduced font size */
+  line-height: 20px; /* Reduced line height */
+}
+.deviceSectionCardCont {
+  height: 68px;
+  overflow: hidden;
+}
+
+.deviceSectionCardCont p {
+  font-family: Poppins;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 23.63px;
+  letter-spacing: -0.02em;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin: 0;
+  padding-left: 17px;
+  padding-right: 10px;
+  padding-top: 10px;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+  word-wrap: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-height: calc(10px + (23.63px * 2));
+}
+
+.deviceSectionCardbutton {
+  height: 47px;
+  width: 100%;
+}
+
+.deviceSectionCardbutton button {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 0px 0px 20px 20px;
+  font-family: Shrikhand;
+  font-size: 18px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 31.51px;
+  letter-spacing: -0.02em;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: white;
+  margin-top: 10px;
+}
+
+.odddeviceSectionCards {
+  display: flex;
+  width: 1277px;
+  justify-content: space-between;
+  position: relative;
+  height: 422;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.oddDeviceSectionLine {
+  width: 57px;
+  height: 2px;
+  background-color: white;
+}
+
+.deviceLibraryCardsMainCompM .courseSearchBarMain {
+  margin-top: 0;
+}
+
+@media (max-width: 1300px) {
+
+}
+
+
+@media (min-width: 769px) and (max-width: 960px) {
+  .evendeviceSectionCards {
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  .oddDeviceSectionLine {
+    display: none;
+  }
+  .deviceSectionCardImg {
+    height: 130px;
+  }
+  .deviceSectionCardHeading p {
+    font-size: 16px;
+  }
+  .deviceSectionCardCont p {
+    font-size: 12px;
+
+    padding-left: 12px;
+  }
+  .deviceSectionCardbutton button {
+    font-size: 14px;
+  }
+  .deviceSectionAllCards {
+    width: 180px;
+    height: 302px;
+  }
+  .deviceSecCardMain {
+    width: 40% !important;
+    max-width: 200px;
+  }
+}
+
+
+@media (max-width: 397px) {
+  .evendeviceSectionCards {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    gap: 26px;
+  }
+}
+
+/* Completed device styling */
+.deviceSecCardMain.completed-device {
+  box-shadow: 8px 8px 4px 3px #009900b2 !important; /* Green box shadow */
+}
+
+.deviceSecCardMain.completed-device button {
+  background-color: #009900 !important; /* Green button */
+  color: white !important;
+}
+
+.deviceSecCardMain.in-progress button {
+  color: white !important;
+}
+
+/* Incomplete quizzes styling */
+.deviceSecCardMain.incomplete-quizzes {
+  box-shadow: 8px 8px 4px 3px var(--secondColor) !important; /* Shadow matching var(--secondColor) */
+}
+
+.deviceSecCardMain.incomplete-quizzes button {
+  background-color: var(
+    --secondColor
+  ) !important; /* Button matches var(--secondColor) */
+  color: white !important;
+}
+
+/* Existing styles remain unchanged, adding new styles for locked devices */
+.locked-device {
+  opacity: 0.6;
+  cursor: not-allowed;
+  position: relative;
+}
+
+.deviceSecCardMain.locked-device .lock-overlay.lock-overlay2,
+.deviceSecCardMain.locked-device .lock-overlay2 {
+  position: absolute;
+  inset: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  transform: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 6rem 1rem 1rem 1rem !important;
+  z-index: 20;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+
+/* Keep BlurUpImage under the lock dimmer so thumbs look as dull as the card */
+.deviceSecCardMain.locked-device .deviceSectionCardImg {
+  z-index: 0;
+}
+
+.deviceSecCardMain.locked-device .deviceSectionCardImg .blur-up-image {
+  z-index: 0;
+  filter: brightness(0.72) saturate(0.85);
+}
+
+.deviceSecCardMain.locked-device .deviceSectionCardImg .blur-up-image__img.is-loaded {
+  /* Don't fight the locked dim ? keep image muted like the rest of the card */
+  filter: none;
+}
+
+/* Lock icon 50% bigger on device cards (device-library) */
+.deviceSecCardMain.locked-device .lock-overlay2 svg,
+.deviceSecCardMain.locked-device .lock-overlay.lock-overlay2 svg {
+  width: 36px !important;
+  height: 36px !important;
+  position: relative;
+  z-index: 21;
+  flex-shrink: 0;
+}
+
+/* .lock-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} */
+
+.locked-device:hover {
+  transform: none !important; /* Prevent scaling on hover for locked devices */
+}
+
+/* Ensure existing animations don't interfere */
+.deviceSecCardMain {
+  transition: opacity 0.3s ease;
+}
+
+/* Adjust hover effects for locked devices */
+.locked-device .deviceSectionCard {
+  pointer-events: none; /* Disable interactions for locked devices */
+}
+
+/* Ensure button styling remains consistent but disabled for locked devices */
+.locked-device .deviceSectionCardbutton button {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Shimmer placeholders render immediately to prevent layout jump. */
+.device-shimmer-card {
+  pointer-events: none;
+}
+
+.deviceSectionCardImg.shimmer {
+  width: 100%;
+  height: 180px;
+  border-radius: 100px 20px 0 0;
+}
+
+.deviceLibraryCardsMainCompM .shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.1) 0%,
+    rgba(255, 255, 255, 0.2) 50%,
+    rgba(255, 255, 255, 0.1) 100%
+  );
+  background-size: 200% 100%;
+  animation: deviceShimmer 1.5s infinite;
+}
+
+@keyframes deviceShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.deviceLibraryCardsMainCompM .shimmer-text {
+  width: 80%;
+  height: 16px;
+  margin: 10px 0 0 17px;
+  border-radius: 4px;
+}
+
+.deviceLibraryCardsMainCompM .shimmer-text.short {
+  width: 60%;
+  height: 14px;
+}
+
+.deviceLibraryCardsMainCompM .shimmer-button {
+  width: 100%;
+  height: 47px;
+  border-radius: 0 0 20px 20px;
+  margin-top: 10px;
+}
+
+/* Mobile: two-column device grid (parity with courses) */
+@media (max-width: 768px) {
+  .deviceSectionCards,
+  .deviceLibraryCardsMainCompM {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+    overflow-x: clip;
+  }
+
+  .odddeviceSectionCards,
+  .evendeviceSectionCards {
+    display: flex !important;
+    width: 100% !important;
+    max-width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 16px 14px;
+    height: auto;
+    margin-bottom: 24px;
+    padding: 0 8px;
+    box-sizing: border-box;
+  }
+
+  .fewerCards {
+    gap: 16px 14px;
+  }
+
+  .oddDeviceSectionLine,
+  .evenDeviceCardsLine {
+    display: none !important;
+  }
+
+  .deviceSecCardMain,
+  .deviceSectionAllCards {
+    flex: 0 0 calc((100% - 14px) / 2) !important;
+    width: calc((100% - 14px) / 2) !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  .deviceSectionCardImg {
+    height: clamp(110px, 28vw, 150px);
+  }
+
+  .deviceSectionCardImg img,
+  .deviceSectionCardImg .blur-up-image__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .deviceSectionCardHeading p {
+    font-size: clamp(13px, 3.4vw, 16px);
+    line-height: 1.25;
+    padding: 0 6px;
+  }
+
+  .deviceSectionCardCont p {
+    font-size: 11px;
+    line-height: 1.35;
+    padding-left: 10px;
+    padding-right: 8px;
+  }
+
+  .deviceSectionCardbutton button {
+    font-size: 13px;
+    width: 100%;
+  }
+
+  .deviceLibraryCardsMainCompM .shimmer-text {
+    width: 78%;
+    margin-left: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .odddeviceSectionCards,
+  .evendeviceSectionCards {
+    gap: 14px 12px;
+    margin-bottom: 20px;
+    padding: 0 6px;
+  }
+
+  .fewerCards {
+    gap: 14px 12px;
+  }
+
+  .deviceSecCardMain,
+  .deviceSectionAllCards {
+    flex: 0 0 calc((100% - 12px) / 2) !important;
+    width: calc((100% - 12px) / 2) !important;
+    max-width: none !important;
+  }
+
+  .deviceSectionCardImg {
+    height: clamp(96px, 30vw, 128px);
+  }
+
+  .deviceSectionCardHeading p {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+
+  .deviceSectionCardCont p {
+    font-size: 10px;
+    padding-left: 8px;
+  }
+
+  .deviceSectionCardbutton button {
+    font-size: 12px;
+    padding: 8px 4px;
+  }
+
+  .deviceSecCardMain.locked-device .lock-overlay2 svg,
+  .deviceSecCardMain.locked-device .lock-overlay.lock-overlay2 svg {
+    width: 28px !important;
+    height: 28px !important;
+  }
+}
+
+/* Device certificate preview (image + download) ? mirrors My Certificates dialog */
+.deviceCertPreviewOverlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.815);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1200;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.deviceCertPreviewBox {
+  background: #001221;
+  border-radius: 10px;
+  box-shadow: 0px 0px 4px 4px #0090ff;
+  padding: 20px;
+  width: min(90vw, 800px);
+  max-height: min(90vh, 900px);
+  position: relative;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.deviceCertPreviewClose {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.deviceCertPreviewClose:hover {
+  background: #c0392b;
+}
+
+.deviceCertPreviewTitle {
+  font-size: 1.8rem;
+  color: var(--secondColor, #4460ff);
+  font-family: Poppins, sans-serif;
+  margin: 8px 28px 16px;
+  text-align: center;
+  word-break: break-word;
+}
+
+.deviceCertPreviewImageWrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background: #000;
+  overflow: hidden;
+}
+
+.deviceCertPreviewImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(58vh, 500px);
+  object-fit: contain;
+}
+
+.deviceCertPreviewActions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.deviceCertPreviewDownload {
+  background: #3498db;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: Poppins, sans-serif;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.deviceCertPreviewDownload:hover {
+  background: #2980b9;
+}
+
+@media (max-width: 768px) {
+  .deviceCertPreviewOverlay {
+    padding: 10px;
+    align-items: flex-end;
+  }
+
+  .deviceCertPreviewBox {
+    width: 100%;
+    max-height: 92vh;
+    padding: 16px 14px 18px;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .deviceCertPreviewTitle {
+    font-size: 1.25rem;
+    margin: 4px 32px 12px 8px;
+  }
+
+  .deviceCertPreviewImage {
+    max-height: min(52vh, 360px);
+  }
+
+  .deviceCertPreviewDownload {
+    width: 100%;
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .deviceCertPreviewOverlay {
+    padding: 0;
+  }
+
+  .deviceCertPreviewBox {
+    width: 100%;
+    max-height: 96vh;
+    padding: 14px 10px 16px;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .deviceCertPreviewClose {
+    top: 8px;
+    right: 8px;
+    width: 28px;
+    height: 28px;
+  }
+
+  .deviceCertPreviewTitle {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+
+  .deviceCertPreviewImage {
+    max-height: min(48vh, 280px);
+  }
+
+  .deviceCertPreviewActions {
+    margin-top: 14px;
+  }
+}

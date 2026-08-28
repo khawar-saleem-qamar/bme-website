@@ -1,0 +1,325 @@
+.deviceRight {
+    width: 700px;
+    display: flex;
+    height: 50rem;
+}
+
+.deviceCards {
+    width: 156.44px;
+    height: 246.6px;
+    border-radius: 40px 10px 10px 10px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+    border: 1.5px solid black;
+    cursor: pointer;
+    background-color: #001A2E;
+    position: relative;
+
+}
+
+.deviceCards:hover{
+    box-shadow: none;
+}
+
+.deviceCards:nth-child(3n + 2){
+    box-shadow: 4px 4px 4px 1px #027FBDB2;
+}
+.deviceCards:nth-child(3n + 2) button{
+    background-color: #027FBD;
+}
+.deviceCards:nth-child(3n + 1){
+    box-shadow: 4px 4px 4px 1px #2C2371B2;
+}
+.deviceCards:nth-child(3n + 1) button{
+    background-color: #2C2371;
+}
+.deviceCards:nth-child(3n + 3){
+    box-shadow: 4px 4px 4px 1px #660066B2;
+}
+.deviceCards:nth-child(3n + 3) button{
+    background-color: #660066;
+}
+
+.deviceCards:nth-child(even) {
+    margin-top: 2rem;
+}
+.deviceCards {
+    margin-top: 10px;
+}
+
+.deviceCardCont {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    height: 100%;
+}
+
+.deviceCardImg {
+    width: 100%;
+    height: 135px;
+    border-radius: 40px 10px 10px 10px;
+    /* background-color: red; */
+}
+
+.deviceCardImg img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    border-radius: 40px 10px 0px 0px;
+
+}
+
+.deviceCardHeading {
+    padding: 5px;
+    /* margin: 10px; */
+    /* background-color: yellow; */
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.deviceCardHeading p {
+    font-family: Shrikhand;
+    font-size: 13px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 15px;
+    letter-spacing: -0.02em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+    /* word-wrap: break-word;
+    word-break: break-all; */
+    /* background-color: red; */
+}
+
+.deviceCardDesc {
+    padding: 3px 5px;
+}
+
+.deviceCardDesc p {
+    font-family: Poppins;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 10.5px;
+    letter-spacing: -0.02em;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    margin: 0;
+}
+
+.deviceButton button {
+    width: 100%;
+    height: 30px;
+    border-radius: 0px 0px 8px 5px;
+    font-family: Shrikhand;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 13.13px;
+    letter-spacing: -0.02em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: white;
+    background-color: rgba(106, 255, 0, 0.7);
+    border-top: 2px solid black !important;
+    border: none;
+}
+
+.deviceButton {
+    height: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    margin-bottom: 1px;
+}
+
+/* ..................Media Query */
+
+@media (max-width:1450px) {
+    .deviceRight {
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+}
+@media (max-width:1380px) {
+    .deviceRight{
+        padding: 20px;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width:1300px) {
+    .deviceRight{
+        width: 55%;
+    }
+}
+@media (max-width:890px) {
+    .deviceRight{
+        width: 100%;
+        margin-top: 0;
+        height: 510px;
+        overflow: hidden;
+    }
+}
+@media (max-width:430px) {
+    .deviceCards{
+        /* width: 45%; */
+        margin: 0;
+        margin-bottom: 1rem;
+    }
+    .deviceCards:nth-child(even) {
+        margin-top: 0px;
+    }
+    .deviceRight{
+        /* height: 33rem; */
+        height: 450px;
+    }
+   
+}
+
+
+
+
+
+
+
+.device-right-lock-overlay {
+    /* opacity: 0.6; */
+    cursor: not-allowed;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 100;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.5);
+    width: 100%;
+    border-radius: 5px;
+    border-top-left-radius: 40px;
+    transition: all 0.3s ease;
+}
+
+.customDialogOverlayHome {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.customDialogHome {
+    background: rgba(0, 26, 46, 1);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    position: relative;
+}
+
+.congratsCrossIcon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.congratsDilogHeading h2 {
+    font-family: var(--shrikhand);
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 10px 0;
+}
+
+.congratsDilogText p {
+    font-family: var(--popins);
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+    margin: 5px 0;
+}
+
+.dilogBoxCongratsButtons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.quizGalleryMcqsNextButton {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: rgba(157, 0, 255, 1);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: var(--shrikhand);
+    font-size: 14px;
+    font-style: italic;
+}
+
+.quizGalleryMcqsNextButton:hover {
+    background-color: rgba(120, 0, 200, 1);
+}
+
+.quizGalleryMcqsQuitButton {
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    background-color: transparent;
+    color: rgba(224, 174, 255, 1);
+    border: 1px solid rgba(157, 0, 255, 1);
+    cursor: pointer;
+    font-family: var(--shrikhand);
+    font-size: 14px;
+    font-style: italic;
+}
+
+.quizGalleryMcqsQuitButton:hover {
+    background-color: rgba(157, 0, 255, 0.1);
+}
+
+@media (max-width: 590px) {
+    .customDialogHome {
+        padding: 15px;
+        max-width: 300px;
+    }
+
+    .congratsDilogHeading h2 {
+        font-size: 20px;
+    }
+
+    .congratsDilogText p {
+        font-size: 12px;
+    }
+
+    .quizGalleryMcqsNextButton, .quizGalleryMcqsQuitButton {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+}

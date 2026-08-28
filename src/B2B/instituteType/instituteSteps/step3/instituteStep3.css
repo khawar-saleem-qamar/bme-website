@@ -1,0 +1,622 @@
+.institute-step-3 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: calc(40px * var(--scale, 1));
+}
+
+.inststep3Parent {
+  width: 100%;
+  height: fit-content;
+  padding: calc(40px * var(--scale, 1)) calc(20px * var(--scale, 1));
+}
+
+.inst3heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inst3heading h2 {
+  font-size: calc(48px * var(--scale, 1));
+  line-height: calc(48px * var(--scale, 1));
+  font-weight: 500;
+  color: white;
+  font-family: Shrikhand;
+}
+.inst3heading h2 span {
+  color: var(--secondColor);
+}
+
+.inststep1Block {
+  display: flex;
+  justify-content: start !important;
+  align-items: center;
+  gap: 17.87%;
+  margin-top: calc(24.696px * var(--scale, 1));
+  margin-bottom: calc(5.696px * var(--scale, 1));
+}
+.position_Realative_Set {
+  position: relative;
+}
+.position_Absolute_set {
+  position: absolute;
+  width: 100%;
+  top:0;
+  display: flex;
+  justify-content: center;
+}
+.instblock1 h1 {
+  font-size: calc(48px * var(--scale, 1));
+  line-height: calc(48px * var(--scale, 1));
+  font-weight: 500;
+  color: var(--secondColor);
+  font-family: Shrikhand;
+  margin: 0;
+}
+.instblock1 p {
+  font-size: calc(33px * var(--scale, 1));
+  line-height: calc(35px * var(--scale, 1));
+  font-weight: 400;
+  font-weight: 600;
+  color: white;
+  font-family: Poppins;
+  font-style: italic;
+  margin: 0;
+}
+.organizationMain {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.instblock1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.inststap2Block {
+  display: flex;
+  align-items: left;
+  width: 96%;
+  justify-content: center;
+  margin-top: calc(12.348px * var(--scale, 1));
+}
+.inststap2Block input {
+  margin-right: calc(61.74px * var(--scale, 1));
+  width: 88.5%;
+}
+.inststap2Block input select {
+  margin-right: calc(61.74px * var(--scale, 1));
+  width: 65% !important;
+  background-color: red;
+}
+
+.inststap3Block {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: calc(12.348px * var(--scale, 1));
+  gap: calc(60px * var(--scale, 1));
+}
+.inststap4Block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: calc(12.348px * var(--scale, 1));
+}
+
+.inststap5Block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: calc(24.696px * var(--scale, 1));
+  gap: calc(6.174px * var(--scale, 1));
+}
+.inststap5Block p,
+.inststap5Block h1 {
+  margin: 0;
+  padding: 0;
+}
+.inststap5Block h1 {
+  color: var(--secondColor);
+  font-family: Shrikhand;
+  font-weight: 500;
+  font-size: calc(43.218px * var(--scale, 1));
+}
+.inststap5Block p {
+  color: white;
+  font-family: Poppins;
+  font-style: italic;
+  font-weight: 600;
+  font-size: calc(33px * var(--scale, 1));
+  line-height: calc(35px * var(--scale, 1));
+}
+.inststap5Block p:nth-child(3),
+.instblock1 p:nth-child(3) {
+  font-size: calc(20px * var(--scale, 1));
+  line-height: calc(20px * var(--scale, 1));
+}
+.inststap2Block6 {
+  width: 90%;
+}
+.b2bPassword {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.institute_step3_save_wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: calc(24px * var(--scale, 1));
+}
+
+.institute_step3_save_btn {
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid #ff7505;
+  border-radius: calc(26px * var(--scale, 1));
+  color: white;
+  font-family: Shrikhand, sans-serif;
+  font-size: calc(27px * var(--scale, 1));
+  padding: calc(10px * var(--scale, 1)) calc(24px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.institute_step3_save_btn:hover:not(:disabled) {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 117, 5, 0.3);
+}
+
+.institute_step3_save_btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* New fields: one row for seat count / seat type / organization logo; one row for contract duration / license start / license end */
+.inststep3_row_three {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(20px * var(--scale, 1));
+  flex-wrap: wrap;
+}
+
+.inststep3_row_three > * {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.inststep3_row_three .custom-input-wrapper {
+  max-width: 100%;
+}
+
+.inststep3_logo_block {
+  width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: calc(12.348px * var(--scale, 1));
+  display: flex;
+  flex-direction: column;
+  gap: calc(9.8784px * var(--scale, 1));
+}
+
+.inststep3_logo_block.inststep3_logo_inline {
+  width: auto;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 0;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.inststep3_logo_block .custom-input-label {
+  font-size: calc(25px * var(--scale, 1));
+  line-height: calc(35px * var(--scale, 1));
+  font-weight: 600;
+  color: white;
+  font-family: Poppins;
+  font-style: italic;
+}
+
+.inststep3_logo_row {
+  display: flex;
+  align-items: center;
+  gap: calc(20px * var(--scale, 1));
+  flex-wrap: wrap;
+}
+
+.inststep3_file_input {
+  padding: calc(10px * var(--scale, 1)) calc(19.7568px * var(--scale, 1));
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505);
+  border-radius: calc(24.696px * var(--scale, 1));
+  color: #e0f0ff;
+  font-size: calc(19.7568px * var(--scale, 1));
+  font-family: Poppins;
+  cursor: pointer;
+}
+
+.inststep3_file_input:focus {
+  outline: none;
+  box-shadow: 0 0 0 calc(3.7044px * var(--scale, 1)) rgba(255, 117, 5, 0.25);
+}
+
+.inststep3_logo_preview_wrap {
+  display: flex;
+  align-items: center;
+  gap: calc(12px * var(--scale, 1));
+}
+
+.inststep3_logo_preview {
+  width: calc(80px * var(--scale, 1));
+  height: calc(80px * var(--scale, 1));
+  object-fit: contain;
+  border: calc(3px * var(--scale, 1)) solid var(--secondColor, #ff7505);
+  border-radius: calc(12px * var(--scale, 1));
+  background-color: #05233c;
+}
+
+.inststep3_logo_clear {
+  padding: calc(6px * var(--scale, 1)) calc(12px * var(--scale, 1));
+  font-size: calc(16px * var(--scale, 1));
+  font-family: Poppins;
+  color: white;
+  background-color: #05233c;
+  border: calc(2px * var(--scale, 1)) solid var(--secondColor, #ff7505);
+  border-radius: calc(12px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.inststep3_logo_clear:hover {
+  background-color: rgba(255, 117, 5, 0.2);
+}
+
+/* License / contract date inputs: no calendar icon, whole field opens calendar */
+.institute-step-3 input[type="date"] {
+  cursor: pointer;
+  position: relative;
+}
+
+.institute-step-3 input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+  margin: 0;
+  padding: 0;
+}
+
+/* Email OTP modal – matches page schema */
+.inst_otp_modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.inst_otp_content {
+  background-color: #05233c;
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505);
+  border-radius: calc(24px * var(--scale, 1));
+  padding: calc(32px * var(--scale, 1));
+  max-width: 90%;
+  width: calc(420px * var(--scale, 1));
+}
+
+.inst_otp_title {
+  font-size: calc(28px * var(--scale, 1));
+  line-height: calc(36px * var(--scale, 1));
+  font-weight: 600;
+  color: white;
+  font-family: Shrikhand, sans-serif;
+  margin: 0 0 calc(12px * var(--scale, 1));
+}
+
+.inst_otp_subtitle {
+  font-size: calc(18px * var(--scale, 1));
+  color: #e0f0ff;
+  font-family: Poppins;
+  margin: 0 0 calc(20px * var(--scale, 1));
+}
+
+.inst_otp_input {
+  width: 100%;
+  padding: calc(14px * var(--scale, 1)) calc(20px * var(--scale, 1));
+  font-size: calc(20px * var(--scale, 1));
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505);
+  border-radius: calc(16px * var(--scale, 1));
+  background-color: #0a2f50;
+  color: #e0f0ff;
+  margin-bottom: calc(24px * var(--scale, 1));
+  box-sizing: border-box;
+}
+
+.inst_otp_input:focus {
+  outline: none;
+  box-shadow: 0 0 0 calc(3px * var(--scale, 1)) rgba(255, 117, 5, 0.35);
+}
+
+.inst_otp_buttons {
+  display: flex;
+  gap: calc(16px * var(--scale, 1));
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.inst_otp_cancel_btn {
+  background-color: transparent;
+  border: calc(3px * var(--scale, 1)) solid #e0f0ff;
+  border-radius: calc(26px * var(--scale, 1));
+  color: #e0f0ff;
+  font-family: Poppins;
+  font-size: calc(20px * var(--scale, 1));
+  padding: calc(10px * var(--scale, 1)) calc(24px * var(--scale, 1));
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.inst_otp_cancel_btn:hover {
+  background-color: rgba(224, 240, 255, 0.1);
+}
+
+/* Phone input with country code – match step 3 schema */
+.inst_phone_input_wrapper {
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  gap: calc(9.8784px * var(--scale, 1));
+}
+
+.inst_phone_input_container {
+  width: 100% !important;
+  height: auto !important;
+}
+
+.inst_phone_input_container .inst_phone_input_el {
+  width: 100% !important;
+  height: calc(48px * var(--scale, 1)) !important;
+  padding: calc(12px * var(--scale, 1)) calc(14px * var(--scale, 1)) calc(12px * var(--scale, 1)) calc(52px * var(--scale, 1)) !important;
+  background-color: #05233c !important;
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505) !important;
+  border-radius: calc(24.696px * var(--scale, 1)) !important;
+  color: #e0f0ff !important;
+  font-size: calc(19.7568px * var(--scale, 1)) !important;
+  font-family: Poppins !important;
+}
+
+.inst_phone_input_container .inst_phone_input_el:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 calc(3.7px * var(--scale, 1)) rgba(255, 117, 5, 0.25) !important;
+}
+
+.inst_phone_input_container .inst_phone_input_btn {
+  background-color: #05233c !important;
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505) !important;
+  border-right: none !important;
+  border-radius: calc(24.696px * var(--scale, 1)) 0 0 calc(24.696px * var(--scale, 1)) !important;
+  height: calc(48px * var(--scale, 1)) !important;
+}
+
+.inst_phone_input_container .inst_phone_input_btn .selected-flag:hover,
+.inst_phone_input_container .inst_phone_input_btn .selected-flag:focus {
+  background-color: #0a2f50 !important;
+}
+
+.inst_phone_input_container .selected-flag {
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.inst_phone_input_container .selected-flag .flag {
+  background-color: transparent !important;
+}
+
+.inst_phone_input_container .flag-dropdown {
+  background-color: #05233c !important;
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505) !important;
+}
+
+.inst_phone_input_container .country-list {
+  background-color: #05233c !important;
+  border: calc(5px * var(--scale, 1)) solid var(--secondColor, #ff7505) !important;
+}
+
+.inst_phone_input_container .country-list .country:hover {
+  background-color: #0a2f50 !important;
+}
+
+.inst_phone_input_container .country-list .country.highlight {
+  background-color: rgba(255, 117, 5, 0.2) !important;
+}
+
+@media screen and (max-width: 800px) {
+  .institute-step-3 {
+    align-items: flex-start;
+    margin-top: 0;
+    padding: 18px 10px 24px;
+    box-sizing: border-box;
+    margin-top: 70px;
+  }
+
+  .inststep3Parent {
+    padding: 12px 0;
+  }
+
+  .inst3heading h2 {
+    font-size: 30px;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  .inststep1Block,
+  .inststap2Block,
+  .inststap3Block,
+  .inststap2Block6,
+  .inststep3_row_three {
+    width: 100%;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 12px;
+  }
+
+  .position_Absolute_set {
+    position: static;
+  }
+
+  .instblock1 h1 {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .instblock1 p,
+  .inststap5Block p {
+    font-size: 20px;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .inststap5Block p:nth-child(3),
+  .instblock1 p:nth-child(3) {
+    font-size: 15px;
+  }
+
+  .inst_phone_input_wrapper {
+    width: 100%;
+  }
+
+  .inst_phone_input_wrapper .custom-input-label {
+    text-align: left;
+    font-size: 17px;
+    line-height: 1.3;
+  }
+
+  .inst_phone_input_container .inst_phone_input_el {
+    height: 44px !important;
+    font-size: 15px !important;
+    padding: 10px 12px 10px 46px !important;
+    border-width: 3px !important;
+    border-radius: 14px !important;
+  }
+
+  .inst_phone_input_container .inst_phone_input_btn {
+    height: 44px !important;
+    border-width: 3px !important;
+    border-radius: 14px 0 0 14px !important;
+  }
+
+  .inst_phone_input_container .flag-dropdown,
+  .inst_phone_input_container .country-list {
+    border-width: 2px !important;
+  }
+
+  .inststep3_logo_block.inststep3_logo_inline {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .inststep3_logo_row {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .inststep3_file_input {
+    width: 100%;
+    max-width: 100%;
+    font-size: 15px;
+    border-width: 3px;
+    border-radius: 14px;
+    padding: 10px 12px;
+    box-sizing: border-box;
+  }
+
+  .inststep3_logo_preview_wrap {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+  }
+
+  .inststep3_logo_preview {
+    width: 62px;
+    height: 62px;
+    border-width: 2px;
+  }
+
+  .inststep3_logo_clear {
+    font-size: 14px;
+    border-width: 2px;
+    padding: 6px 10px;
+  }
+
+  .inst_otp_content {
+    width: min(92vw, 420px);
+    padding: 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .institute-step-3 {
+    padding: 12px 8px 20px;
+  }
+
+  .inst3heading h2 {
+    font-size: 24px;
+  }
+
+  .instblock1 h1 {
+    font-size: 28px;
+  }
+
+  .instblock1 p,
+  .inststap5Block p {
+    font-size: 16px;
+  }
+
+  .institute_step3_save_btn {
+    font-size: 20px;
+    padding: 8px 14px;
+  }
+
+  .inst_phone_input_wrapper .custom-input-label {
+    font-size: 15px;
+  }
+
+  .inst_phone_input_container .inst_phone_input_el {
+    height: 40px !important;
+    font-size: 14px !important;
+    border-width: 2px !important;
+    border-radius: 12px !important;
+    padding: 8px 10px 8px 42px !important;
+  }
+
+  .inst_phone_input_container .inst_phone_input_btn {
+    height: 40px !important;
+    border-width: 2px !important;
+    border-radius: 12px 0 0 12px !important;
+  }
+
+  .inststep3_file_input {
+    font-size: 14px;
+    border-width: 2px;
+    border-radius: 12px;
+    padding: 8px 10px;
+  }
+
+  .inststep3_logo_preview {
+    width: 56px;
+    height: 56px;
+  }
+}

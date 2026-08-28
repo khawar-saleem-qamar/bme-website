@@ -1,0 +1,33 @@
+.connectHomeMain {
+  width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 56px;
+}
+.connectHome {
+  width: 100%;
+  max-width: 1350px;
+  display: flex;
+  justify-content: space-between;
+  margin: 3rem;
+}
+
+@media (max-width: 1200px) {
+  .connectHomeMain {
+    margin-top: 16px;
+  }
+  .connectHome {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 30px;
+  }
+}
+@media (max-width: 1000px) {
+  .connectHome {
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+}

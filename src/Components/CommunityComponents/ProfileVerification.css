@@ -1,0 +1,159 @@
+.profile-verficiation-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+  background-color: #00213a;
+}
+
+.profile-verification-image {
+  display: flex;
+  position: relative;
+}
+
+.person {
+  position: relative;
+  border-radius: 100%;
+  height: 70px;
+  width: 70px;
+}
+
+.shield {
+  position: absolute;
+  right: -14px;
+  bottom: 21px;
+}
+
+.profile-verification-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-verification-info h3 {
+  font-size: 23px;
+  font-family: lato;
+  margin: 0;
+  font-weight: 700;
+  color: white;
+}
+
+.profile-verification-info span {
+  font-size: 14px;
+  color: #aca4a4;
+}
+
+.profile-verification-info button {
+  padding: 14px;
+  font-family: inter;
+  margin-bottom: 13px;
+  width: 150px;
+  font-size: 16px;
+  font-weight: 400;
+  color: white;
+  border-radius: 20px;
+  border: none;
+  background-color: #0090ff;
+}
+
+.profile-verification-text p {
+  font-family: inter;
+  color: white;
+  font-size: 16px;
+  margin: 0;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+@media (max-width: 1400px) {
+  .profile-verification-info h3 {
+    font-size: 20px;
+  }
+  .profile-verification-info span {
+    font-size: 13px;
+  }
+  .profile-verification-text p {
+    font-size: 15px;
+  }
+  .profile-verification-info button {
+    width: 222px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 992px) {
+  .profile-verification-info h3 {
+    font-size: 16px;
+  }
+  .profile-verification-info span {
+    font-size: 12px;
+  }
+  .profile-verification-text p {
+    font-size: 14px;
+  }
+  .profile-verification-info button {
+    width: 120px;
+    font-size: 13px;
+  }
+  .person {
+    width: 50px;
+    height: 50px;
+  }
+  .shield {
+    position: absolute;
+    right: 11px;
+    bottom: 30px;
+    width: 19px;
+  }
+  .profile-verficiation-section {
+    gap: 20px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .profile-verification-info {
+    gap: 10px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .profile-verficiation-section {
+    gap: 20px;
+    padding: 16px;
+  }
+}
+@media (max-width: 550px) {
+  .profile-verficiation-section {
+    gap: 12px;
+    padding: 14px;
+  }
+  .profile-verification-info h3 {
+    font-size: 15px;
+  }
+  .profile-verification-info span {
+    font-size: 11px;
+  }
+  .profile-verification-text p {
+    font-size: 12px;
+  }
+  .profile-verification-info button {
+    padding: 10px;
+    width: 100px;
+    font-size: 12px;
+  }
+  .person {
+    width: 40px;
+    height: 40px;
+  }
+  .shield {
+    position: absolute;
+    right: 0px;
+    bottom: 34px;
+    width: 15px;
+  }
+}
+.min_bage_agsjdsa {
+  right: -13px !important;
+  top: 16px !important;
+}

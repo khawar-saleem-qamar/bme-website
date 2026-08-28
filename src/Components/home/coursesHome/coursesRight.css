@@ -1,0 +1,283 @@
+.courseRight {
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 40rem;
+}
+
+.courseRightHeading {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 7px;
+}
+
+.courseRightHeading p {
+    font-family: Shrikhand;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 30px;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--heading);
+    width: 95%;
+    margin: 0;
+
+}
+
+.courseRightHeading p span {
+    font-family: Shrikhand;
+    font-size: 35px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: 45.95px;
+    letter-spacing: 0.08em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: var(--secondColor);
+}
+
+.courseRightDec p {
+    font-family: var(--popins);
+    font-weight: 500;
+    font-size: 24px;
+    color: white;
+    margin: 0;
+    line-height: 32px;
+    margin-bottom: 20px;
+}
+
+.courseRightPoints ul li {
+    font-family: var(--popins);
+    font-weight: 500;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.courseRightPoints ul li::marker {
+    color: var(--secondColor);
+    font-size: 30px;
+}
+
+
+@media (max-width:1350px) {
+    .courseRight {
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+
+    .courseRightHeading p {
+        width: 100%;
+    }
+}
+@media (max-width:1300px) {
+    .courseRightHeading p {
+        font-size: 25px;
+    }
+}
+@media (max-width:1360px) {
+    .courseRight {
+        width: 43%;
+    }
+
+    .courseRightHeading p {
+        width: 100%;
+    }
+}
+
+@media (max-width:1170px) {
+    .courseRightHeading p {
+        font-size: 30px;
+    }
+
+    .courseRightDec p {
+        font-size: 20px;
+        margin-bottom: 16px;
+    }
+
+    .courseRightPoints ul li {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+
+    .courseRightPoints ul li::marker {
+        font-size: 24px;
+    }
+}
+@media (max-width:1110px) {
+    .courseRightHeading p{
+        font-size: 20px;
+        line-height: 15px;
+    }
+    .courseRightHeading p span{
+        font-size: 24px;
+    }
+    .courseRightDec p{
+        font-size: 18px;
+        line-height: 28px;
+    }
+    .courseRightPoints ul li {
+        font-size: 18px;
+        margin-bottom: 8px;
+    }
+}
+
+@media (max-width:1020px) {
+    .courseRightHeading p {
+        /* font-size: 27px; */
+    }
+
+    .courseRightDec p {
+        /* font-size: 17px; */
+        margin-bottom: 12px;
+    }
+
+    .courseRightPoints ul li {
+        font-size: 17px;
+        margin-bottom: 14px;
+    }
+
+    .courseRightPoints ul li::marker {
+        font-size: 20px;
+    }
+}
+
+@media (max-width:945px) {
+    .courseRightHeading p {
+        font-size: 18px;
+        line-height: 10px;
+    }
+
+    .courseRightDec p {
+        font-size: 14px;
+        margin-bottom: 0px;
+    }
+
+    .courseRightPoints ul li {
+        font-size: 14px;
+        margin-bottom: 7px;
+    }
+
+    .courseRightPoints ul li::marker {
+        font-size: 16px;
+    }
+}
+
+@media (max-width:890px) {
+    .courseRight {
+        width: 100%;
+        height: fit-content;
+        /* margin-top: 100px; */
+        margin-top: 50px;
+    }
+
+    .courseRightHeading p {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .courseRightDec p {
+        font-size: 20px;
+        margin-bottom: 7px;
+        text-align: center;
+    }
+
+    .courseRightPoints ul li {
+        font-size: 20px;
+        margin-bottom: 7px;
+    }
+
+    .courseRightPoints ul li::marker {
+        font-size: 22px;
+    }
+}
+
+@media (max-width:470px) {
+    .courseRightHeading p {
+        font-size: 25px;
+        text-align: center;
+    }
+
+    .courseRightDec p {
+        font-size: 14px;
+        margin-bottom: 4px;
+        text-align: center;
+    }
+
+    .courseRightPoints ul li {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+
+    .courseRightPoints ul li::marker {
+        font-size: 22px;
+    }
+}
+
+@media (max-width:380px) {
+    .courseRightHeading p {
+        font-size: 20px;
+        text-align: center;
+        line-height: 25px;
+    }
+
+    .courseRightHeading p span {
+        font-size: 20px;
+        text-align: center;
+        line-height: 10px;
+    }
+
+    .courseRightDec p {
+        font-size: 10px;
+        margin-bottom: 0px;
+        text-align: center;
+        line-height: 20px;
+    }
+
+    .courseRightDec p span {
+        font-size: 10px;
+        margin-bottom: 0px;
+        text-align: center;
+        line-height: 20px;
+
+    }
+
+    .courseRightPoints ul li {
+        font-size: 10px;
+        margin-bottom: 0px;
+    }
+
+    .courseRightPoints ul li::marker {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 680px) {
+    .courseRightHeading p{
+        font-size: 23px;
+    }
+    .courseRightDec p{
+        font-size: 17px;
+    }
+    .courseRightPoints ul li {
+        font-size: 17px;
+    }
+}
+@media (max-width: 480px) {
+    .courseRightHeading p{
+        font-size: 17px;
+    }
+    .courseRightDec p{
+        font-size: 15px;
+        line-height: 24px;
+    }
+    .courseRightPoints ul li {
+        font-size: 15px;
+    }
+}

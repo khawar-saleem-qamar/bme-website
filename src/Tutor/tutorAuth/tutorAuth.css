@@ -1,0 +1,194 @@
+.tutorAuthMain{
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    box-sizing: border-box;
+}
+.tutorAuth{
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    padding: 32px 20px 24px;
+    box-sizing: border-box;
+}
+.tutorAuth h1, .tutorAuth p, .tutorAuth h2{
+    margin: 0;
+}
+.tutorAuth h1{
+    font-size: 35px;
+    font-family: Shrikhand;
+    font-weight: 300;
+    padding: 0;
+    margin-top: 0;
+    text-align: center;
+}
+.tutorAuth h1 span{
+    color: var(--secondColor);
+}
+.tutorMainTitle{
+    font-size: 18px;
+    font-family: Poppins;
+    font-weight: 500;
+    text-align: center;
+}
+
+.tutorAuthBoxes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+    margin-top: 24px;
+    gap: 0px;
+}
+
+.tutorAuthBoxMain{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 500px;
+}
+
+.tutorAuthOr{
+    margin: 0;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Shrikhand !important;
+    font-size: 35px !important;
+    color: white;
+    line-height: 1;
+}
+.tutorBox{
+    width: 80%;
+    height: 300px;
+    background-color:#05233c ;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 2px solid var(--secondColor);
+}
+.tutorBox h2{
+    line-height: 35px;
+    font-family: Shrikhand;
+    font-size: 25px;
+    font-weight: 300;
+}
+.tutorBox p{
+    font-family: Poppins;
+    font-size: 18px;
+    font-weight: 500;
+}
+.tutorAuthBoxMain button{
+    margin-top: 12px;
+    background-color: #05233c;
+    font-family: Shrikhand;
+    color: white;
+    font-size: 18px;
+    border: 2px solid #016efd;
+    border-radius: 30px;
+    padding: 8px 16px;
+    width: fit-content;
+}
+
+.tutorAuthFooter{
+    width: 100%;
+    margin-top: auto;
+}
+
+@media (max-width: 1024px) {
+    .tutorAuth{
+        padding: 28px 16px 20px;
+    }
+
+    .tutorAuth h1{
+        font-size: 30px;
+    }
+
+    .tutorAuth p{
+        font-size: 16px;
+    }
+
+    .tutorBox h2{
+        font-size: 22px;
+        line-height: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tutorAuthMain{
+        min-height: auto;
+    }
+
+    .tutorAuth{
+        flex: unset;
+        padding: 24px 14px 16px;
+    }
+
+    .tutorAuthBoxes{
+        flex-direction: column;
+        align-items: center;
+        flex: unset;
+        gap: 16px;
+    }
+
+    .tutorAuthOr{
+        font-size: 24px;
+        padding: 2px 0;
+    }
+
+    .tutorAuthBoxMain{
+        max-width: 560px;
+    }
+
+    .tutorBox{
+        height: 260px;
+    }
+    .tutorAuthOr{
+        font-size: 18px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .tutorAuth h1{
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .tutorAuth p{
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .tutorBox{
+        height: 240px;
+        padding: 16px;
+    }
+
+    .tutorBox h2{
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .tutorAuthBoxMain button{
+        width: 100%;
+        max-width: 260px;
+        font-size: 16px;
+    }
+}

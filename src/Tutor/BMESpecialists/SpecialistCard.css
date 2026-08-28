@@ -1,0 +1,498 @@
+/* Reusable Specialist Card styles. Keep visual design in sync with the
+   original BMESpecialist page. Import this file wherever <SpecialistCard />
+   is used. */
+
+.specilistcardMain {
+    display: flex;
+    flex-direction: column;
+    width: 49%;
+}
+
+.specialistCard {
+    width: 100%;
+    position: relative;
+    background-color: #041d32;
+    padding: 10px 10px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+.specialCardTop {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+}
+
+.specialistFilter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+}
+
+.specialistFilter p {
+    font-family: Shrikhand;
+    color: white;
+    font-size: 12px;
+    border: 2px solid white;
+    padding: 1px 10px;
+    border-radius: 20px;
+    margin: 0;
+}
+
+.specialistFilter img {
+    width: 40px;
+    margin-top: 5px;
+}
+
+.specialImage {
+    width: 100%;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.specialImage img {
+    width: 160px;
+    height: 120px;
+    border-radius: 40px;
+    object-fit: cover;
+}
+
+.specialistRatings {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+}
+
+.specialistRatings img {
+    width: 13px;
+    height: 13px;
+}
+
+.specialistRatings p {
+    color: white;
+    font-family: Shrikhand;
+    font-size: 12px;
+    font-weight: 300;
+    margin: 0;
+    line-height: 10px;
+}
+
+.specialStarts {
+    display: flex;
+    gap: 3px;
+}
+
+.specialistName {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.specialistName h2 {
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    border: 2px solid #016efd;
+    border-radius: 20px;
+    padding: 1px 15px;
+    text-align: center;
+    margin: 0;
+}
+
+.specialistDisc {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.specialistDisc p {
+    color: white;
+    font-family: Poppins;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    max-width: 90%;
+    margin: 0;
+}
+
+.speciltsHead {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.speciltsHead h2 {
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 1px 15px;
+    text-align: center;
+    margin: 0;
+}
+
+.courseCard {
+    width: 100%;
+    border: 2px solid #016efd !important;
+    box-sizing: border-box;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.courseImage {
+    width: 90%;
+    border: 2px solid #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 15px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+
+.courseImage h3 {
+    font-size: 11px;
+    text-align: center;
+    font-weight: 300;
+    color: white;
+    margin: 0;
+}
+
+.courseImage img {
+    width: 70px;
+    height: 60px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.specialistCourses {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.specialistCourses .courseCard {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 220px;
+}
+
+.courseDetails {
+    margin-top: 10px;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+.courseDetails3{
+    margin-bottom: -7px;
+}
+.courseDetails3 p{
+    font-size: 13px !important;
+}
+
+.nextCohortHeading h2{
+    font-size: 16px;
+    font-family: Shrikhand;
+    color: #4ca626;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.courseDetails p {
+    font-family: Shrikhand;
+    color: white;
+    text-align: center;
+    font-weight: 300;
+    font-size: 15px;
+    margin: 0;
+}
+.CardsCourseDetailsCohortPop{
+    font-family: Poppins !important;
+    font-weight: 600 !important;
+    font-style: italic;
+}
+.CardsCourseDetailsCohortPop1{
+    font-size: 12.5px !important;
+}
+.CardsCourseDetailsCohortPop2{
+    font-size: 10.5px !important;
+}
+.CardsCourseDetailsCohortPop3{
+    font-size: 10px !important;
+    margin: 0 !important;
+    line-height: 1px;
+}
+
+.courseDetails p span {
+    color: var(--secondColor);
+}
+
+.cohortBox {
+    border: 2px solid #016efd;
+    padding: 5px;
+    box-sizing: border-box;
+    margin: 10px 0;
+}
+
+.spotsNumb {
+    color: var(--secondColor) !important;
+    font-size: 25px !important;
+}
+
+.enrollbutton {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.enrollButton {
+    display: flex;
+    justify-content: center;
+    background-color: transparent !important;
+    border: 3px solid var(--secondColor);
+    color: white;
+    font-family: Shrikhand;
+    font-size: 13px;
+    width: fit-content;
+    padding: 3px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.specialistGetButton {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.specialistGetButton button {
+    background-color: #041d32 !important;
+    border: 2px solid #134064;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 20px;
+    width: fit-content;
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.specialistViewText {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.specialistViewText p {
+    color: white;
+    font-family: Poppins;
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    font-style: italic;
+    margin: 0;
+    cursor: pointer;
+}
+
+.specialistCardNotify{
+    background-color: #000000;
+    padding: 8px ;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 15px;
+    height: fit-content;
+    padding-bottom: 20px;
+    
+}
+.specialistCardNotify p{
+    color: white;
+    font-family: Poppins;
+    font-size: 9.5px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 20px;
+    margin: 0;
+    font-style: italic;
+}
+.specialistCardNotify h2{
+    color: white;
+    text-align: center;
+    font-size: 15px;
+    font-family: Shrikhand;
+    font-weight: 300;
+}
+.specialistCardNotify h2 span{
+    color: var(--secondColor);
+}
+.specialNotifymeButton{
+transform: translateY(-18px);
+height: fit-content;
+padding-bottom: 0;
+margin-bottom: -9px;
+}
+.specialNotifymeButton button{
+    background-color: #05233c;
+    border: 3px solid var(--secondColor);
+    color: white;
+    font-family: Shrikhand;
+    font-weight: 300;
+    padding: 3px 15px;
+    
+}
+
+
+.upcomingCohortTime{
+    width: fit-content;
+    height: fit-content;
+    border: 2px solid #000000;
+    padding:5px 20px;
+    text-align: center;
+    color: white;
+    font-family: Shrikhand;
+    font-size: 12px;
+}
+
+.upcomingCohortEnrollment{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.upcomingCohortEnrollment p, .upcomingCohortEnrollment h2{
+    font-family: Shrikhand;
+    font-weight: 300;
+    font-style: normal;
+}
+.upcomingCohortEnrollment p{
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.upcomingCohortEnrollment h2{
+    color: var(--secondColor);
+    font-size: 18px;
+}
+.upcomingCohortEnrollment button{
+    background-color: transparent;
+    border: 3px solid var(--secondColor);
+    border-radius: 20px;
+    padding: 3px 25px;
+    color: white;
+    font-family: Shrikhand;
+    margin-top: 18px;
+}
+/* ============ Responsive ============ */
+
+@media (max-width: 1024px) {
+    .specilistcardMain {
+        width: min(100%, 760px);
+    }
+
+    .specialistCourses {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .courseImage h3 {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .specilistcardMain {
+        width: 100%;
+        max-width: 520px;
+        margin: 0 auto;
+    }
+
+    .specialistCard {
+        padding: 12px 12px 16px;
+    }
+
+    .specialistGetButton button {
+        font-size: 17px;
+        width: 100%;
+    }
+
+    .specialistViewText p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .specialCardTop {
+        position: static;
+        margin-bottom: 10px;
+    }
+
+    .specialImage {
+        margin-top: 0;
+    }
+
+    .specialImage img {
+        width: 130px;
+    }
+
+    .specialistName h2,
+    .speciltsHead h2 {
+        font-size: 18px;
+    }
+
+    .specialistDisc p {
+        font-size: 11px;
+        max-width: 100%;
+    }
+
+    .courseImage {
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .courseImage img {
+        width: 100%;
+        max-width: 120px;
+        height: 90px;
+    }
+
+    .courseImage h3 {
+        font-size: 13px;
+    }
+
+    .courseDetails p {
+        font-size: 13px;
+    }
+
+    .spotsNumb {
+        font-size: 22px !important;
+    }
+
+    .enrollButton {
+        width: 100%;
+        justify-content: center;
+        font-size: 16px;
+    }
+
+    .specialistGetButton button {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    .specialistViewText p {
+        font-size: 13px;
+    }
+}

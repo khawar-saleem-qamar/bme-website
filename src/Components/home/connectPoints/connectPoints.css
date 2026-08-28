@@ -1,0 +1,14 @@
+.connectsPointsMain {
+  width: 98%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+.connectPoints {
+  width: 100%;
+  max-width: 1360px;
+  display: flex;
+  justify-content: space-between;
+}

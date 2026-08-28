@@ -1,0 +1,55 @@
+.brandLoader {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  background: var(--background);
+  background-color: var(--page-bg-fallback, #00213a);
+  overflow: hidden;
+}
+
+.brandLoader__logo {
+  width: 180px;
+  height: auto;
+  aspect-ratio: 1300 / 1464;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 20px rgba(255, 255, 255, 0.2));
+  /* Looping form of the splash motion: logo comes closer, then settles back */
+  animation: brandLoaderComeCloser 1.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes brandLoaderComeCloser {
+  0%,
+  100% {
+    transform: scale(0.94);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .brandLoader__logo {
+    width: 112px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .brandLoader__logo {
+    width: 100px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brandLoader__logo {
+    animation: none;
+  }
+}

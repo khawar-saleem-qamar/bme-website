@@ -1,0 +1,213 @@
+.custom-date-picker {
+  position: relative;
+  width: 100%;
+}
+
+.custom-date-picker__trigger {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.custom-date-picker__trigger:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.custom-date-picker__value {
+  color: #001a2eb2;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.custom-date-picker__placeholder {
+  color: #001a2e80;
+  font-family: Poppins, sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.custom-date-picker__icon {
+  color: #db5c00;
+  flex-shrink: 0;
+  font-size: 15px;
+}
+
+.custom-date-picker__popover {
+  padding: 14px;
+  border-radius: 14px;
+  background: #00213a;
+  border: 1px solid rgba(219, 92, 0, 0.45);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  box-sizing: border-box;
+}
+
+.custom-date-picker__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.custom-date-picker__nav {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.custom-date-picker__nav:hover {
+  background: rgba(219, 92, 0, 0.85);
+}
+
+.custom-date-picker__selectors {
+  display: flex;
+  gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.custom-date-picker__select {
+  flex: 1;
+  min-width: 0;
+  height: 34px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #001627;
+  color: #ffffff;
+  font-family: Poppins, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 0 8px;
+  cursor: pointer;
+}
+
+.custom-date-picker__select option {
+  background: #00213a;
+  color: #ffffff;
+}
+
+.custom-date-picker__weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.custom-date-picker__weekdays span {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.55);
+  font-family: Poppins, sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 0;
+}
+
+.custom-date-picker__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.custom-date-picker__day {
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #ffffff;
+  font-family: Poppins, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.custom-date-picker__day.is-empty {
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.custom-date-picker__day:hover {
+  background: rgba(219, 92, 0, 0.25);
+}
+
+.custom-date-picker__day.is-today {
+  box-shadow: inset 0 0 0 1px rgba(219, 92, 0, 0.8);
+}
+
+.custom-date-picker__day.is-selected {
+  background: #db5c00;
+  color: #ffffff;
+}
+
+.custom-date-picker__footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.custom-date-picker__footer-btn {
+  flex: 1;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-family: Poppins, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.custom-date-picker__footer-btn:hover {
+  background: rgba(219, 92, 0, 0.85);
+}
+
+.custom-date-picker__footer-btn.is-clear {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.custom-date-picker__footer-btn.is-clear:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(219, 92, 0, 0.7);
+}
+
+@media (max-width: 600px) {
+  .custom-date-picker__day {
+    height: 32px;
+    font-size: 12px;
+  }
+
+  .custom-date-picker__select {
+    font-size: 12px;
+  }
+}

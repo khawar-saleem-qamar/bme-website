@@ -1,0 +1,360 @@
+/* Single Google Fonts request (was many stacked @imports blocking paint) */
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Julee&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Luxurious+Script&family=Oswald:wght@200..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Reddit+Sans:ital,wght@0,200..900;1,200..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shrikhand&display=swap");
+/* html {
+  font-size: 10px;
+} */
+:root {
+  --background: linear-gradient(
+    76.6deg,
+    rgba(19, 64, 100, 1) 40%,
+    rgba(0, 33, 58, 1)
+  );
+  --button-color: rgba(0, 144, 255, 1);
+  --secondColor: rgba(219, 92, 0, 1);
+  --popins: "Poppins", sans-serif;
+  --shrikhand: "Poppins", serif;
+  --student: "Student";
+  --heading: rgba(190, 245, 255, 1);
+  --FootHead: rgba(12, 192, 223, 1);
+  --inputText: rgba(0, 26, 46, 1);
+  --cardsBg: rgba(0, 18, 33, 1);
+  --tabBarBg: rgba(0, 34, 60, 1);
+}
+/* html{
+  font-size: 10px;
+} */
+
+/* Same platform colour on the document root so overscroll (rubber-band)
+   edges match the app instead of showing the browser default white. */
+html {
+  background-color: #00213a;
+  background-image: var(--background);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100%;
+}
+
+body {
+  background-color: #00213a;
+  background-image: var(--background);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  overflow-x: hidden;
+  overscroll-behavior-x: none;
+}
+
+/* iOS Safari: fixed backgrounds paint huge/broken; clip on html/body
+   can freeze or cut the page. Chrome desktop is unaffected. */
+@media (hover: none) and (pointer: coarse) {
+  html,
+  body {
+    background-attachment: scroll;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Clip X on the window only. Body stays visible so iOS has one scroller. */
+  html {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  body {
+    max-width: 100%;
+    overflow-x: visible;
+    overflow-y: visible;
+  }
+}
+button {
+  cursor: pointer;
+}
+
+.mainDiv {
+  overflow-y: scroll;
+  height: 100vh;
+}
+body::-webkit-scrollbar {
+  width: 15px;
+}
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: none !important;
+}
+
+/* Track */
+body::-webkit-scrollbar-track {
+  background-color: #001220;
+  box-shadow: inset 0 0 5px transparent;
+  /* border-radius: 10px; */
+  margin: 0 5px;
+}
+
+/* Handle */
+body::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background-color: #000d19;
+  border: 1px solid #006fff;
+  box-shadow: 0px 0px 4px 4px #00b7ffb5;
+}
+
+.html {
+  scroll-behavior: smooth;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* @media screen and (max-width: 1400px) {
+  html {
+    font-size: 8px;
+  }
+}
+@media screen and (max-width: 992px) {
+  html {
+    font-size: 7px;
+  }
+}
+@media screen and (max-width: 860px) {
+  html {
+    font-size: 5px;
+  }
+}
+@media screen and (max-width: 620px) {
+  html {
+    font-size: 6.2px;
+  }
+}
+@media screen and (max-width: 406px) {
+  html {
+    font-size: 5.3px;
+  }
+}
+@media screen and (max-width: 351px) {
+  html {
+    font-size: 4.8px;
+  }
+} */
+/* html{
+  font-size: 13px;
+} */
+
+/* Handle on hover
+.mainDiv::-webkit-scrollbar-thumb:hover {
+  background: #b30000; 
+} */
+
+/* :root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
+.top-heading {
+  font-family: Shrikhand;
+  font-size: 25px;
+  font-weight: 400;
+}
+.low-heading {
+  font-family: Poppins;
+  font-size: 20px;
+  font-weight: 600;
+  color: white;
+  /* word-break: break-all; */
+  /* background-color: red */
+  /* background-color: red;
+  word-break: break-all; */
+}
+.low_heading_pix {
+  /* background-color: red; */
+  word-break: break-all;
+}
+.input-classname {
+  width: 100%;
+  height: 50px;
+  font-family: Poppins;
+  font-weight: 500;
+  color: #001a2eb2;
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+.textarea-classname {
+  width: 100%;
+  height: 200px;
+  font-family: Poppins;
+  font-weight: 500;
+  color: #001a2eb2;
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+.all-button {
+  width: fit-content;
+  height: fit-content;
+  background-color: #001221;
+  box-shadow: 0px 0px 12.66px 0px #d400ff;
+  border: 0.94px solid #00c3ff;
+  border-radius: 8px;
+  font-family: Shrikhand;
+  font-size: 20px;
+  font-weight: 400;
+  color: #f9fafb;
+  padding: 10px;
+}
+.low-heading-main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+}
+.original_post {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  width: 100%;
+}
+.overall_seem {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  width: 100%;
+  gap: 20px;
+}
+
+.my-gif {
+  width: 5rem !important;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  margin: 20px auto;
+  display: block;
+}
+.katex-html {
+  font-family: Poppins;
+}
+.math-equation-rendered,
+.katex-rendered,
+.katex,
+.katex-html span {
+  font-family: Poppins !important;
+  font-style: normal !important;
+}
+.courseDetailsDesignBLeftDesc .katex-display {
+  width: 100% !important;
+  overflow: visible !important;
+}
+.courseDetailsDesignBLeftDesc .katex-display .katex {
+  width: 100% !important;
+  overflow: visible !important;
+}
+mjx-math {
+  white-space: normal !important;
+  line-height: 15px !important;
+}
+.go3958317564 {
+  font-family: Poppins;
+  font-size: 15px;
+  color: var(--secondColor) !important;
+  text-align: center;
+  font-weight: 600;
+}
+
+.stackChooseBanner {
+  max-width: 600px;
+}
+.chooseStackMain {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.pinImage{
+  width: 30px;
+  height: 30px;
+}
+
+/* Retina/iOS: keep MainLogo + brain logos crisp (no 1x GPU raster) */
+img[src*="MainLogo"],
+img[src*="vite"] {
+  transform: none !important;
+  -webkit-transform: none !important;
+  -webkit-backface-visibility: visible;
+  image-rendering: auto;
+}
